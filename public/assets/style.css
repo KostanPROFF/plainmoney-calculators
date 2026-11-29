@@ -155,6 +155,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .site-footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--fg); }
+.site-footer .footer-badge { flex-basis: 100%; margin-top: 8px; line-height: 0; }
+.site-footer .footer-badge a { display: inline-block; }
+.site-footer .footer-badge img { height: 60px; width: auto; max-width: 100%; display: block; }
 
 /* Type */
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; text-wrap: balance; letter-spacing: -0.02em; color: var(--fg); }
