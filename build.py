@@ -222,7 +222,9 @@ OWNER_SECTION = {
 
 # Directory badge, shown only in the footer of the English home page.
 BADGE = ('<div class="footer-badge"><a href="https://builtbyindies.com/products/plain-money-calc?utm_source=badge&amp;utm_medium=embed&amp;utm_campaign=live" '
-         'target="_blank" rel="noopener"><img src="https://builtbyindies.com/badge/a93e4f57-9392-4512-88ec-3594530f384f.svg?theme=dark" '
+         'target="_blank" rel="noopener"><img class="badge-dark" src="https://builtbyindies.com/badge/a93e4f57-9392-4512-88ec-3594530f384f.svg?theme=dark" '
+         'alt="BuiltByIndies" height="60" loading="lazy" decoding="async">'
+         '<img class="badge-light" src="https://builtbyindies.com/badge/a93e4f57-9392-4512-88ec-3594530f384f.svg" '
          'alt="BuiltByIndies" height="60" loading="lazy" decoding="async"></a></div>\n')
 
 # Short FAQ at the end of the home page, for the indexed languages, with matching FAQPage structured data.
