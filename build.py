@@ -220,6 +220,13 @@ OWNER_SECTION = {
 <p>Él decide qué calculadoras crear, comprueba cada una con ejemplos resueltos a mano y tablas oficiales, y actualiza las guías cuando cambian las tasas, los límites o las reglas fiscales. Usa herramientas de inteligencia artificial para redactar y programar, y revisa cada cifra antes de publicarla. No es asesor financiero, preparador de impuestos ni médico con licencia, así que las guías se basan en fuentes oficiales como el IRS, la CFPB y los CDC, y cada página indica las que utiliza. Si algo parece incorrecto, escriba a <a href="mailto:hello@plainmoneycalc.com">hello@plainmoneycalc.com</a> y él mismo lo revisará.</p>""",
 }
 
+# Directory badge, shown only in the footer of the English home page.
+BADGE = ('<div class="footer-badge"><a href="https://builtbyindies.com/products/plain-money-calc?utm_source=badge&amp;utm_medium=embed&amp;utm_campaign=live" '
+         'target="_blank" rel="noopener"><img class="badge-dark" src="https://builtbyindies.com/badge/a93e4f57-9392-4512-88ec-3594530f384f.svg?theme=dark" '
+         'alt="BuiltByIndies" height="60" loading="lazy" decoding="async">'
+         '<img class="badge-light" src="https://builtbyindies.com/badge/a93e4f57-9392-4512-88ec-3594530f384f.svg" '
+         'alt="BuiltByIndies" height="60" loading="lazy" decoding="async"></a></div>\n')
+
 # Short FAQ at the end of the home page, for the indexed languages, with matching FAQPage structured data.
 # Every answer restates what the site already says elsewhere (About, Privacy, the calculator pages).
 HOME_FAQ = {
@@ -456,7 +463,7 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
 <footer class="site-footer"><div class="wrap">
 <span>&copy; 2026 {SITE_NAME}. {footer}</span>
 <nav>{'<a href="articles.html">Guides</a>' if lang == "en" else ""}<a href="{up}about.html">{about}</a><a href="{up}contact.html">{tr("Contact", lang) or "Contact"}</a><a href="{up}terms.html">{tr("Terms of Use", lang) or "Terms of Use"}</a><a href="privacy.html">{privacy}</a></nav>
-</div></footer>
+{BADGE if filename == "index.html" and lang == "en" else ""}</div></footer>
 {js}
 </body>
 </html>
