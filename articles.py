@@ -353,4 +353,109 @@ ARTICLES = {
              "Put at least 10% to 20% down, avoid rolling old loan balances into the new one, choose a shorter term and pick a car that holds its value. If you still start with a gap, GAP coverage protects you if the car is totaled."),
         ],
     },
+    "salary-after-taxes-2026.html": {
+        "title": "How Much Is $50,000, $75,000 or $100,000 a Year After Taxes? 2026 Tables",
+        "description": "Take-home pay in 2026 for salaries from $40,000 to $200,000, what state income tax does to a $75,000 paycheck, and how much a raise or a 401(k) changes it.",
+        "related": "paycheck-calculator.html",
+        "published": "2026-12-01",
+        "body": """<article class="prose">
+<h1>How much is my salary after taxes in 2026?</h1>
+<p class="lede">A job offer is quoted before taxes. Your bank account sees what is left after federal income tax, Social Security, Medicare and, in most states, state income tax. Here is how big that gap is at common salaries.</p>
+
+<p>The gap is larger than many people expect, and it is not a fixed share. It grows with income, it changes a lot from state to state, and it depends on what you put into a 401(k). We ran a range of salaries through the same 2026 tax tables our <a href="paycheck-calculator.html">paycheck calculator</a> uses, so you can see the take-home figure without entering anything first.</p>
+
+<h2>The assumptions</h2>
+<p>Unless a section says otherwise, every example is a single filer who takes the standard deduction, has no other income, makes no pre-tax contributions and lives in a state without an income tax on wages, such as Texas or Florida. That isolates the federal part, which everyone pays. The 2026 standard deduction is $16,100 for a single filer and $32,200 for a married couple filing jointly, according to the IRS. Social Security takes 6.2% of wages up to $184,500 in 2026, the limit set by the Social Security Administration, and Medicare takes 1.45% of all wages.</p>
+<p>The results are yearly tax, not paycheck withholding. Your employer withholds based on your W-4, so the amount taken from each check can be a little higher or lower, and the difference comes back as a refund or a balance due in April. Tax credits, such as the child tax credit, are left out; they would raise take-home pay for people who qualify.</p>
+
+<h2>Take-home pay by salary, single filer, no state income tax</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Salary</th><th>Federal taxes</th><th>Take-home</th><th>Monthly</th></tr></thead>
+<tbody>
+<tr><td>$40,000</td><td>$5,680</td><td>$34,320</td><td>$2,860</td></tr>
+<tr><td>$50,000</td><td>$7,645</td><td>$42,355</td><td>$3,530</td></tr>
+<tr><td>$60,000</td><td>$9,610</td><td>$50,390</td><td>$4,199</td></tr>
+<tr><td>$75,000</td><td>$13,408</td><td>$61,592</td><td>$5,133</td></tr>
+<tr><td>$100,000</td><td>$20,820</td><td>$79,180</td><td>$6,598</td></tr>
+<tr><td>$125,000</td><td>$28,296</td><td>$96,704</td><td>$8,059</td></tr>
+<tr><td>$150,000</td><td>$36,209</td><td>$113,791</td><td>$9,483</td></tr>
+<tr><td>$200,000</td><td>$51,073</td><td>$148,927</td><td>$12,411</td></tr>
+</tbody></table></div>
+<p>At $50,000 you keep about 85% of your pay. At $100,000 you keep about 79%, and at $200,000 about 74.5%. Those shares are your effective tax rate turned around: 15.3%, 20.8% and 25.5% of gross pay going to federal taxes.</p>
+<p>Federal taxes here means income tax plus Social Security and Medicare, and at lower salaries the second part is as big as the first or bigger. At $40,000, income tax is $2,620 while Social Security and Medicare take $3,060. At $50,000 the two are nearly equal, $3,820 and $3,825. Those two taxes have no standard deduction, so they apply from the first dollar, which is why the effective rate never falls much below 7.65% even for low earners. At the other end, the Social Security part stops growing once wages pass $184,500, so at $200,000 those two taxes come to $14,339, about 7.2% of pay rather than 7.65%.</p>
+
+<h2>Why a bigger salary does not mean a lower paycheck</h2>
+<p>A common worry is that a raise will push you into a higher bracket and leave you with less. That cannot happen with federal income tax. The higher rate only applies to the dollars above the bracket line, not to your whole salary. A single filer earning $75,000 in 2026 has $58,900 of taxable income after the standard deduction. The first $12,400 is taxed at 10%, the next $38,000 at 12%, and only the last $8,500 at 22%. That adds up to $7,670, or about 10% of the salary, even though the top bracket reached is 22%.</p>
+<p>The rate that matters for a raise is that top, or marginal, rate plus 7.65% for Social Security and Medicare. Here is how much of a $5,000 raise you would actually keep.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Salary before the raise</th><th>Kept in Texas</th><th>Kept in California</th></tr></thead>
+<tbody>
+<tr><td>$45,000</td><td>$4,018 (80%)</td><td>$3,757 (75%)</td></tr>
+<tr><td>$70,000</td><td>$3,518 (70%)</td><td>$3,118 (62%)</td></tr>
+<tr><td>$100,000</td><td>$3,518 (70%)</td><td>$3,052 (61%)</td></tr>
+<tr><td>$130,000</td><td>$3,418 (68%)</td><td>$2,952 (59%)</td></tr>
+</tbody></table></div>
+<p>Even in the worst row you keep well over half of the raise. When you weigh a raise against extra hours, a longer commute or a move, use these kept amounts rather than the headline number.</p>
+
+<h2>What your state takes from a $75,000 salary</h2>
+<p>Nine states, including Texas, Florida, Washington and Tennessee, do not tax wages. Everywhere else, the state takes another slice, and the size of that slice varies far more than most people assume. The table uses the 2026 state brackets, deductions and exemptions built into our paycheck calculator, for a single filer with no pre-tax deductions. City and county income taxes, which apply in places like New York City and many towns in Pennsylvania, Ohio and Michigan, are not included.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>State</th><th>State income tax</th><th>Take-home per year</th><th>Per month</th></tr></thead>
+<tbody>
+<tr><td>Texas, Florida (none)</td><td>$0</td><td>$61,592</td><td>$5,133</td></tr>
+<tr><td>Ohio</td><td>$1,280</td><td>$60,312</td><td>$5,026</td></tr>
+<tr><td>Arizona</td><td>$1,666</td><td>$59,926</td><td>$4,994</td></tr>
+<tr><td>Pennsylvania</td><td>$2,302</td><td>$59,290</td><td>$4,941</td></tr>
+<tr><td>North Carolina</td><td>$2,484</td><td>$59,109</td><td>$4,926</td></tr>
+<tr><td>California</td><td>$2,788</td><td>$58,805</td><td>$4,900</td></tr>
+<tr><td>Georgia</td><td>$3,270</td><td>$58,323</td><td>$4,860</td></tr>
+<tr><td>New York</td><td>$3,453</td><td>$58,140</td><td>$4,845</td></tr>
+<tr><td>Illinois</td><td>$3,568</td><td>$58,025</td><td>$4,835</td></tr>
+<tr><td>Oregon</td><td>$5,733</td><td>$55,860</td><td>$4,655</td></tr>
+</tbody></table></div>
+<p>California surprises people. Its top rates are the highest in the country, but they start at very high incomes, so at $75,000 a single filer there pays less state tax than one in Georgia or Illinois. Oregon goes the other way: its rates climb quickly, and at this salary it takes about $478 a month, more than twice what California takes.</p>
+<p>The ranking shifts as income rises. At $120,000 the California figure grows to $6,930 a year, ahead of New York at $6,040 and Illinois at $5,795, while Oregon reaches $9,670. If you are comparing job offers in two states, run both salaries through the <a href="paycheck-calculator.html">paycheck calculator</a> with the right state selected instead of relying on a state's reputation.</p>
+
+<h2>How a 401(k) changes take-home pay</h2>
+<p>Traditional 401(k) contributions come out before federal income tax, so each dollar you save shrinks your paycheck by less than a dollar. They do not reduce Social Security and Medicare tax. Here is a $75,000 salary in Texas, paid every two weeks, at different contribution rates. The 2026 limit on employee contributions is $24,500, per the IRS, which none of these rows reach.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rate</th><th>Saved</th><th>Take-home</th><th>Tax avoided</th></tr></thead>
+<tbody>
+<tr><td>0%</td><td>$0</td><td>$61,592</td><td>$0</td></tr>
+<tr><td>3%</td><td>$2,250</td><td>$59,838</td><td>$495</td></tr>
+<tr><td>6%</td><td>$4,500</td><td>$58,082</td><td>$990</td></tr>
+<tr><td>10%</td><td>$7,500</td><td>$55,742</td><td>$1,650</td></tr>
+<tr><td>15%</td><td>$11,250</td><td>$52,542</td><td>$2,200</td></tr>
+</tbody></table></div>
+<p>Saving 6% puts $4,500 a year into the account but lowers each biweekly paycheck by only $135. Up to 10%, every contributed dollar saves 22 cents of federal tax, because it comes off the top of the 22% bracket. At 15% the contributions dip into the 12% bracket, so the saving per extra dollar drops. In a state with an income tax the saving is usually bigger: in California the same 6% lowers take-home pay by $3,150 instead of $3,510. Pennsylvania and New Jersey are exceptions, because they still tax 401(k) contributions at the state level.</p>
+<p>The tax is postponed, not erased. You pay income tax when you withdraw the money in retirement. A Roth 401(k) works the other way, with no deduction now and tax-free withdrawals later. Our <a href="401k-calculator.html">401(k) calculator</a> shows what each contribution rate could grow to.</p>
+
+<h2>Married couples</h2>
+<p>Filing jointly doubles the standard deduction and the width of the lower brackets. A single earner supporting a household gets the biggest benefit. On a $100,000 salary in a state without income tax, a married couple filing jointly keeps $84,710 a year, against $79,180 for a single filer, a difference of about $460 a month. At $150,000 the joint return keeps $123,185, compared with $113,791 for a single filer. When both spouses work, the benefit is smaller, and the W-4 needs care so that withholding from two jobs does not fall short.</p>
+
+<h2>Turning hourly pay into take-home pay</h2>
+<p>If you are paid by the hour, multiply your rate by 2,080, the hours in a full-time year, to get a salary, then use the tables above. A $25 hourly job works out to $52,000 a year and about $43,962 after federal taxes for a single filer with no state income tax, or roughly $21 for every hour worked. A $40 rate becomes $83,200 and about $67,361 after tax. The <a href="salary-to-hourly-calculator.html">salary to hourly calculator</a> handles the conversion for other schedules, including unpaid weeks off.</p>
+
+<h2>Getting your own number</h2>
+<p>The tables give a quick sense of scale, but your paycheck also depends on health insurance premiums, 401(k) contributions, your filing status and your state. The <a href="paycheck-calculator.html">paycheck calculator</a> takes all of these, shows the amount per paycheck for weekly, biweekly, semimonthly or monthly pay, and splits it into federal, state, Social Security and Medicare. If your actual check is far from the estimate, the IRS Tax Withholding Estimator can tell you whether to change your W-4.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning based on 2026 tax rules, not tax advice.</p>
+</article>""",
+        "faq": [
+            ("How much is $75,000 a year after taxes?",
+             "For a single filer in a state with no income tax, about $61,592 a year in 2026, which is $5,133 a month or $2,369 every two weeks. In the states we compared, state income tax lowers that by about $1,300 to $5,700 a year."),
+            ("How much is $100,000 a year after taxes?",
+             "About $79,180 a year for a single filer with no state income tax, or $6,598 a month. Federal income tax is $13,170 and Social Security and Medicare are $7,650. A married couple filing jointly on one $100,000 salary keeps about $84,710."),
+            ("What percentage of my paycheck goes to taxes?",
+             "For a single filer with no state income tax, federal income tax plus Social Security and Medicare take about 15% of a $50,000 salary, 21% of $100,000 and about a quarter of $200,000. State income tax adds anywhere from nothing to several more percentage points."),
+            ("Will a raise put me in a higher tax bracket and lower my take-home pay?",
+             "No. A higher federal bracket only applies to the income above the bracket line. A single filer earning $70,000 who gets a $5,000 raise keeps about $3,518 of it in Texas and about $3,118 in California."),
+            ("Why is my paycheck different from these numbers?",
+             "Paychecks are based on withholding from your W-4, and they also reflect health insurance, retirement contributions, local taxes and other deductions. The tables show yearly tax for a simple case. Enter your own details in the paycheck calculator for a closer estimate."),
+        ],
+    },
 }
