@@ -207,7 +207,7 @@ ARTICLES = {
 <tr><td>$10,000</td><td>24 yr 11 mo, $17,266</td><td>11 yr 5 mo, $17,356</td><td>4 yr 4 mo, $5,596</td><td>2 yr 2 mo, $2,571</td></tr>
 <tr><td>$20,000</td><td>30 yr 8 mo, $35,600</td><td>Never</td><td>Never</td><td>6 yr 1 mo, $16,378</td></tr>
 </tbody></table></div>
-<p>Two things stand out. At the minimum, the interest on a $5,000 balance ends up larger than the balance itself. And on a $20,000 balance, $200 or $300 a month never pays it off, because the interest alone is about $367 a month at 22%. Any payment below the monthly interest lets the balance grow.</p>
+<p>Over those periods you deposit $60,000, $120,000, $180,000 and $240,000. Two things stand out. At the minimum, the interest on a $5,000 balance ends up larger than the balance itself. And on a $20,000 balance, $200 or $300 a month never pays it off, because the interest alone is about $367 a month at 22%. Any payment below the monthly interest lets the balance grow.</p>
 
 <h2>Why the minimum takes so long</h2>
 <p>The minimum is a percentage of what you owe, so it shrinks as the balance shrinks. On $5,000 the first minimum is about $142. A year later it is about $127, and three years in it is about $100, with almost two thirds of that still going to interest. The payment keeps stepping down, so the balance never falls as fast as it did in the first month.</p>
@@ -351,6 +351,109 @@ ARTICLES = {
              "Most auto loans let you pay early without a penalty, but check your contract. Extra payments that go to principal cut the interest. Paying $100 a month extra on a $30,000, 72-month loan at 7% finishes it 14 months early and saves about $1,380."),
             ("How do I avoid being upside down on a car loan?",
              "Put at least 10% to 20% down, avoid rolling old loan balances into the new one, choose a shorter term and pick a car that holds its value. If you still start with a gap, GAP coverage protects you if the car is totaled."),
+        ],
+    },
+    "how-much-will-500-a-month-grow.html": {
+        "title": "How Much Will $500 a Month Grow? Compound Interest by Year",
+        "description": "What $500 a month becomes after 10, 20, 30 and 40 years at 4%, 6% and 8%, what waiting ten years costs, and how inflation and fees change the result.",
+        "related": "compound-interest-calculator.html",
+        "published": "2026-12-04",
+        "body": """<article class="prose">
+<h1>How much will $500 a month grow?</h1>
+<p class="lede">Saved in a drawer, $500 a month for 30 years is $180,000. Invested at a steady 6%, it is about $502,000. Most of the difference is interest earned on earlier interest, and almost all of it arrives late.</p>
+
+<p>Compound interest is easy to describe and hard to feel, because the early years look disappointing. This guide puts numbers on it. Every figure below comes from the same formula our <a href="compound-interest-calculator.html">compound interest calculator</a> uses, so you can rerun any of them with your own amounts.</p>
+
+<h2>The assumptions</h2>
+<p>Unless a section says otherwise, each example starts from zero and adds $500 at the end of every month, with interest compounded monthly. The rate is a fixed annual return that never changes from year to year. There are no taxes, no fees and no withdrawals.</p>
+<p>Real investments do not behave like that. A savings account rate moves with the market, and stocks rise and fall from one year to the next, sometimes sharply. A fixed rate is still the honest way to compare scenarios, as long as you read the results as "what this rate would produce" and not as a promise. We use 4%, 6%, 7% and 8% as round numbers, not as forecasts for any particular account or fund.</p>
+
+<h2>$500 a month at three rates</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Years</th><th>At 4%</th><th>At 6%</th><th>At 8%</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>$73,625</td><td>$81,940</td><td>$91,473</td></tr>
+<tr><td>20</td><td>$183,387</td><td>$231,020</td><td>$294,510</td></tr>
+<tr><td>30</td><td>$347,025</td><td>$502,258</td><td>$745,180</td></tr>
+<tr><td>40</td><td>$590,981</td><td>$995,745</td><td>$1,745,504</td></tr>
+</tbody></table></div>
+<p>Two things stand out. First, time does more than the rate in the early years. After 10 years the gap between 4% and 8% is under $18,000. After 40 years it is more than $1.1 million.</p>
+<p>Second, the balance does not grow in a straight line. At 6%, the first 20 years produce about $231,000. The next 20 add about $765,000, even though you deposit exactly the same $120,000 in each half. The later years are where compounding does its real work, which is why stopping early, or starting late, costs so much.</p>
+
+<h2>When interest starts doing the heavy lifting</h2>
+<p>Here is the same $500 a month at 7%, looked at year by year. Your deposits are simply $6,000 a year, so after 10 years you have put in $60,000 and after 30 years $180,000. The last column is the interest earned in that single year.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Year</th><th>Balance</th><th>Interest so far</th><th>Interest that year</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>$35,796</td><td>$5,796</td><td>$2,192</td></tr>
+<tr><td>10</td><td>$86,542</td><td>$26,542</td><td>$5,613</td></tr>
+<tr><td>15</td><td>$158,481</td><td>$68,481</td><td>$10,463</td></tr>
+<tr><td>20</td><td>$260,463</td><td>$140,463</td><td>$17,338</td></tr>
+<tr><td>25</td><td>$405,036</td><td>$255,036</td><td>$27,085</td></tr>
+<tr><td>30</td><td>$609,985</td><td>$429,985</td><td>$40,902</td></tr>
+</tbody></table></div>
+<p>In year 11 the account earns more in interest than the $6,000 you add that year. From then on the money is working harder than you are. By year 19 the total interest is larger than everything you have deposited, and by year 30 interest makes up about 70% of the balance.</p>
+<p>The first five years are the discouraging part. After $30,000 of deposits you have earned less than $6,000. This is the stretch where many people decide that saving "does not really work" and stop, just before it starts to.</p>
+
+<h2>What waiting costs</h2>
+<p>The same $500 a month at 7%, stopped at age 65, gives very different results depending on when you begin.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Start at age</th><th>Balance at 65</th><th>You put in</th><th>Interest earned</th></tr></thead>
+<tbody>
+<tr><td>25</td><td>$1,312,407</td><td>$240,000</td><td>$1,072,407</td></tr>
+<tr><td>30</td><td>$900,527</td><td>$210,000</td><td>$690,527</td></tr>
+<tr><td>35</td><td>$609,985</td><td>$180,000</td><td>$429,985</td></tr>
+<tr><td>45</td><td>$260,463</td><td>$120,000</td><td>$140,463</td></tr>
+<tr><td>55</td><td>$86,542</td><td>$60,000</td><td>$26,542</td></tr>
+</tbody></table></div>
+<p>Starting at 35 instead of 25 means $60,000 less in deposits but about $700,000 less at 65. To end up with the same $1.31 million, the person who starts at 35 would need to save about $1,076 a month, more than twice as much. Starting at 45, it would take about $2,519 a month.</p>
+<p>The lesson is not that it is too late at 45. Saving $500 a month from 45 still more than doubles your deposits. The lesson is that a small amount started now usually beats a larger amount started "when things settle down."</p>
+
+<h2>Inflation: what that balance will actually buy</h2>
+<p>A dollar in 30 years will buy less than a dollar today, so a big future number can be misleading. The Federal Reserve aims for inflation of 2% a year over the longer run, though actual inflation has been well above that at times.</p>
+<p>At 7%, $500 a month grows to $609,985 after 30 years. In today's dollars that is about $336,800 if inflation averages 2%, and about $251,300 if it averages 3%. The deposits themselves lose value too, which is one reason to raise your monthly amount as your income grows rather than keeping it fixed for decades.</p>
+<p>A simple shortcut is to run the calculator with the rate minus expected inflation. Using 4% instead of 7% gives $347,025 after 30 years, which is close to the 3% inflation figure above and is already stated in today's money.</p>
+
+<h2>Fees compound too</h2>
+<p>A fee taken as a percentage of your balance works exactly like negative interest. If an investment earns 7% but charges 1% a year, you are effectively earning 6%. On $500 a month for 30 years, that is $502,258 instead of $609,985, a difference of about $107,700. That one percentage point costs more than half of everything you deposited.</p>
+<p>The same math applies to fund expense ratios, advisory fees and the fees inside some retirement plans. Look for them on the fund's fact sheet or your plan's fee disclosure, and compare them with lower cost options covering the same kind of investment.</p>
+
+<h2>Does the compounding schedule matter?</h2>
+<p>Banks advertise daily or monthly compounding as if it were a big deal. It is not. Here is $10,000 left alone for 10 years at a 5% stated rate.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Compounding</th><th>Balance after 10 years</th></tr></thead>
+<tbody>
+<tr><td>Annually</td><td>$16,289</td></tr>
+<tr><td>Quarterly</td><td>$16,436</td></tr>
+<tr><td>Monthly</td><td>$16,470</td></tr>
+<tr><td>Daily</td><td>$16,487</td></tr>
+</tbody></table></div>
+<p>Daily beats monthly by $17 over a decade. The rate and the time matter far more. When comparing savings accounts, look at the APY, the annual percentage yield, which already includes the effect of compounding, so two accounts can be compared directly. A 4% rate compounded daily, for example, is an APY of about 4.08%.</p>
+
+<h2>A quick check: the rule of 72</h2>
+<p>Divide 72 by the annual rate to estimate how many years it takes a single lump sum to double. At 7% that gives about 10.3 years, and the exact figure with monthly compounding is 9.9 years. So $10,000 left at 7% becomes about $20,100 after 10 years, $40,400 after 20 and $81,200 after 30. The rule is handy for spotting claims that are too good to be true: anything promising to double your money in two or three years implies a rate that no ordinary investment delivers safely.</p>
+
+<h2>Putting it to work</h2>
+<p>Where the $500 goes matters as much as the amount. Money you need within a few years belongs somewhere stable, such as an insured savings account, even though the rate is lower. Money for retirement decades away is usually invested through a 401(k) or an IRA, where the tax treatment lets more of the return stay in the account and compound.</p>
+<p>Try your own amount and rate in the <a href="compound-interest-calculator.html">compound interest calculator</a>, which shows the balance year by year. If you have a target in mind, the <a href="savings-goal-calculator.html">savings goal calculator</a> works backward to the monthly amount you need, and the <a href="401k-calculator.html">401(k) calculator</a> adds an employer match to the picture.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning, not investment advice. Returns are not guaranteed and investments can lose value.</p>
+</article>""",
+        "faq": [
+            ("How much will $500 a month be worth in 30 years?",
+             "You deposit $180,000. At a steady 4% it grows to about $347,000, at 6% to about $502,000 and at 8% to about $745,000, assuming monthly compounding and no taxes or fees. Real returns vary from year to year."),
+            ("How long does it take to save $1 million with $500 a month?",
+             "At a steady 7% it takes about 36 and a half years. At 6% it takes about 40 years, and at 8% about 33 and a half. Raising the monthly amount over time shortens this a lot."),
+            ("Is it better to start saving early or to save more later?",
+             "Starting early usually wins. At 7%, $500 a month from 25 to 65 grows to about $1.31 million. Starting at 35, you would need about $1,076 a month to reach the same amount."),
+            ("Does daily compounding make a big difference?",
+             "Very little. On $10,000 at 5% for 10 years, daily compounding beats monthly by about $17. Compare accounts by APY, which already includes compounding."),
+            ("Should I account for inflation?",
+             "Yes, for long goals. A simple way is to subtract expected inflation from your rate. At 7% with 3% inflation, $500 a month for 30 years is worth about $251,000 in today's dollars, not $610,000."),
         ],
     },
 }

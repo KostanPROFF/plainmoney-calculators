@@ -508,6 +508,31 @@
       "question": "How do I avoid being upside down on a car loan?",
       "answer": "Put at least 10% to 20% down, avoid rolling old loan balances into the new one, choose a shorter term and pick a car that holds its value. If you still start with a gap, GAP coverage protects you if the car is totaled.",
       "url": "https://plainmoneycalc.com/how-long-should-a-car-loan-be"
+    },
+    {
+      "question": "How much will $500 a month be worth in 30 years?",
+      "answer": "You deposit $180,000. At a steady 4% it grows to about $347,000, at 6% to about $502,000 and at 8% to about $745,000, assuming monthly compounding and no taxes or fees. Real returns vary from year to year.",
+      "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
+    },
+    {
+      "question": "How long does it take to save $1 million with $500 a month?",
+      "answer": "At a steady 7% it takes about 36 and a half years. At 6% it takes about 40 years, and at 8% about 33 and a half. Raising the monthly amount over time shortens this a lot.",
+      "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
+    },
+    {
+      "question": "Is it better to start saving early or to save more later?",
+      "answer": "Starting early usually wins. At 7%, $500 a month from 25 to 65 grows to about $1.31 million. Starting at 35, you would need about $1,076 a month to reach the same amount.",
+      "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
+    },
+    {
+      "question": "Does daily compounding make a big difference?",
+      "answer": "Very little. On $10,000 at 5% for 10 years, daily compounding beats monthly by about $17. Compare accounts by APY, which already includes compounding.",
+      "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
+    },
+    {
+      "question": "Should I account for inflation?",
+      "answer": "Yes, for long goals. A simple way is to subtract expected inflation from your rate. At 7% with 3% inflation, $500 a month for 30 years is worth about $251,000 in today's dollars, not $610,000.",
+      "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
     }
   ]
 }
