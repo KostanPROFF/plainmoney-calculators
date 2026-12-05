@@ -207,7 +207,7 @@ ARTICLES = {
 <tr><td>$10,000</td><td>24 yr 11 mo, $17,266</td><td>11 yr 5 mo, $17,356</td><td>4 yr 4 mo, $5,596</td><td>2 yr 2 mo, $2,571</td></tr>
 <tr><td>$20,000</td><td>30 yr 8 mo, $35,600</td><td>Never</td><td>Never</td><td>6 yr 1 mo, $16,378</td></tr>
 </tbody></table></div>
-<p>Over those periods you deposit $60,000, $120,000, $180,000 and $240,000. Two things stand out. At the minimum, the interest on a $5,000 balance ends up larger than the balance itself. And on a $20,000 balance, $200 or $300 a month never pays it off, because the interest alone is about $367 a month at 22%. Any payment below the monthly interest lets the balance grow.</p>
+<p>Two things stand out. At the minimum, the interest on a $5,000 balance ends up larger than the balance itself. And on a $20,000 balance, $200 or $300 a month never pays it off, because the interest alone is about $367 a month at 22%. Any payment below the monthly interest lets the balance grow.</p>
 
 <h2>Why the minimum takes so long</h2>
 <p>The minimum is a percentage of what you owe, so it shrinks as the balance shrinks. On $5,000 the first minimum is about $142. A year later it is about $127, and three years in it is about $100, with almost two thirds of that still going to interest. The payment keeps stepping down, so the balance never falls as fast as it did in the first month.</p>
@@ -351,6 +351,211 @@ ARTICLES = {
              "Most auto loans let you pay early without a penalty, but check your contract. Extra payments that go to principal cut the interest. Paying $100 a month extra on a $30,000, 72-month loan at 7% finishes it 14 months early and saves about $1,380."),
             ("How do I avoid being upside down on a car loan?",
              "Put at least 10% to 20% down, avoid rolling old loan balances into the new one, choose a shorter term and pick a car that holds its value. If you still start with a gap, GAP coverage protects you if the car is totaled."),
+        ],
+    },
+    "how-much-should-i-contribute-to-my-401k.html": {
+        "title": "How Much Should I Contribute to My 401(k)? 3% to 15% Compared",
+        "description": "What contributing 3%, 6%, 10% or 15% of pay to a 401(k) could grow to by 67, what it costs per paycheck, and how much starting age and returns change the result.",
+        "related": "401k-calculator.html",
+        "published": "2026-11-27",
+        "body": """<article class="prose">
+<h1>How much should I contribute to my 401(k)?</h1>
+<p class="lede">The percent you pick on your enrollment form is one of the few money decisions that keeps working for decades without any further effort. Small differences in that number turn into large differences at retirement.</p>
+
+<p>Many people choose a contribution rate once, often whatever the plan suggested at sign-up, and never look at it again. To show what that choice is worth, we ran the same worker through the formula our <a href="401k-calculator.html">401(k) calculator</a> uses at every common contribution rate, then looked at what it costs per paycheck and what happens if you start later or the market does worse than hoped.</p>
+
+<h2>The assumptions</h2>
+<p>Our example worker is 30 years old, earns $60,000 a year, gets a 3% raise every year and plans to retire at 67. They start with nothing in the account. Their employer matches 50 cents on the dollar up to 6% of pay, a common formula, so contributing 6% brings in another 3%.</p>
+<p>We assume a 6% average yearly return after fund fees. That is a middle-of-the-road planning figure for a diversified mix of stock and bond funds, not a promise. Contributions are spread through the year, so each year's deposits earn about half a year of growth, as in the calculator. Every balance is shown in future dollars and also in today's dollars, using 2.5% yearly inflation. The 2026 IRS limits are applied, though none of the examples reaches them.</p>
+
+<h2>What each contribution rate grows to</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>You contribute</th><th>Your deposits</th><th>Employer match</th><th>Balance at 67</th><th>In today's dollars</th></tr></thead>
+<tbody>
+<tr><td>3%</td><td>$119,114</td><td>$59,557</td><td>$523,835</td><td>$210,093</td></tr>
+<tr><td>4%</td><td>$158,818</td><td>$79,409</td><td>$698,446</td><td>$280,124</td></tr>
+<tr><td>6%</td><td>$238,227</td><td>$119,114</td><td>$1,047,670</td><td>$420,186</td></tr>
+<tr><td>8%</td><td>$317,636</td><td>$119,114</td><td>$1,280,485</td><td>$513,560</td></tr>
+<tr><td>10%</td><td>$397,045</td><td>$119,114</td><td>$1,513,300</td><td>$606,935</td></tr>
+<tr><td>12%</td><td>$476,454</td><td>$119,114</td><td>$1,746,116</td><td>$700,310</td></tr>
+<tr><td>15%</td><td>$595,568</td><td>$119,114</td><td>$2,095,339</td><td>$840,371</td></tr>
+</tbody></table></div>
+<p>The jump from 3% to 6% is the largest in the table. It doubles the balance, from about $524,000 to about $1.05 million, because it doubles both your deposits and your employer's. Above 6% the match stops growing, so each extra point adds roughly $116,000 instead of the $175,000 or so that each point below 6% adds.</p>
+<p>The million-dollar figures look large partly because they are 37 years away. Our worker's salary also grows, to about $174,000 in the final year. The right-hand column is the fairer comparison: a 10% saver ends up with about $607,000 of today's buying power, or roughly 8.7 times their final salary.</p>
+
+<h2>Get the full match first</h2>
+<p>If there is one rule nearly everyone agrees on, it is to contribute at least enough to collect the whole employer match. In our example the worker who stays at 3% gives up about $59,600 of matching money over their career, and moving up to 6% leaves them about $524,000 ahead at 67, counting their own extra deposits and the growth on both. No investment choice reliably makes up for skipping an instant 50% return on part of your pay.</p>
+<p>Match formulas differ. Some employers match dollar for dollar up to 3% or 4%, others 50% up to 6% or 8%, and some add a flat contribution whether you save or not. Your plan's summary plan description spells out the formula and any vesting schedule, which decides how much of the match you keep if you leave early.</p>
+
+<h2>What it costs you per paycheck</h2>
+<p>A traditional 401(k) contribution comes out before federal income tax, so your take-home pay drops by less than the amount you save. Here is what each rate costs on $60,000 a year paid every two weeks, before any state tax effect.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>You contribute</th><th>Saved per paycheck</th><th>Take-home drop, 12% bracket</th><th>Take-home drop, 22% bracket</th></tr></thead>
+<tbody>
+<tr><td>3%</td><td>$69</td><td>$61</td><td>$54</td></tr>
+<tr><td>6%</td><td>$138</td><td>$122</td><td>$108</td></tr>
+<tr><td>10%</td><td>$231</td><td>$203</td><td>$180</td></tr>
+<tr><td>15%</td><td>$346</td><td>$305</td><td>$270</td></tr>
+</tbody></table></div>
+<p>A single filer earning $60,000 sits in the 12% federal bracket after the standard deduction, so moving from 3% to 6% costs about $61 more per paycheck while putting $69 more of your own money and $35 of your employer's into the account. Social Security and Medicare tax still apply to 401(k) contributions, and most states with an income tax also exempt them, which shrinks the take-home drop a little further. Roth 401(k) contributions work differently: they come out after tax, so the paycheck drop equals the full amount, in exchange for tax-free withdrawals later. The <a href="paycheck-calculator.html">paycheck calculator</a> shows the exact effect with your state and filing status.</p>
+
+<h2>Starting age matters as much as the rate</h2>
+<p>Here is the same worker saving 10% with the same match and return, but starting at different ages. Everyone retires at 67, and everyone starts at $60,000 a year, so the only difference is time.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Start at</th><th>Your deposits</th><th>Employer match</th><th>Balance at 67</th><th>In today's dollars</th></tr></thead>
+<tbody>
+<tr><td>25</td><td>$492,139</td><td>$147,642</td><td>$2,168,199</td><td>$768,594</td></tr>
+<tr><td>30</td><td>$397,045</td><td>$119,114</td><td>$1,513,300</td><td>$606,935</td></tr>
+<tr><td>35</td><td>$315,017</td><td>$94,505</td><td>$1,038,610</td><td>$471,291</td></tr>
+<tr><td>40</td><td>$244,258</td><td>$73,277</td><td>$696,563</td><td>$357,615</td></tr>
+<tr><td>45</td><td>$183,221</td><td>$54,966</td><td>$451,895</td><td>$262,490</td></tr>
+<tr><td>50</td><td>$130,570</td><td>$39,171</td><td>$278,492</td><td>$183,024</td></tr>
+</tbody></table></div>
+<p>Each five years of delay costs roughly a third of the final balance. The 25-year-old and the 35-year-old deposit about $177,000 apart, yet end up about $1.13 million apart, because the earliest dollars have the most years to compound. If you are starting late, a higher rate is the main lever you have. The IRS lets workers 50 and older add catch-up contributions on top of the regular limit for exactly this reason.</p>
+
+<h2>If returns come in lower</h2>
+<p>A 6% average is an assumption, and real returns arrive unevenly. This table shows how much the balance at 67 depends on that one input, for the same 30-year-old.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Average return</th><th>6% contribution</th><th>10% contribution</th><th>15% contribution</th></tr></thead>
+<tbody>
+<tr><td>4%</td><td>$706,601</td><td>$1,020,646</td><td>$1,413,202</td></tr>
+<tr><td>5%</td><td>$856,868</td><td>$1,237,698</td><td>$1,713,736</td></tr>
+<tr><td>6%</td><td>$1,047,670</td><td>$1,513,300</td><td>$2,095,339</td></tr>
+<tr><td>7%</td><td>$1,290,834</td><td>$1,864,538</td><td>$2,581,668</td></tr>
+</tbody></table></div>
+<p>One useful way to read it: saving 10% at a 4% return ends up close to saving 6% at 6%. A higher savings rate is something you control, and it protects you against a weak market in a way that hoping for higher returns cannot. Fund fees come straight out of the return, so a plan with expensive funds pushes you toward the lower rows.</p>
+
+<h2>Raising your rate a little at a time</h2>
+<p>If 10% feels out of reach today, you do not have to get there at once. Many plans offer automatic increases, and under SECURE 2.0 most new 401(k) plans set up after 2022 must enroll workers automatically and raise their rate by one point a year until it reaches at least 10%.</p>
+<p>We modeled that path for our worker: start at 3%, add one point each year, and stop at 10% in year eight. The balance at 67 comes to about $1,365,000, compared with $524,000 for staying at 3% and $1,513,000 for starting at 10% right away. Because each step lines up with a 3% raise, take-home pay keeps growing in most years even as the savings rate climbs. Timing the increase with your raise is an easy way to save more without feeling a pay cut.</p>
+
+<h2>So how much should you contribute?</h2>
+<p>Start with enough to get the full employer match, because nothing else in your finances pays back as fast. From there, a target in the range of 10% to 15% of pay, counting the match, is a common rule of thumb for someone starting around 30. Starting later, or hoping to retire earlier, points to the higher end or above. If you also carry high-interest credit card debt, paying that down beside the match can be the better use of extra money, since a card charging over 20% costs more than most investments earn.</p>
+<p>The IRS caps your own 401(k) contributions at $24,500 for 2026, with an extra $8,000 for workers 50 and older and $11,250 for ages 60 to 63. Most people never get close, so the limit is rarely the thing holding a savings rate down.</p>
+<p>Run your own salary, match and balance in the <a href="401k-calculator.html">401(k) calculator</a>, which applies the current limits and shows how much of the result comes from you, your employer and growth. To see how money saved outside the plan could grow, try the <a href="compound-interest-calculator.html">compound interest calculator</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: November 2026. Projections are estimates based on the stated assumptions, not a guarantee of future returns or financial advice.</p>
+</article>""",
+        "faq": [
+            ("What percent should I put in my 401(k)?",
+             "At least enough to get your full employer match, then aim for 10% to 15% of pay including the match if you can. In our example, a 30-year-old earning $60,000 who saves 10% with a 50% match up to 6% could reach about $1.5 million at 67 at a 6% return, or about $607,000 in today's dollars."),
+            ("Is 6% enough for a 401(k)?",
+             "It is often enough to get the full match, which is the most valuable step. On its own it may fall short for retirement. In our example, 6% grows to about $420,000 in today's dollars by 67, against about $607,000 at 10%."),
+            ("How much does a 401(k) contribution reduce my paycheck?",
+             "Less than the amount you save, because traditional contributions are taken before federal income tax. On $60,000 paid every two weeks, a 6% contribution puts $138 into the account and lowers take-home pay by about $122 in the 12% bracket."),
+            ("Is it too late to start a 401(k) at 45?",
+             "No, but you will need a higher rate. Saving 10% from 45 to 67 in our example grows to about $452,000, a third of what starting at 30 produces. Catch-up contributions after 50 let you put in more than the regular limit."),
+            ("What is the 401(k) contribution limit for 2026?",
+             "The IRS limit for employee contributions is $24,500. Workers 50 and older can add $8,000, and those aged 60 to 63 can add $11,250 instead. Employer matching contributions do not count toward your personal limit."),
+        ],
+    },
+    "salary-after-taxes-2026.html": {
+        "title": "How Much Is $50,000, $75,000 or $100,000 a Year After Taxes? 2026 Tables",
+        "description": "Take-home pay in 2026 for salaries from $40,000 to $200,000, what state income tax does to a $75,000 paycheck, and how much a raise or a 401(k) changes it.",
+        "related": "paycheck-calculator.html",
+        "published": "2026-12-01",
+        "body": """<article class="prose">
+<h1>How much is my salary after taxes in 2026?</h1>
+<p class="lede">A job offer is quoted before taxes. Your bank account sees what is left after federal income tax, Social Security, Medicare and, in most states, state income tax. Here is how big that gap is at common salaries.</p>
+
+<p>The gap is larger than many people expect, and it is not a fixed share. It grows with income, it changes a lot from state to state, and it depends on what you put into a 401(k). We ran a range of salaries through the same 2026 tax tables our <a href="paycheck-calculator.html">paycheck calculator</a> uses, so you can see the take-home figure without entering anything first.</p>
+
+<h2>The assumptions</h2>
+<p>Unless a section says otherwise, every example is a single filer who takes the standard deduction, has no other income, makes no pre-tax contributions and lives in a state without an income tax on wages, such as Texas or Florida. That isolates the federal part, which everyone pays. The 2026 standard deduction is $16,100 for a single filer and $32,200 for a married couple filing jointly, according to the IRS. Social Security takes 6.2% of wages up to $184,500 in 2026, the limit set by the Social Security Administration, and Medicare takes 1.45% of all wages.</p>
+<p>The results are yearly tax, not paycheck withholding. Your employer withholds based on your W-4, so the amount taken from each check can be a little higher or lower, and the difference comes back as a refund or a balance due in April. Tax credits, such as the child tax credit, are left out; they would raise take-home pay for people who qualify.</p>
+
+<h2>Take-home pay by salary, single filer, no state income tax</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Salary</th><th>Federal taxes</th><th>Take-home</th><th>Monthly</th></tr></thead>
+<tbody>
+<tr><td>$40,000</td><td>$5,680</td><td>$34,320</td><td>$2,860</td></tr>
+<tr><td>$50,000</td><td>$7,645</td><td>$42,355</td><td>$3,530</td></tr>
+<tr><td>$60,000</td><td>$9,610</td><td>$50,390</td><td>$4,199</td></tr>
+<tr><td>$75,000</td><td>$13,408</td><td>$61,592</td><td>$5,133</td></tr>
+<tr><td>$100,000</td><td>$20,820</td><td>$79,180</td><td>$6,598</td></tr>
+<tr><td>$125,000</td><td>$28,296</td><td>$96,704</td><td>$8,059</td></tr>
+<tr><td>$150,000</td><td>$36,209</td><td>$113,791</td><td>$9,483</td></tr>
+<tr><td>$200,000</td><td>$51,073</td><td>$148,927</td><td>$12,411</td></tr>
+</tbody></table></div>
+<p>At $50,000 you keep about 85% of your pay. At $100,000 you keep about 79%, and at $200,000 about 74.5%. Those shares are your effective tax rate turned around: 15.3%, 20.8% and 25.5% of gross pay going to federal taxes.</p>
+<p>Federal taxes here means income tax plus Social Security and Medicare, and at lower salaries the second part is as big as the first or bigger. At $40,000, income tax is $2,620 while Social Security and Medicare take $3,060. At $50,000 the two are nearly equal, $3,820 and $3,825. Those two taxes have no standard deduction, so they apply from the first dollar, which is why the effective rate never falls much below 7.65% even for low earners. At the other end, the Social Security part stops growing once wages pass $184,500, so at $200,000 those two taxes come to $14,339, about 7.2% of pay rather than 7.65%.</p>
+
+<h2>Why a bigger salary does not mean a lower paycheck</h2>
+<p>A common worry is that a raise will push you into a higher bracket and leave you with less. That cannot happen with federal income tax. The higher rate only applies to the dollars above the bracket line, not to your whole salary. A single filer earning $75,000 in 2026 has $58,900 of taxable income after the standard deduction. The first $12,400 is taxed at 10%, the next $38,000 at 12%, and only the last $8,500 at 22%. That adds up to $7,670, or about 10% of the salary, even though the top bracket reached is 22%.</p>
+<p>The rate that matters for a raise is that top, or marginal, rate plus 7.65% for Social Security and Medicare. Here is how much of a $5,000 raise you would actually keep.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Salary before the raise</th><th>Kept in Texas</th><th>Kept in California</th></tr></thead>
+<tbody>
+<tr><td>$45,000</td><td>$4,018 (80%)</td><td>$3,757 (75%)</td></tr>
+<tr><td>$70,000</td><td>$3,518 (70%)</td><td>$3,118 (62%)</td></tr>
+<tr><td>$100,000</td><td>$3,518 (70%)</td><td>$3,052 (61%)</td></tr>
+<tr><td>$130,000</td><td>$3,418 (68%)</td><td>$2,952 (59%)</td></tr>
+</tbody></table></div>
+<p>Even in the worst row you keep well over half of the raise. When you weigh a raise against extra hours, a longer commute or a move, use these kept amounts rather than the headline number.</p>
+
+<h2>What your state takes from a $75,000 salary</h2>
+<p>Nine states, including Texas, Florida, Washington and Tennessee, do not tax wages. Everywhere else, the state takes another slice, and the size of that slice varies far more than most people assume. The table uses the 2026 state brackets, deductions and exemptions built into our paycheck calculator, for a single filer with no pre-tax deductions. City and county income taxes, which apply in places like New York City and many towns in Pennsylvania, Ohio and Michigan, are not included.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>State</th><th>State income tax</th><th>Take-home per year</th><th>Per month</th></tr></thead>
+<tbody>
+<tr><td>Texas, Florida (none)</td><td>$0</td><td>$61,592</td><td>$5,133</td></tr>
+<tr><td>Ohio</td><td>$1,280</td><td>$60,312</td><td>$5,026</td></tr>
+<tr><td>Arizona</td><td>$1,666</td><td>$59,926</td><td>$4,994</td></tr>
+<tr><td>Pennsylvania</td><td>$2,302</td><td>$59,290</td><td>$4,941</td></tr>
+<tr><td>North Carolina</td><td>$2,484</td><td>$59,109</td><td>$4,926</td></tr>
+<tr><td>California</td><td>$2,788</td><td>$58,805</td><td>$4,900</td></tr>
+<tr><td>Georgia</td><td>$3,270</td><td>$58,323</td><td>$4,860</td></tr>
+<tr><td>New York</td><td>$3,453</td><td>$58,140</td><td>$4,845</td></tr>
+<tr><td>Illinois</td><td>$3,568</td><td>$58,025</td><td>$4,835</td></tr>
+<tr><td>Oregon</td><td>$5,733</td><td>$55,860</td><td>$4,655</td></tr>
+</tbody></table></div>
+<p>California surprises people. Its top rates are the highest in the country, but they start at very high incomes, so at $75,000 a single filer there pays less state tax than one in Georgia or Illinois. Oregon goes the other way: its rates climb quickly, and at this salary it takes about $478 a month, more than twice what California takes.</p>
+<p>The ranking shifts as income rises. At $120,000 the California figure grows to $6,930 a year, ahead of New York at $6,040 and Illinois at $5,795, while Oregon reaches $9,670. If you are comparing job offers in two states, run both salaries through the <a href="paycheck-calculator.html">paycheck calculator</a> with the right state selected instead of relying on a state's reputation.</p>
+
+<h2>How a 401(k) changes take-home pay</h2>
+<p>Traditional 401(k) contributions come out before federal income tax, so each dollar you save shrinks your paycheck by less than a dollar. They do not reduce Social Security and Medicare tax. Here is a $75,000 salary in Texas, paid every two weeks, at different contribution rates. The 2026 limit on employee contributions is $24,500, per the IRS, which none of these rows reach.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rate</th><th>Saved</th><th>Take-home</th><th>Tax avoided</th></tr></thead>
+<tbody>
+<tr><td>0%</td><td>$0</td><td>$61,592</td><td>$0</td></tr>
+<tr><td>3%</td><td>$2,250</td><td>$59,838</td><td>$495</td></tr>
+<tr><td>6%</td><td>$4,500</td><td>$58,082</td><td>$990</td></tr>
+<tr><td>10%</td><td>$7,500</td><td>$55,742</td><td>$1,650</td></tr>
+<tr><td>15%</td><td>$11,250</td><td>$52,542</td><td>$2,200</td></tr>
+</tbody></table></div>
+<p>Saving 6% puts $4,500 a year into the account but lowers each biweekly paycheck by only $135. Up to 10%, every contributed dollar saves 22 cents of federal tax, because it comes off the top of the 22% bracket. At 15% the contributions dip into the 12% bracket, so the saving per extra dollar drops. In a state with an income tax the saving is usually bigger: in California the same 6% lowers take-home pay by $3,150 instead of $3,510. Pennsylvania and New Jersey are exceptions, because they still tax 401(k) contributions at the state level.</p>
+<p>The tax is postponed, not erased. You pay income tax when you withdraw the money in retirement. A Roth 401(k) works the other way, with no deduction now and tax-free withdrawals later. Our <a href="401k-calculator.html">401(k) calculator</a> shows what each contribution rate could grow to.</p>
+
+<h2>Married couples</h2>
+<p>Filing jointly doubles the standard deduction and the width of the lower brackets. A single earner supporting a household gets the biggest benefit. On a $100,000 salary in a state without income tax, a married couple filing jointly keeps $84,710 a year, against $79,180 for a single filer, a difference of about $460 a month. At $150,000 the joint return keeps $123,185, compared with $113,791 for a single filer. When both spouses work, the benefit is smaller, and the W-4 needs care so that withholding from two jobs does not fall short.</p>
+
+<h2>Turning hourly pay into take-home pay</h2>
+<p>If you are paid by the hour, multiply your rate by 2,080, the hours in a full-time year, to get a salary, then use the tables above. A $25 hourly job works out to $52,000 a year and about $43,962 after federal taxes for a single filer with no state income tax, or roughly $21 for every hour worked. A $40 rate becomes $83,200 and about $67,361 after tax. The <a href="salary-to-hourly-calculator.html">salary to hourly calculator</a> handles the conversion for other schedules, including unpaid weeks off.</p>
+
+<h2>Getting your own number</h2>
+<p>The tables give a quick sense of scale, but your paycheck also depends on health insurance premiums, 401(k) contributions, your filing status and your state. The <a href="paycheck-calculator.html">paycheck calculator</a> takes all of these, shows the amount per paycheck for weekly, biweekly, semimonthly or monthly pay, and splits it into federal, state, Social Security and Medicare. If your actual check is far from the estimate, the IRS Tax Withholding Estimator can tell you whether to change your W-4.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning based on 2026 tax rules, not tax advice.</p>
+</article>""",
+        "faq": [
+            ("How much is $75,000 a year after taxes?",
+             "For a single filer in a state with no income tax, about $61,592 a year in 2026, which is $5,133 a month or $2,369 every two weeks. In the states we compared, state income tax lowers that by about $1,300 to $5,700 a year."),
+            ("How much is $100,000 a year after taxes?",
+             "About $79,180 a year for a single filer with no state income tax, or $6,598 a month. Federal income tax is $13,170 and Social Security and Medicare are $7,650. A married couple filing jointly on one $100,000 salary keeps about $84,710."),
+            ("What percentage of my paycheck goes to taxes?",
+             "For a single filer with no state income tax, federal income tax plus Social Security and Medicare take about 15% of a $50,000 salary, 21% of $100,000 and about a quarter of $200,000. State income tax adds anywhere from nothing to several more percentage points."),
+            ("Will a raise put me in a higher tax bracket and lower my take-home pay?",
+             "No. A higher federal bracket only applies to the income above the bracket line. A single filer earning $70,000 who gets a $5,000 raise keeps about $3,518 of it in Texas and about $3,118 in California."),
+            ("Why is my paycheck different from these numbers?",
+             "Paychecks are based on withholding from your W-4, and they also reflect health insurance, retirement contributions, local taxes and other deductions. The tables show yearly tax for a simple case. Enter your own details in the paycheck calculator for a closer estimate."),
         ],
     },
     "how-much-will-500-a-month-grow.html": {
