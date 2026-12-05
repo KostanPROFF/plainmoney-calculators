@@ -533,6 +533,31 @@
       "question": "What is the 401(k) contribution limit for 2026?",
       "answer": "The IRS limit for employee contributions is $24,500. Workers 50 and older can add $8,000, and those aged 60 to 63 can add $11,250 instead. Employer matching contributions do not count toward your personal limit.",
       "url": "https://plainmoneycalc.com/how-much-should-i-contribute-to-my-401k"
+    },
+    {
+      "question": "How much is $75,000 a year after taxes?",
+      "answer": "For a single filer in a state with no income tax, about $61,592 a year in 2026, which is $5,133 a month or $2,369 every two weeks. In the states we compared, state income tax lowers that by about $1,300 to $5,700 a year.",
+      "url": "https://plainmoneycalc.com/salary-after-taxes-2026"
+    },
+    {
+      "question": "How much is $100,000 a year after taxes?",
+      "answer": "About $79,180 a year for a single filer with no state income tax, or $6,598 a month. Federal income tax is $13,170 and Social Security and Medicare are $7,650. A married couple filing jointly on one $100,000 salary keeps about $84,710.",
+      "url": "https://plainmoneycalc.com/salary-after-taxes-2026"
+    },
+    {
+      "question": "What percentage of my paycheck goes to taxes?",
+      "answer": "For a single filer with no state income tax, federal income tax plus Social Security and Medicare take about 15% of a $50,000 salary, 21% of $100,000 and about a quarter of $200,000. State income tax adds anywhere from nothing to several more percentage points.",
+      "url": "https://plainmoneycalc.com/salary-after-taxes-2026"
+    },
+    {
+      "question": "Will a raise put me in a higher tax bracket and lower my take-home pay?",
+      "answer": "No. A higher federal bracket only applies to the income above the bracket line. A single filer earning $70,000 who gets a $5,000 raise keeps about $3,518 of it in Texas and about $3,118 in California.",
+      "url": "https://plainmoneycalc.com/salary-after-taxes-2026"
+    },
+    {
+      "question": "Why is my paycheck different from these numbers?",
+      "answer": "Paychecks are based on withholding from your W-4, and they also reflect health insurance, retirement contributions, local taxes and other deductions. The tables show yearly tax for a simple case. Enter your own details in the paycheck calculator for a closer estimate.",
+      "url": "https://plainmoneycalc.com/salary-after-taxes-2026"
     }
   ]
 }
