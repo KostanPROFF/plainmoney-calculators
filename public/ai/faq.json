@@ -583,6 +583,31 @@
       "question": "Should I account for inflation?",
       "answer": "Yes, for long goals. A simple way is to subtract expected inflation from your rate. At 7% with 3% inflation, $500 a month for 30 years is worth about $251,000 in today's dollars, not $610,000.",
       "url": "https://plainmoneycalc.com/how-much-will-500-a-month-grow"
+    },
+    {
+      "question": "What is the monthly payment on a $10,000 personal loan?",
+      "answer": "It depends on the rate and term. At 12%, it is about $471 over 24 months, $332 over 36 months and $222 over 60 months. At 24%, the same terms cost about $529, $392 and $288 a month.",
+      "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
+    },
+    {
+      "question": "How much interest will I pay on a $10,000 loan?",
+      "answer": "At 12% over 36 months, about $1,960. At 12% over 60 months, about $3,350. At 24% over 60 months, about $7,260, assuming no fees and on-time payments.",
+      "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
+    },
+    {
+      "question": "Is a 5% origination fee worth it?",
+      "answer": "Only if the rate is low enough to make up for it. At 12% over 36 months, a 5% fee raises the APR to about 15.6%. A no-fee loan at 15% or less would be cheaper over that term.",
+      "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
+    },
+    {
+      "question": "Is it better to take a longer term for a lower payment?",
+      "answer": "A longer term lowers the payment but raises total interest. At 12%, 60 months instead of 36 saves about $110 a month and costs about $1,390 more in interest. Choose the shortest term you can comfortably afford.",
+      "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
+    },
+    {
+      "question": "Do I get the origination fee back if I pay off early?",
+      "answer": "Usually not. The fee is charged up front and is not refunded, so paying off early saves interest but makes the fee a larger share of what the loan cost you.",
+      "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
     }
   ]
 }
