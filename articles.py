@@ -661,4 +661,105 @@ ARTICLES = {
              "Yes, for long goals. A simple way is to subtract expected inflation from your rate. At 7% with 3% inflation, $500 a month for 30 years is worth about $251,000 in today's dollars, not $610,000."),
         ],
     },
+    "how-much-does-a-10000-personal-loan-cost.html": {
+        "title": "How Much Does a $10,000 Personal Loan Cost? Payments by Rate and Term",
+        "description": "Monthly payments and total interest on a $10,000 personal loan at 8% to 30%, how origination fees raise the APR, and what early payoff really saves.",
+        "related": "personal-loan-calculator.html",
+        "published": "2026-12-08",
+        "body": """<article class="prose">
+<h1>How much does a $10,000 personal loan cost?</h1>
+<p class="lede">At 12% over three years, a $10,000 personal loan costs about $1,960 in interest. At 24% over five years, it costs about $7,260. Same amount borrowed, nearly four times the price.</p>
+
+<p>Personal loan offers are easy to get and hard to compare. One lender quotes a low rate with a fee, another a higher rate without one, and a third pushes a long term with a small payment. This guide works through the numbers for a $10,000 loan so you can see which of those choices actually moves the cost. Every figure comes from the same formulas our <a href="personal-loan-calculator.html">personal loan calculator</a> uses, so you can rerun any of them with your own offer.</p>
+
+<h2>The assumptions</h2>
+<p>Each example is a standard fixed-rate installment loan with equal monthly payments, which is how most personal loans in the US are set up. Interest is charged monthly on the remaining balance. Unless a section says otherwise, there is no origination fee, no late fee and no prepayment penalty, and you make every payment on time.</p>
+<p>The rates of 8% to 30% are round numbers that span what borrowers with very different credit can see. They are not a quote and not a market average. Your own rate depends mostly on your credit score, your income and your existing debts, and the only way to know it is to check offers from lenders.</p>
+
+<h2>Monthly payment by rate and term</h2>
+<p>Here is what $10,000 costs each month at five rates and three common terms.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rate</th><th>24 months</th><th>36 months</th><th>60 months</th></tr></thead>
+<tbody>
+<tr><td>8%</td><td>$452.27</td><td>$313.36</td><td>$202.76</td></tr>
+<tr><td>12%</td><td>$470.73</td><td>$332.14</td><td>$222.44</td></tr>
+<tr><td>18%</td><td>$499.24</td><td>$361.52</td><td>$253.93</td></tr>
+<tr><td>24%</td><td>$528.71</td><td>$392.33</td><td>$287.68</td></tr>
+<tr><td>30%</td><td>$559.13</td><td>$424.52</td><td>$323.53</td></tr>
+</tbody></table></div>
+<p>Notice how little the rate changes the payment on a short loan. Over 24 months, going from 8% to 30% adds about $107 a month. The term changes it far more: at 12%, stretching from 24 to 60 months cuts the payment by almost $250. That is why lenders like to talk about the monthly figure. It hides the part that costs you the most.</p>
+
+<h2>Total interest by rate and term</h2>
+<p>The same loans, looked at by the interest you pay over the whole life of the loan.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rate</th><th>24 months</th><th>36 months</th><th>60 months</th></tr></thead>
+<tbody>
+<tr><td>8%</td><td>$855</td><td>$1,281</td><td>$2,166</td></tr>
+<tr><td>12%</td><td>$1,298</td><td>$1,957</td><td>$3,347</td></tr>
+<tr><td>18%</td><td>$1,982</td><td>$3,015</td><td>$5,236</td></tr>
+<tr><td>24%</td><td>$2,689</td><td>$4,124</td><td>$7,261</td></tr>
+<tr><td>30%</td><td>$3,419</td><td>$5,283</td><td>$9,412</td></tr>
+</tbody></table></div>
+<p>Now the picture flips. At 30% over five years, you pay almost as much in interest as you borrowed. At 12%, choosing 60 months over 36 lowers the payment by about $110 but adds about $1,390 of interest.</p>
+<p>A useful way to read the two tables together: pick the shortest term whose payment fits comfortably in your budget, not the longest term the lender offers. If the 36-month payment is a stretch but the 48-month one is fine, 48 months is a reasonable middle. At 12%, that is $263.34 a month and about $2,640 of interest.</p>
+
+<h2>How an origination fee changes the real rate</h2>
+<p>Many online lenders charge an origination fee, a one-time charge that is usually subtracted from the money you receive. You still repay the full $10,000 plus interest, but you only get, say, $9,500 in your account. That is why the Truth in Lending Act requires lenders to show the annual percentage rate (APR), which folds the fee into a single yearly cost.</p>
+<p>What surprised us when we ran the numbers is how much the term matters here. The fee is paid once, so a short loan spreads it over fewer months and the APR jumps. These are all $10,000 loans at a 12% interest rate.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Fee</th><th>12 months</th><th>36 months</th><th>60 months</th></tr></thead>
+<tbody>
+<tr><td>None</td><td>12.00%</td><td>12.00%</td><td>12.00%</td></tr>
+<tr><td>3%</td><td>17.82%</td><td>14.13%</td><td>13.35%</td></tr>
+<tr><td>5%</td><td>21.86%</td><td>15.61%</td><td>14.28%</td></tr>
+<tr><td>8%</td><td>28.14%</td><td>17.90%</td><td>15.74%</td></tr>
+</tbody></table></div>
+<p>An 8% fee on a one-year loan turns a 12% rate into an APR above 28%. On a five-year loan the same fee adds less than four points. So if you plan to borrow briefly, a no-fee loan at a somewhat higher rate is often the cheaper choice. Compare offers by APR for the term you will actually choose, not by the advertised interest rate.</p>
+<p>In dollars, the fee is easy to see. At 12% over 36 months, total interest is $1,957 with no fee. Add a 3% fee and the full cost of borrowing is $2,257, a 5% fee makes it $2,457, and an 8% fee makes it $2,757.</p>
+
+<h2>If you need the full $10,000 in hand</h2>
+<p>When the fee comes out of the loan, you have to borrow a little more to end up with the amount you need. Divide the cash you need by one minus the fee rate. These figures assume 12% over 36 months.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Fee</th><th>Borrow</th><th>Payment</th><th>Total cost</th></tr></thead>
+<tbody>
+<tr><td>3%</td><td>$10,309</td><td>$342.42</td><td>$2,327</td></tr>
+<tr><td>5%</td><td>$10,526</td><td>$349.62</td><td>$2,586</td></tr>
+<tr><td>8%</td><td>$10,870</td><td>$361.03</td><td>$2,997</td></tr>
+</tbody></table></div>
+<p>Total cost here means the fee plus all the interest. Borrowing extra to cover the fee means you also pay interest on the fee, which is why these totals are a bit higher than the ones in the previous section.</p>
+
+<h2>What paying early actually saves</h2>
+<p>Because interest is charged on the remaining balance, extra payments cut the cost of a personal loan directly. Take $10,000 at 15% over 60 months. The payment is $237.90 and, paid on schedule, total interest is about $4,274.</p>
+<p>Add $100 to every payment and the loan is gone in 38 months instead of 60, with about $2,565 of interest. That saves roughly $1,709. Paying the loan off in one go after 24 months works too: by then you have paid about $2,572 of interest, the balance is about $6,863, and clearing it skips the remaining $1,702 of interest.</p>
+<p>The one thing early payoff does not give back is an origination fee. If that same loan had a 5% fee, its APR over the full five years would be 17.35%. Pay it off after 24 months and the effective rate on what you borrowed rises to about 18.5%, and after 12 months to about 21%. Paying early still saves money in dollars, but the fee weighs more on a short loan, the same pattern as in the fee table. If you already expect to repay quickly, that is one more reason to look for a loan with no fee.</p>
+<p>Most personal lenders do not charge a prepayment penalty, but check the loan agreement before you sign. The Truth in Lending disclosure you receive should say whether one applies.</p>
+
+<h2>Getting a lower rate before you sign</h2>
+<p>The rate is set mainly by your credit, so the cheapest move is often small and early. Check your credit reports for errors, which you can get free from each of the three nationwide bureaus through AnnualCreditReport.com. Paying down card balances before you apply can lower your credit utilization and, with it, the rate you are offered.</p>
+<p>Lenders also look at your debt-to-income ratio, the share of your gross monthly income that goes to debt payments. Run yours through the <a href="debt-to-income-calculator.html">debt-to-income calculator</a> with the new payment included, because a loan that pushes the ratio too high can be declined or priced higher.</p>
+<p>Finally, compare more than one offer. Many lenders let you see an estimated rate with a soft credit check, which does not affect your score. Credit unions are worth including, as they often have lower rates and smaller fees than online lenders.</p>
+
+<h2>Is a personal loan the right tool?</h2>
+<p>A personal loan makes the most sense when it replaces more expensive debt or pays for something you need with a clear end date. Moving a credit card balance to a lower-rate installment loan can save a lot of interest, and the <a href="credit-card-payoff-calculator.html">credit card payoff calculator</a> shows what the cards would cost if you kept paying them as they are. It makes less sense for spending you could save up for over a few months, since even a good rate adds hundreds of dollars to the price.</p>
+<p>To test your own offer, enter the amount, rate, term and fee in the <a href="personal-loan-calculator.html">personal loan calculator</a>. It shows the payment, the total interest, the cash you actually receive and the true APR side by side.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning and assume a fixed rate with on-time payments. Your actual rate, fees and terms come from the lender's disclosure.</p>
+</article>""",
+        "faq": [
+            ("What is the monthly payment on a $10,000 personal loan?",
+             "It depends on the rate and term. At 12%, it is about $471 over 24 months, $332 over 36 months and $222 over 60 months. At 24%, the same terms cost about $529, $392 and $288 a month."),
+            ("How much interest will I pay on a $10,000 loan?",
+             "At 12% over 36 months, about $1,960. At 12% over 60 months, about $3,350. At 24% over 60 months, about $7,260, assuming no fees and on-time payments."),
+            ("Is a 5% origination fee worth it?",
+             "Only if the rate is low enough to make up for it. At 12% over 36 months, a 5% fee raises the APR to about 15.6%. A no-fee loan at 15% or less would be cheaper over that term."),
+            ("Is it better to take a longer term for a lower payment?",
+             "A longer term lowers the payment but raises total interest. At 12%, 60 months instead of 36 saves about $110 a month and costs about $1,390 more in interest. Choose the shortest term you can comfortably afford."),
+            ("Do I get the origination fee back if I pay off early?",
+             "Usually not. The fee is charged up front and is not refunded, so paying off early saves interest but makes the fee a larger share of what the loan cost you."),
+        ],
+    },
 }
