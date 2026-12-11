@@ -608,6 +608,31 @@
       "question": "Do I get the origination fee back if I pay off early?",
       "answer": "Usually not. The fee is charged up front and is not refunded, so paying off early saves interest but makes the fee a larger share of what the loan cost you.",
       "url": "https://plainmoneycalc.com/how-much-does-a-10000-personal-loan-cost"
+    },
+    {
+      "question": "What is the maximum debt-to-income ratio for a mortgage?",
+      "answer": "For conventional loans sold to Fannie Mae, the maximum is 50% when the loan goes through Desktop Underwriter, and 36% to 45% when it is underwritten manually. Other programs and individual lenders set their own limits.",
+      "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
+    },
+    {
+      "question": "Is 43% DTI still the limit?",
+      "answer": "Not for most loans. The 43% figure came from the original qualified mortgage rule, which has since changed. Federal Reserve Bank of St. Louis research found almost no jump in denial rates at 43% in 2024, while denials rose sharply above 50%.",
+      "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
+    },
+    {
+      "question": "How much debt can I have on a $75,000 salary?",
+      "answer": "About $2,250 a month at 36% DTI, $2,688 at 43% and $3,125 at 50%. Those totals include the new mortgage payment with taxes and insurance, so existing debts reduce what is left for the house.",
+      "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
+    },
+    {
+      "question": "Does paying down my car loan lower my DTI?",
+      "answer": "Usually not, because the monthly payment stays the same until the loan is paid off. Paying off a small loan completely, or bringing a card balance to zero, removes the payment and lowers the ratio right away.",
+      "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
+    },
+    {
+      "question": "Do student loans in deferment count toward DTI?",
+      "answer": "Yes. Under Fannie Mae's rules, the lender may use 1% of the balance or a fully amortizing payment. On a $40,000 balance, 1% adds $400 a month even if you currently pay nothing.",
+      "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
     }
   ]
 }
