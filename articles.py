@@ -762,4 +762,89 @@ ARTICLES = {
              "Usually not. The fee is charged up front and is not refunded, so paying off early saves interest but makes the fee a larger share of what the loan cost you."),
         ],
     },
+    "how-much-debt-can-i-have-to-buy-a-house.html": {
+        "title": "How Much Debt Can I Have and Still Buy a House? DTI Limits by Income",
+        "description": "Maximum monthly debt at 36%, 43% and 50% DTI for incomes from $48,000 to $120,000, how much mortgage each $100 of debt costs you, and which payoff lowers DTI fastest.",
+        "related": "debt-to-income-calculator.html",
+        "published": "2026-12-11",
+        "body": """<article class="prose">
+<h1>How much debt can I have and still buy a house?</h1>
+<p class="lede">On a $75,000 salary, lenders that cap your debt-to-income ratio at 43% will accept about $2,688 a month of total debt payments, new mortgage included. At 50%, the cap rises to about $3,125. Every car or card payment you already have comes out of that same number.</p>
+
+<p>Your debt-to-income ratio, or DTI, is the share of your gross monthly income that goes to required debt payments. It is one of the first things a mortgage lender checks, and it is the reason two people with the same salary can get very different approvals. This guide turns the common DTI limits into dollar amounts, shows what an existing payment does to the mortgage you can get, and walks through which debts are worth paying off before you apply. All figures come from the same simple formula our <a href="debt-to-income-calculator.html">debt-to-income calculator</a> uses: total monthly debt payments divided by gross monthly income.</p>
+
+<h2>Which limit actually applies</h2>
+<p>You will often read that 43% is the magic number. It comes from the federal ability-to-repay rules, which for years tied the general qualified mortgage definition to a 43% DTI. That rule was later changed to a price-based test, and in practice the limits you meet today depend on the loan program and how it is underwritten.</p>
+<p>For conventional loans sold to Fannie Mae, the Selling Guide sets the maximum DTI at 36% for manually underwritten loans, up to 45% if the borrower meets credit score and reserve requirements, and 50% for loans run through Fannie Mae's automated system, Desktop Underwriter. Most conventional applications today go through automated underwriting, so 50% is the outer edge for many borrowers, though the system can still decline a file below that if other parts of it are weak.</p>
+<p>Research from the Federal Reserve Bank of St. Louis supports this. Looking at more than 30 million home purchase applications from 2018 to 2024, the authors found that in 2024 denial rates stayed between roughly 8% and 10% across the 20% to 50% DTI range, with almost no jump at 43%. Above 50%, denials rose sharply, and above 60% more than 80% of applicants were turned down.</p>
+<p>So a practical way to read the numbers is this: 36% or below is comfortable for almost any lender, up to 43% is normal, 43% to 50% can work with good credit and savings, and above 50% most applications fail.</p>
+
+<h2>Maximum monthly debt by income</h2>
+<p>Here is the total monthly debt payment each limit allows at five salaries. These are gross figures, before taxes, because lenders use gross income. The amounts include the full new housing payment: principal, interest, property taxes, homeowners insurance and any HOA dues or mortgage insurance.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Salary</th><th>36% DTI</th><th>43% DTI</th><th>50% DTI</th></tr></thead>
+<tbody>
+<tr><td>$48,000</td><td>$1,440</td><td>$1,720</td><td>$2,000</td></tr>
+<tr><td>$60,000</td><td>$1,800</td><td>$2,150</td><td>$2,500</td></tr>
+<tr><td>$75,000</td><td>$2,250</td><td>$2,688</td><td>$3,125</td></tr>
+<tr><td>$90,000</td><td>$2,700</td><td>$3,225</td><td>$3,750</td></tr>
+<tr><td>$120,000</td><td>$3,600</td><td>$4,300</td><td>$5,000</td></tr>
+</tbody></table></div>
+<p>The gap between the limits is bigger than it looks. At $75,000, moving from 36% to 50% frees up $875 a month. That is roughly the payment on a car loan and a student loan together, or a meaningful chunk of a mortgage.</p>
+<p>Being allowed to borrow up to 50% does not mean you should. A family spending half of its gross pay on debt has much less left after taxes, retirement savings and everyday bills than the ratio suggests. Our <a href="home-affordability-calculator.html">home affordability calculator</a> starts from a more conservative 28% housing ratio for that reason.</p>
+
+<h2>What your current debts leave for the house</h2>
+<p>Because the limit covers all debts together, whatever you already owe each month reduces what is left for the mortgage dollar for dollar. Take the same $75,000 salary, or $6,250 a month, and four levels of existing payments.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Other debts</th><th>36% DTI</th><th>43% DTI</th><th>50% DTI</th></tr></thead>
+<tbody>
+<tr><td>$0</td><td>$2,250</td><td>$2,688</td><td>$3,125</td></tr>
+<tr><td>$400</td><td>$1,850</td><td>$2,288</td><td>$2,725</td></tr>
+<tr><td>$800</td><td>$1,450</td><td>$1,888</td><td>$2,325</td></tr>
+<tr><td>$1,200</td><td>$1,050</td><td>$1,488</td><td>$1,925</td></tr>
+</tbody></table></div>
+<p>Each cell is the most you could spend on the full housing payment. With $1,200 of car, student loan and card payments, a buyer held to 36% has only $1,050 left, and after property taxes and insurance that supports only a small loan. The same buyer with no other debt has more than twice as much room.</p>
+
+<h2>How much mortgage each $100 of debt costs you</h2>
+<p>It helps to translate a monthly payment into the loan amount it crowds out. If you are at your DTI limit, every $100 of other debt is $100 less you can put toward principal and interest. This table converts that into the size of a 30-year fixed mortgage at three interest rates, assuming taxes and insurance stay the same.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Monthly debt</th><th>At 5.5%</th><th>At 6.5%</th><th>At 7.5%</th></tr></thead>
+<tbody>
+<tr><td>$100</td><td>$17,612</td><td>$15,821</td><td>$14,302</td></tr>
+<tr><td>$300</td><td>$52,837</td><td>$47,463</td><td>$42,905</td></tr>
+<tr><td>$500</td><td>$88,061</td><td>$79,105</td><td>$71,509</td></tr>
+</tbody></table></div>
+<p>A $500 car payment, which is not unusual for a newer vehicle, can cost you about $79,000 of borrowing power at 6.5%. That is the trade many buyers make without noticing: a car bought the year before a home purchase can shrink the house budget more than the car itself cost. You can check the payment side of this with the <a href="mortgage-calculator.html">mortgage calculator</a>.</p>
+
+<h2>Paying off the right debt first</h2>
+<p>If your ratio is a little too high, a lump sum of savings can bring it down, but only if it removes a payment. DTI counts monthly payments, not balances, so paying down a large loan usually does nothing until it is gone.</p>
+<p>Here is an example. A buyer earns $6,250 a month and plans a $1,900 housing payment. They also have a $480 car payment, a $250 student loan payment, a personal loan with about $2,000 left and a $185 payment, and two credit cards with minimums of $60 and $150. Total payments are $3,025, a DTI of 48.4%. They have $2,000 they could use.</p>
+<p>Putting the $2,000 toward the car loan principal leaves the car payment at $480, so the DTI stays at 48.4%. Paying off the personal loan removes $185 and brings the ratio to 45.4%. Paying off a $2,000 card balance with a $60 minimum gets it to 47.4%. The best use of the money for DTI purposes is the small loan with the large payment, even though the card probably charges a higher interest rate.</p>
+<p>That last point matters for your wallet too. Once the mortgage is closed, the card is often the better target for extra cash, and the <a href="credit-card-payoff-calculator.html">credit card payoff calculator</a> shows how much interest each extra dollar saves. Before closing, the goal is the ratio.</p>
+
+<h2>Debts that count in ways people do not expect</h2>
+<p>Lenders follow written rules for payments that are not obvious from your statements. Under Fannie Mae's guide, if a student loan is in deferment or forbearance, the lender may count 1% of the balance as the monthly payment, or a fully amortizing payment based on the loan terms. On a $40,000 balance, the 1% method adds $400 a month to your debts even if you currently pay nothing. If you are on an income-driven plan with a documented $0 payment, the lender can use $0.</p>
+<p>Credit cards are counted at the minimum payment on your credit report. If no minimum is reported, the lender may use 5% of the balance, which on a $5,000 balance is $250 a month. Paying a card to zero before the lender pulls your report removes it entirely.</p>
+<p>Installment loans with ten or fewer payments left can generally be left out, unless the payment is large enough to affect your ability to pay. A car loan with nine payments to go might not count at all, which can change your approval more than any amount of extra principal on a newer loan.</p>
+<p>Utilities, phone plans, insurance outside the mortgage payment, groceries and subscriptions do not count toward DTI. They still come out of your budget, which is why a ratio that passes underwriting is not the same as a payment you can live with.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning. Loan programs and lenders set their own DTI rules, and your lender's underwriting decision is what counts.</p>
+</article>""",
+        "faq": [
+            ("What is the maximum debt-to-income ratio for a mortgage?",
+             "For conventional loans sold to Fannie Mae, the maximum is 50% when the loan goes through Desktop Underwriter, and 36% to 45% when it is underwritten manually. Other programs and individual lenders set their own limits."),
+            ("Is 43% DTI still the limit?",
+             "Not for most loans. The 43% figure came from the original qualified mortgage rule, which has since changed. Federal Reserve Bank of St. Louis research found almost no jump in denial rates at 43% in 2024, while denials rose sharply above 50%."),
+            ("How much debt can I have on a $75,000 salary?",
+             "About $2,250 a month at 36% DTI, $2,688 at 43% and $3,125 at 50%. Those totals include the new mortgage payment with taxes and insurance, so existing debts reduce what is left for the house."),
+            ("Does paying down my car loan lower my DTI?",
+             "Usually not, because the monthly payment stays the same until the loan is paid off. Paying off a small loan completely, or bringing a card balance to zero, removes the payment and lowers the ratio right away."),
+            ("Do student loans in deferment count toward DTI?",
+             "Yes. Under Fannie Mae's rules, the lender may use 1% of the balance or a fully amortizing payment. On a $40,000 balance, 1% adds $400 a month even if you currently pay nothing."),
+        ],
+    },
 }
