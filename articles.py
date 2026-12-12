@@ -90,7 +90,7 @@ ARTICLES = {
     },
     "how-much-house-can-i-afford-on-my-salary.html": {
         "title": "How Much House Can I Afford on My Salary? A 2026 Table",
-        "description": "The home price lenders' 28/36 rule allows at salaries from $40,000 to $200,000, and how debts, rates and the down payment move that number.",
+        "description": "The home price the 28/36 rule allows at salaries from $40,000 to $200,000, and how debts, interest rates and the down payment move that number up or down.",
         "related": "home-affordability-calculator.html",
         "published": "2026-11-24",
         "body": """<article class="prose">

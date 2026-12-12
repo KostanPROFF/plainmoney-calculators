@@ -830,10 +830,10 @@ page(
 )
 
 # ---------------------------------------------------------------- Home affordability
-desc = "Find out how much house you can afford based on your income, debts, down payment and mortgage rate, using the 28/36 rule lenders use."
+desc = "Calculate how much house you can afford from income, debts, down payment and mortgage rate using the 28/36 rule lenders apply. See the monthly payment."
 page(
     "home-affordability-calculator.html",
-    "How Much House Can I Afford? Home Affordability Calculator",
+    "How Much House Can I Afford Calculator (28/36 Rule)",
     desc,
     f"""
 {ad("leaderboard")}
@@ -881,7 +881,7 @@ page(
 desc = "Calculate the monthly payment and total cost of a personal loan, including origination fees and the real APR you pay."
 page(
     "personal-loan-calculator.html",
-    "Personal Loan Calculator: Monthly Payment and True APR",
+    "Personal Loan Interest Calculator: Monthly Payment, True APR",
     desc,
     f"""
 {ad("leaderboard")}
@@ -970,7 +970,7 @@ page(
 desc = "Calculate your debt-to-income (DTI) ratio and see how lenders will view it for a mortgage, auto loan or personal loan."
 page(
     "debt-to-income-calculator.html",
-    "Debt-to-Income Ratio Calculator (DTI) for Mortgages and Loans",
+    "Debt-to-Income Ratio Calculator for Car Loan and Mortgage",
     desc,
     f"""
 {ad("leaderboard")}
@@ -1010,10 +1010,10 @@ page(
 )
 
 # ---------------------------------------------------------------- Salary to hourly
-desc = "Convert your salary to an hourly wage or your hourly rate to an annual salary, with daily, weekly, biweekly and monthly pay."
+desc = "Convert annual salary to hourly wage or hourly rate to salary. See the formula, daily, weekly, biweekly and monthly pay, and how to find your hourly rate."
 page(
     "salary-to-hourly-calculator.html",
-    "Salary to Hourly Calculator: Hourly Wage to Annual Salary",
+    "Salary to Hourly Calculator: How to Calculate Hourly Rate",
     desc,
     f"""
 {ad("leaderboard")}
