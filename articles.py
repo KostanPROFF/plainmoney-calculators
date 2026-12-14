@@ -847,4 +847,85 @@ ARTICLES = {
              "Yes. Under Fannie Mae's rules, the lender may use 1% of the balance or a fully amortizing payment. On a $40,000 balance, 1% adds $400 a month even if you currently pay nothing."),
         ],
     },
+    "how-to-calculate-salary-into-hourly.html": {
+        "title": "How to Calculate Salary Into Hourly Rate: How to Find Hourly Rate from Salary",
+        "description": "The 2,080-hour rule in plain English: divide a salary by your annual hours for the hourly rate, work it back from an hourly wage, and see what part-time hours and unpaid time off really do to the number.",
+        "related": "salary-to-hourly-calculator.html",
+        "published": "2026-12-12",
+        "body": """<article class="prose">
+<h1>How to calculate salary into hourly rate: how to find hourly rate from salary</h1>
+<p class="lede">A $65,000 salary is $31.25 an hour at 40 hours a week for 52 weeks a year. That figure comes out of a single division, and once you can see where it comes from, you can turn any pay rate into any other one.</p>
+
+<p>Two questions get asked together: how to calculate salary into hourly rate, and how to find hourly rate from salary. They are the same calculation run in opposite directions, and both come down to one thing: how many hours you actually work in a year.</p>
+
+<h2>The formula</h2>
+<p>Your hourly rate is your annual pay divided by the hours you work across the year:</p>
+<p><strong>Hourly rate = annual salary ÷ (hours per week × paid weeks per year)</strong></p>
+<p>For a standard full-time schedule of 40 hours a week for 52 weeks, that is 40 × 52 = 2,080 hours, so the shortcut is <strong>annual salary ÷ 2,080</strong>. Working the other way is the same division in reverse: <strong>annual salary = hourly rate × 2,080</strong>.</p>
+
+<h2>Worked example: a $65,000 salary</h2>
+<p>Take a $65,000 a year salary. At 40 hours a week for 52 weeks, you work 2,080 hours, so:</p>
+<p>$65,000 ÷ 2,080 = <strong>$31.25 an hour</strong></p>
+<p>Check it the other way: $31.25 × 2,080 = $65,000. The same salary spread across the other pay periods gives:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Pay period</th><th>Amount</th><th>How it is worked out</th></tr></thead>
+<tbody>
+<tr><td>Hourly</td><td>$31.25</td><td>$65,000 ÷ 2,080 hours</td></tr>
+<tr><td>Daily</td><td>$250.00</td><td>$65,000 ÷ 260 days (5 days × 52 weeks)</td></tr>
+<tr><td>Weekly</td><td>$1,250.00</td><td>$65,000 ÷ 52 weeks</td></tr>
+<tr><td>Every two weeks</td><td>$2,500.00</td><td>$65,000 ÷ 26 paychecks</td></tr>
+<tr><td>Twice a month</td><td>$2,708.33</td><td>$65,000 ÷ 24 paychecks</td></tr>
+<tr><td>Monthly</td><td>$5,416.67</td><td>$65,000 ÷ 12 months</td></tr>
+<tr><td>Yearly</td><td>$65,000.00</td><td>The figure you started with</td></tr>
+</tbody></table></div>
+<p>Biweekly and twice-monthly are different schedules, not different amounts of work. Biweekly pay arrives 26 times a year, so two months each year have three paydays. Twice-monthly pay arrives 24 times a year, so each payment is larger: $2,708.33 instead of $2,500.00 for this salary.</p>
+
+<h2>Working back from an hourly rate</h2>
+<p>The reverse question, how to find hourly rate from salary, comes up when you are comparing an hourly offer against a salary or need a yearly number for a landlord, a lender or a visa application. You multiply instead of dividing.</p>
+<p>At $22 an hour for a full-time year: $22 × 2,080 = <strong>$45,760.00 a year</strong>. Spread across the year, that is $880.00 a week, $1,760.00 every two weeks, $1,906.67 twice a month and $3,813.33 a month.</p>
+
+<h2>Common salaries converted</h2>
+<p>Here is the same 2,080-hour rule applied to a range of salaries, with the monthly figure the same salary produces.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Annual salary</th><th>Hourly rate</th><th>Monthly</th></tr></thead>
+<tbody>
+<tr><td>$30,000</td><td>$14.42</td><td>$2,500.00</td></tr>
+<tr><td>$40,000</td><td>$19.23</td><td>$3,333.33</td></tr>
+<tr><td>$50,000</td><td>$24.04</td><td>$4,166.67</td></tr>
+<tr><td>$60,000</td><td>$28.85</td><td>$5,000.00</td></tr>
+<tr><td>$75,000</td><td>$36.06</td><td>$6,250.00</td></tr>
+<tr><td>$100,000</td><td>$48.08</td><td>$8,333.33</td></tr>
+<tr><td>$125,000</td><td>$60.10</td><td>$10,416.67</td></tr>
+<tr><td>$150,000</td><td>$72.12</td><td>$12,500.00</td></tr>
+</tbody></table></div>
+
+<h2>When 2,080 hours is the wrong number</h2>
+<p>The rule is only as good as the assumption inside it. Three things change it. The first two raise the hourly rate you should quote, because the same salary is spread over fewer hours.</p>
+<p><strong>Unpaid time off.</strong> Two weeks of unpaid vacation leave you 50 paid weeks, so 40 × 50 = 2,000 hours. A $65,000 salary is then $32.50 an hour, $1,300.00 a week and $2,600.00 every two weeks. Use 50 whenever your employer does not pay you for time off.</p>
+<p><strong>Part-time hours.</strong> At 30 hours a week for 52 weeks you work 1,560 hours, so the same $65,000 salary is $41.67 an hour. This is the number to compare against an hourly offer, not the 40-hour figure.</p>
+<p><strong>Overtime.</strong> Non-exempt workers get at least 1.5 times their regular rate for hours over 40 in a workweek. Someone on $22 an hour working 45 hours earns $880.00 for the first 40 hours plus $165.00 for the five overtime hours, $1,045.00 for the week. An exempt salaried job does not pay overtime, so at 50 hours a week it quietly lowers its own effective hourly rate. Being paid a salary does not by itself make you exempt: a salaried worker who is non-exempt still gets overtime.</p>
+
+<h2>Run it for your own numbers</h2>
+<p>The <a href="salary-to-hourly-calculator.html">salary to hourly calculator</a> does all of this at once. Enter your pay and how often you are paid, then set your hours per week and paid weeks per year, and it shows the hourly, daily, weekly, biweekly, twice-monthly, monthly and yearly amounts together. That is the fastest way to check a job offer, a freelance rate or a salary figure someone gave you, and every number comes from the same formula used above.</p>
+<p>One caveat worth keeping in mind: all of these are gross amounts, before taxes and deductions. If you are budgeting rather than comparing rates, the <a href="paycheck-calculator.html">paycheck calculator</a> shows what actually lands in your account.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures are estimates for planning and are gross pay, before taxes and deductions.</p>
+</article>""",
+        "faq": [
+            ("How do I calculate my hourly rate from my salary?",
+             "Divide your annual salary by the hours you work in a year. For a full-time schedule of 40 hours a week for 52 weeks that is 2,080 hours, so a $65,000 salary works out to $31.25 an hour. Use your own hours per week and paid weeks if they differ."),
+            ("How many hours a year do I work at 40 hours a week?",
+             "2,080 hours, which is 40 hours × 52 weeks. If you get two weeks of unpaid time off, use 50 paid weeks instead, which is 2,000 hours and gives a higher hourly rate for the same salary."),
+            ("How do I turn an hourly wage into a yearly salary?",
+             "Multiply the hourly rate by 2,080 for a full-time year. At $22 an hour that is $45,760.00 a year, or $3,813.33 a month and $1,760.00 every two weeks."),
+            ("Is the hourly rate gross or take-home?",
+             "Gross, before taxes and deductions. That is the right figure for comparing two jobs. For what you actually receive, run the same pay through the paycheck calculator instead."),
+            ("Does 2,080 hours apply to part-time work?",
+             "No. Divide by your own hours: 30 hours a week for 52 weeks is 1,560 hours, so a $65,000 salary works out to $41.67 an hour. This is the number to quote when you compare a part-time salary with an hourly offer."),
+        ],
+    },
 }
