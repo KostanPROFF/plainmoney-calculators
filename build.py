@@ -51,6 +51,18 @@ CALC_PUBLISHED = {
                      "percentage-calculator.html", "tip-calculator.html", "age-calculator.html",
                      "gpa-calculator.html"], "2026-10-29"),
 }
+# The pages that are not calculators: the home page, the guides index, About, Contact, Terms and Privacy.
+# They are reviewed with the site as a whole, so each carries one review date. The Terms and the Privacy
+# Policy state their own month in the text, and the byline repeats that month rather than a day it cannot
+# know. A date without a day is written "2026-11".
+STATIC_UPDATED = {
+    "index.html": "2026-12-12",
+    "about.html": "2026-12-12",
+    "contact.html": "2026-12-12",
+    "articles.html": "2026-12-12",
+    "terms.html": "2026-11",
+    "privacy.html": "2026-10",
+}
 ROOT = Path(__file__).parent / "public"
 WRITTEN = set()  # pages produced by this run; anything else under public/*.html is stale
 
@@ -267,10 +279,14 @@ MONTHS_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "ag
 AUTHOR_TEXT = {
     "en": {"by": "By", "updated": "Last updated:",
            "date": lambda d: f"{d:%B} {d.day}, {d.year}",
-           "note": f'<a href="about.html">{AUTHOR["name"]}</a> is the founder of {AUTHOR["company"]}. He builds free calculators that show every formula and source behind the result.'},
+           "month": lambda d: f"{d:%B} {d.year}",
+           "note": f'<a href="about.html">{AUTHOR["name"]}</a> is the founder of {AUTHOR["company"]}. He builds free calculators that show every formula and source behind the result.',
+           "disclaimer": "Estimates only. The figures on this page are for general information and planning, not financial advice, tax, legal or medical advice, and they are not an offer of credit. Check any decision that matters with a qualified professional who can see your full situation."},
     "es": {"by": "Por", "updated": "Última actualización:",
            "date": lambda d: f"{d.day} de {MONTHS_ES[d.month - 1]} de {d.year}",
-           "note": f'<a href="about.html">{AUTHOR["name"]}</a> es el fundador de {AUTHOR["company"]}. Crea calculadoras gratuitas que muestran cada fórmula y cada fuente detrás del resultado.'},
+           "month": lambda d: f"{MONTHS_ES[d.month - 1]} de {d.year}",
+           "note": f'<a href="about.html">{AUTHOR["name"]}</a> es el fundador de {AUTHOR["company"]}. Crea calculadoras gratuitas que muestran cada fórmula y cada fuente detrás del resultado.',
+           "disclaimer": "Solo estimaciones. Las cifras de esta página sirven para información general y planificación, no son asesoramiento financiero, fiscal, legal ni médico, ni una oferta de crédito. Confirme las decisiones importantes con un profesional cualificado que pueda ver su situación completa."},
 }
 
 
@@ -282,6 +298,23 @@ def page_dates(filename):
     if filename in CALC_PUBLISHED:
         return CALC_PUBLISHED[filename], CALC_MODIFIED.get(filename, CALC_UPDATED)
     return None
+
+
+def page_reviewed(filename):
+    """The date a page was last reviewed. Calculators and guides carry their own date; the static
+    pages share one review date for the site."""
+    dates = page_dates(filename)
+    return dates[1] if dates else STATIC_UPDATED.get(filename)
+
+
+def review_text(stamp, t):
+    """The review date as it reads on the page. A month-only stamp ("2026-11") prints the month
+    alone, because the page itself states a month and not a day."""
+    from datetime import date
+    if len(stamp) == 7:
+        d = date(int(stamp[:4]), int(stamp[5:7]), 1)
+        return t["month"](d)
+    return t["date"](date.fromisoformat(stamp))
 
 
 def person():
@@ -346,15 +379,16 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
         body = re.sub(r'<h1>(.*?)</h1>\s*<p class="lede">(.*?)</p>',
                       lambda m: f'<header class="calc-hero"><div><h1>{m[1]}</h1><p class="lede">{m[2]}</p></div>{ART[filename]}</header>',
                       body, count=1, flags=re.S)
-    # Author byline under the H1 and a short author note at the end, on calculator and guide pages.
-    dates = page_dates(filename)
-    if dates and lang in AUTHOR_TEXT:
-        from datetime import date
+    # Author byline under the H1 and a short author note at the end, on every page a reader can
+    # reach from a search result. The other translations are noindex and keep the old chrome.
+    reviewed = page_reviewed(filename)
+    if reviewed and lang in AUTHOR_TEXT:
         t = AUTHOR_TEXT[lang]
-        modified = date.fromisoformat(dates[1])
+        stamp = review_text(reviewed, t)
         byline = (f'<p class="byline">{t["by"]} <a href="about.html" rel="author">{AUTHOR["name"]}</a> · '
-                  f'{t["updated"]} <time datetime="{dates[1]}">{t["date"](modified)}</time></p>')
+                  f'{t["updated"]} <time datetime="{reviewed}">{stamp}</time></p>')
         body = body.replace("</h1>", "</h1>" + byline, 1)
+        body += f'\n<aside class="disclaimer"><p>{t["disclaimer"]}</p></aside>'
         body += f'\n<aside class="author-note"><p>{t["note"]}</p></aside>'
     body = re.sub(r'(<a class="calc-card" href="([^"]+)">)', lambda m: m[1] + ART.get(m[2], ""), body)
     up = "" if lang == "en" else "../"
@@ -404,15 +438,18 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
     if schema and not english_only:
         schema = {**schema, "name": re.sub(r"(?<!401)\s*[(（][^()（）]*[)）]$", "", re.split(r"[:：]", title)[0]).strip() if lang != "en" else schema["name"],
                   "description": description, "url": url(lang), "inLanguage": LANGS[lang]["hl"]}
+    dates = page_dates(filename)
     if dates and lang in AUTHOR_TEXT and schema and "@graph" not in schema:
         schema = {**schema, "author": person(), "datePublished": dates[0], "dateModified": dates[1]}
     if filename == "about.html" and lang in AUTHOR_TEXT:
         schema = {"@context": "https://schema.org", "@type": "AboutPage", "url": url(lang), "inLanguage": LANGS[lang]["hl"],
+                  "dateModified": STATIC_UPDATED["about.html"],
                   "mainEntity": {**person(), "alternateName": AUTHOR["full_name"],
                                  "worksFor": {"@type": "Organization", "name": AUTHOR["company"],
                                               **({"sameAs": AUTHOR["company_same_as"]} if AUTHOR["company_same_as"] else {})}}}
     site_schema = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": url(lang),
-                   "inLanguage": LANGS[lang]["hl"], "description": description} if filename == "index.html" else None
+                   "inLanguage": LANGS[lang]["hl"], "description": description,
+                   "dateModified": STATIC_UPDATED["index.html"]} if filename == "index.html" else None
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in (site_schema, schema, faq_schema) if s)
     # The translations come first: the shared script asks them for the strings it shows, and it
     # asks as soon as it runs.

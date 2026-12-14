@@ -633,6 +633,31 @@
       "question": "Do student loans in deferment count toward DTI?",
       "answer": "Yes. Under Fannie Mae's rules, the lender may use 1% of the balance or a fully amortizing payment. On a $40,000 balance, 1% adds $400 a month even if you currently pay nothing.",
       "url": "https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house"
+    },
+    {
+      "question": "How do I calculate my hourly rate from my salary?",
+      "answer": "Divide your annual salary by the hours you work in a year. For a full-time schedule of 40 hours a week for 52 weeks that is 2,080 hours, so a $65,000 salary works out to $31.25 an hour. Use your own hours per week and paid weeks if they differ.",
+      "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
+    },
+    {
+      "question": "How many hours a year do I work at 40 hours a week?",
+      "answer": "2,080 hours, which is 40 hours × 52 weeks. If you get two weeks of unpaid time off, use 50 paid weeks instead, which is 2,000 hours and gives a higher hourly rate for the same salary.",
+      "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
+    },
+    {
+      "question": "How do I turn an hourly wage into a yearly salary?",
+      "answer": "Multiply the hourly rate by 2,080 for a full-time year. At $22 an hour that is $45,760.00 a year, or $3,813.33 a month and $1,760.00 every two weeks.",
+      "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
+    },
+    {
+      "question": "Is the hourly rate gross or take-home?",
+      "answer": "Gross, before taxes and deductions. That is the right figure for comparing two jobs. For what you actually receive, run the same pay through the paycheck calculator instead.",
+      "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
+    },
+    {
+      "question": "Does 2,080 hours apply to part-time work?",
+      "answer": "No. Divide by your own hours: 30 hours a week for 52 weeks is 1,560 hours, so a $65,000 salary works out to $41.67 an hour. This is the number to quote when you compare a part-time salary with an hourly offer.",
+      "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
     }
   ]
 }
