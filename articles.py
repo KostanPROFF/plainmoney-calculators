@@ -928,4 +928,91 @@ ARTICLES = {
              "No. Divide by your own hours: 30 hours a week for 52 weeks is 1,560 hours, so a $65,000 salary works out to $41.67 an hour. This is the number to quote when you compare a part-time salary with an hourly offer."),
         ],
     },
+    "how-much-to-save-each-month-for-a-goal.html": {
+        "title": "How Much Should I Save Each Month to Reach a Goal? Tables by Deadline",
+        "description": "Monthly savings needed for $5,000, $10,000, $20,000 and $50,000 goals over one to five years, what a 0% to 5% APY changes, and how much a head start or a late start is worth.",
+        "related": "savings-goal-calculator.html",
+        "published": "2026-12-15",
+        "body": """<article class="prose">
+<h1>How much should I save each month to reach a goal?</h1>
+<p class="lede">To have $20,000 in five years, you need to put away about $302 a month in an account paying 4% APY, or $333 a month if the money earns nothing. The deadline moves that number far more than the interest rate does, and the tables below show by how much.</p>
+
+<p>Most savings goals come down to the same three inputs: how much you need, by when, and what the money earns while it waits. A down payment, an emergency fund, a car you want to buy with cash, a wedding: the math does not care what the money is for. It only cares about the target, the number of months and the rate.</p>
+
+<h2>The formula behind the numbers</h2>
+<p>If the account paid no interest, the answer would be simple division: $20,000 over 60 months is $333.33 a month. Interest lowers that, because each deposit earns something for the months it sits in the account, and the earliest deposits earn the most.</p>
+<p>The <a href="savings-goal-calculator.html">savings goal calculator</a> turns the APY into an equivalent monthly rate, assumes you deposit the same amount at the end of every month, and solves for the deposit that lands exactly on the goal. Money you already have saved grows at the same rate and counts toward the target. Every figure in this guide comes from that same calculation, so the tables match what the calculator shows.</p>
+
+<h2>Monthly savings by goal and deadline</h2>
+<p>This table starts from zero and assumes a 4% APY that holds for the whole period. Read across a row to see what stretching the deadline does.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Goal</th><th>1 year</th><th>2 years</th><th>5 years</th></tr></thead>
+<tbody>
+<tr><td>$5,000</td><td>$409.22</td><td>$200.60</td><td>$75.55</td></tr>
+<tr><td>$10,000</td><td>$818.43</td><td>$401.19</td><td>$151.11</td></tr>
+<tr><td>$20,000</td><td>$1,636.87</td><td>$802.39</td><td>$302.21</td></tr>
+<tr><td>$50,000</td><td>$4,092.17</td><td>$2,005.97</td><td>$755.53</td></tr>
+</tbody></table></div>
+<p>The pattern is almost straight division. Doubling the time roughly halves the monthly amount, and interest shaves a little more off the longer horizons. A $10,000 goal in one year needs $818.43 a month at 4%, against $833.33 with no interest at all, a difference of about $15. Over five years the gap grows to $151.11 against $166.67.</p>
+<p>That is the first useful takeaway. Over one to two years, the rate on your savings account is a small help. The real decision is how long you give yourself and how much of each paycheck you can commit.</p>
+
+<h2>What the interest rate actually changes</h2>
+<p>Here is a single goal, $20,000 in five years, run at different rates. The middle column is the total you put in yourself; the last column is what the bank adds.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>APY</th><th>Monthly deposit</th><th>You deposit</th><th>Interest earned</th></tr></thead>
+<tbody>
+<tr><td>0%</td><td>$333.33</td><td>$20,000.00</td><td>$0.00</td></tr>
+<tr><td>0.5%</td><td>$329.26</td><td>$19,755.76</td><td>$244.24</td></tr>
+<tr><td>2%</td><td>$317.37</td><td>$19,041.91</td><td>$958.09</td></tr>
+<tr><td>4%</td><td>$302.21</td><td>$18,132.63</td><td>$1,867.37</td></tr>
+<tr><td>5%</td><td>$294.93</td><td>$17,695.53</td><td>$2,304.47</td></tr>
+</tbody></table></div>
+<p>Moving $20,000 of savings from an account paying 0.5% to one paying 4% saves you about $27 a month, or roughly $1,600 of your own money over five years. That is worth a few minutes of comparing accounts. It is not worth taking on risk: money you need on a fixed date in a few years generally belongs somewhere its value will not drop right before you need it.</p>
+<p>Rates on savings accounts change with the market, so treat the APY you enter as a guess about the average over the whole period, not a promise. If rates fall halfway through, the plan above comes up short by a modest amount, and rerunning the calculator with the new rate tells you how much to add.</p>
+
+<h2>How much a head start is worth</h2>
+<p>Money you already have counts twice: once as part of the goal and again because it earns interest the whole time. Here is a $20,000 goal over three years at 4% APY with different amounts already saved.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Already saved</th><th>Monthly deposit</th><th>Total deposited</th><th>Interest earned</th></tr></thead>
+<tbody>
+<tr><td>$0</td><td>$524.37</td><td>$18,877.28</td><td>$1,122.72</td></tr>
+<tr><td>$2,000</td><td>$465.38</td><td>$18,753.84</td><td>$1,246.16</td></tr>
+<tr><td>$5,000</td><td>$376.91</td><td>$18,568.69</td><td>$1,431.31</td></tr>
+<tr><td>$10,000</td><td>$229.45</td><td>$18,260.09</td><td>$1,739.91</td></tr>
+</tbody></table></div>
+<p>A $5,000 head start cuts the monthly amount from $524.37 to $376.91. Notice that the total deposited column barely moves: you still put in almost the same money overall. What changes is when you put it in, and that is exactly what makes a goal fit a monthly budget.</p>
+<p>A tax refund, a bonus or the proceeds of selling something you no longer use can do a lot of work at the start of a plan. One lump sum early on lowers every monthly deposit that follows.</p>
+
+<h2>The cost of starting late</h2>
+<p>The flip side is waiting. Say you want $20,000 five years from now but do not start for a year. You now have four years instead of five, and at 4% the monthly amount rises from $302.21 to $385.47, about $83 more every month for the rest of the plan.</p>
+<p>The fix does not have to be the full amount on day one. Starting at whatever you can manage, even half the target figure, and raising it when your pay goes up keeps the deadline within reach and leaves you less to catch up later.</p>
+
+<h2>Picking a realistic target and deadline</h2>
+<p>The most common reason a savings plan fails is not a bad rate. It is a monthly number that was never going to fit the budget. Work backward from what you can save, not only from the goal. If the table says $802 a month for a two-year goal and you can comfortably save $500, the calculator will tell you that the same goal takes a little over three years instead. That is a plan you can actually keep.</p>
+<p>A few practical habits help the number stick. Set up an automatic transfer on payday so the saving happens before the spending. Keep goal money in a separate account so it is not mixed with everyday cash. And check in once or twice a year to rerun the numbers with your actual balance and current rate.</p>
+<p>If the goal is a home, the down payment is only part of the picture. The <a href="home-affordability-calculator.html">home affordability calculator</a> shows what price range your income supports, which tells you how big the down payment target should be in the first place. If you are looking further out than five years, the <a href="compound-interest-calculator.html">compound interest calculator</a> shows how a steady monthly deposit grows over decades.</p>
+
+<h2>Two details people forget</h2>
+<p><strong>Interest is taxable.</strong> The IRS treats interest from savings accounts as taxable income, and banks generally report it on Form 1099-INT when it reaches $10 or more for the year. On $1,867 of interest spread over five years the tax is small, but it means the money you keep is a little less than the table shows unless the account is inside a tax-advantaged plan.</p>
+<p><strong>Deposit insurance has a limit.</strong> The FDIC insures deposits at member banks up to $250,000 per depositor, per bank, for each ownership category, and the NCUA provides the same coverage at federally insured credit unions. Every goal in these tables sits well under that line, but it is worth checking that a new online bank is actually FDIC insured before you move money there.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures assume a fixed APY, equal deposits at the end of each month and no taxes or fees. They are estimates for planning, not a guarantee of what any account will pay.</p>
+</article>""",
+        "faq": [
+            ("How much do I need to save each month to have $10,000 in a year?",
+             "About $818 a month at a 4% APY, or $833.33 if the money earns no interest. Over two years it drops to about $401 a month, and over five years to about $151 a month at the same rate."),
+            ("Does a high-yield savings account make a big difference?",
+             "It helps, but less than the deadline does. For a $20,000 goal over five years, a 4% APY instead of 0.5% lowers the monthly deposit from $329.26 to $302.21, saving about $1,600 of your own money over the whole period."),
+            ("Should I count the money I already have?",
+             "Yes. Existing savings count toward the goal and earn interest the whole time. With $5,000 already saved, a $20,000 goal over three years at 4% needs $376.91 a month instead of $524.37."),
+            ("What happens if I start a year late?",
+             "The same goal has to be reached in less time, so each deposit gets bigger. A $20,000 goal planned over five years at 4% needs $302.21 a month; squeezed into four years it needs $385.47 a month."),
+            ("Do I pay tax on the interest my savings earn?",
+             "Generally yes. The IRS treats savings account interest as taxable income, and banks usually send Form 1099-INT when you earn $10 or more in a year. The tables in this guide show interest before tax."),
+        ],
+    },
 }
