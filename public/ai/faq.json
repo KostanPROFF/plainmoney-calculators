@@ -658,6 +658,31 @@
       "question": "Does 2,080 hours apply to part-time work?",
       "answer": "No. Divide by your own hours: 30 hours a week for 52 weeks is 1,560 hours, so a $65,000 salary works out to $41.67 an hour. This is the number to quote when you compare a part-time salary with an hourly offer.",
       "url": "https://plainmoneycalc.com/how-to-calculate-salary-into-hourly"
+    },
+    {
+      "question": "How much do I need to save each month to have $10,000 in a year?",
+      "answer": "About $818 a month at a 4% APY, or $833.33 if the money earns no interest. Over two years it drops to about $401 a month, and over five years to about $151 a month at the same rate.",
+      "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
+    },
+    {
+      "question": "Does a high-yield savings account make a big difference?",
+      "answer": "It helps, but less than the deadline does. For a $20,000 goal over five years, a 4% APY instead of 0.5% lowers the monthly deposit from $329.26 to $302.21, saving about $1,600 of your own money over the whole period.",
+      "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
+    },
+    {
+      "question": "Should I count the money I already have?",
+      "answer": "Yes. Existing savings count toward the goal and earn interest the whole time. With $5,000 already saved, a $20,000 goal over three years at 4% needs $376.91 a month instead of $524.37.",
+      "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
+    },
+    {
+      "question": "What happens if I start a year late?",
+      "answer": "The same goal has to be reached in less time, so each deposit gets bigger. A $20,000 goal planned over five years at 4% needs $302.21 a month; squeezed into four years it needs $385.47 a month.",
+      "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
+    },
+    {
+      "question": "Do I pay tax on the interest my savings earn?",
+      "answer": "Generally yes. The IRS treats savings account interest as taxable income, and banks usually send Form 1099-INT when you earn $10 or more in a year. The tables in this guide show interest before tax.",
+      "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
     }
   ]
 }
