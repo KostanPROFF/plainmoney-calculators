@@ -39,6 +39,7 @@ Run by Kostiantyn Kozulko (Kostan PROFF), founder of Constantine Commerce Soluti
 
 ## Guides
 
+- [How Many Calories Should I Eat to Lose Weight?](https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight): Daily calorie targets to lose 0.5 or 1 pound a week by weight, height, age and activity level, worked out with the Mifflin-St Jeor equation, plus why the number drops as you lose.
 - [How Much Should I Save Each Month to Reach a Goal? Tables by Deadline](https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal): Monthly savings needed for $5,000, $10,000, $20,000 and $50,000 goals over one to five years, what a 0% to 5% APY changes, and how much a head start or a late start is worth.
 - [How to Calculate Salary Into Hourly Rate: How to Find Hourly Rate from Salary](https://plainmoneycalc.com/how-to-calculate-salary-into-hourly): The 2,080-hour rule in plain English: divide a salary by your annual hours for the hourly rate, work it back from an hourly wage, and see what part-time hours and unpaid time off really do to the number.
 - [How Much Debt Can I Have and Still Buy a House? DTI Limits by Income](https://plainmoneycalc.com/how-much-debt-can-i-have-to-buy-a-house): Maximum monthly debt at 36%, 43% and 50% DTI for incomes from $48,000 to $120,000, how much mortgage each $100 of debt costs you, and which payoff lowers DTI fastest.
