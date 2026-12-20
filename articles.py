@@ -1015,4 +1015,113 @@ ARTICLES = {
              "Generally yes. The IRS treats savings account interest as taxable income, and banks usually send Form 1099-INT when you earn $10 or more in a year. The tables in this guide show interest before tax."),
         ],
     },
+    "how-many-calories-should-i-eat-to-lose-weight.html": {
+        "title": "How Many Calories Should I Eat to Lose Weight?",
+        "description": "Daily calorie targets to lose 0.5 or 1 pound a week by weight, height, age and activity level, worked out with the Mifflin-St Jeor equation, plus why the number drops as you lose.",
+        "related": "calorie-calculator.html",
+        "published": "2026-12-18",
+        "body": """<article class="prose">
+<h1>How many calories should I eat to lose weight?</h1>
+<p class="lede">There is no single number that works for everyone. Your target depends on your size, age, sex and how much you move, and it changes as the scale goes down.</p>
+
+<p>The basic idea is simple. Your body burns a certain number of calories each day, and if you eat fewer than that, it makes up the difference from stored energy. The hard part is knowing roughly what that daily burn is. This guide shows the targets for a range of typical adults, worked out with the same equation the <a href="calorie-calculator.html">calorie calculator</a> on this site uses, and explains which inputs move the number the most.</p>
+
+<h2>How the targets in this guide are worked out</h2>
+<p>Every figure below starts with the Mifflin-St Jeor equation, which estimates your basal metabolic rate (BMR), the calories you burn at complete rest. For women it is 10 &times; weight in kilograms + 6.25 &times; height in centimeters &minus; 5 &times; age &minus; 161. For men the last term is +5 instead of &minus;161.</p>
+<p>BMR is then multiplied by an activity factor to get your maintenance calories, the amount that keeps your weight steady. The factors run from 1.2 for little or no exercise to 1.9 for a physical job or training twice a day. Unless a table says otherwise, the examples use the light activity factor of 1.375, which fits someone who exercises one to three days a week.</p>
+<p>To lose about half a pound a week, the targets subtract 250 calories a day from maintenance. To lose about a pound a week, they subtract 500. That follows the common rule of thumb that a pound of body fat holds roughly 3,500 calories. All results are rounded to the nearest 10 calories, as the calculator does, and no target goes below 1,200 calories a day for women or 1,500 for men, a common minimum without medical supervision.</p>
+
+<h2>Targets for women by weight</h2>
+<p>This table is for a 35-year-old woman who is 5 feet 4 inches tall and lightly active.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Weight</th><th>Maintain</th><th>Lose 0.5 lb a week</th><th>Lose 1 lb a week</th></tr></thead>
+<tbody>
+<tr><td>140 lb</td><td>1,810</td><td>1,560</td><td>1,310</td></tr>
+<tr><td>160 lb</td><td>1,930</td><td>1,680</td><td>1,430</td></tr>
+<tr><td>180 lb</td><td>2,060</td><td>1,810</td><td>1,560</td></tr>
+<tr><td>200 lb</td><td>2,180</td><td>1,930</td><td>1,680</td></tr>
+<tr><td>220 lb</td><td>2,310</td><td>2,060</td><td>1,810</td></tr>
+<tr><td>240 lb</td><td>2,430</td><td>2,180</td><td>1,930</td></tr>
+</tbody></table></div>
+<p>Each extra 20 pounds adds about 120 to 130 calories to maintenance. A heavier body takes more energy to run and to move, which is also why people with more weight to lose can usually eat more and still lose at the same pace.</p>
+
+<h2>Targets for men by weight</h2>
+<p>The same setup for a 35-year-old man who is 5 feet 10 inches tall and lightly active.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Weight</th><th>Maintain</th><th>Lose 0.5 lb a week</th><th>Lose 1 lb a week</th></tr></thead>
+<tbody>
+<tr><td>160 lb</td><td>2,290</td><td>2,040</td><td>1,790</td></tr>
+<tr><td>180 lb</td><td>2,420</td><td>2,170</td><td>1,920</td></tr>
+<tr><td>200 lb</td><td>2,540</td><td>2,290</td><td>2,040</td></tr>
+<tr><td>220 lb</td><td>2,670</td><td>2,420</td><td>2,170</td></tr>
+<tr><td>240 lb</td><td>2,790</td><td>2,540</td><td>2,290</td></tr>
+<tr><td>260 lb</td><td>2,920</td><td>2,670</td><td>2,420</td></tr>
+</tbody></table></div>
+<p>A 200-pound man in this example maintains his weight at about 2,540 calories and loses about a pound a week at 2,040. That is more food than many people expect from a weight-loss plan, and it is one reason generic advice like "eat 1,500 calories" fits some people and badly undershoots others.</p>
+
+<h2>Activity changes the answer more than anything else</h2>
+<p>Here is the 180-pound woman from the first table and the 200-pound man from the second, with only the activity level changed.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Activity level</th><th>Factor</th><th>Woman, 180 lb: maintain</th><th>Man, 200 lb: maintain</th></tr></thead>
+<tbody>
+<tr><td>Sedentary</td><td>1.2</td><td>1,800</td><td>2,220</td></tr>
+<tr><td>Light</td><td>1.375</td><td>2,060</td><td>2,540</td></tr>
+<tr><td>Moderate</td><td>1.55</td><td>2,320</td><td>2,870</td></tr>
+<tr><td>Active</td><td>1.725</td><td>2,580</td><td>3,190</td></tr>
+<tr><td>Very active</td><td>1.9</td><td>2,840</td><td>3,510</td></tr>
+</tbody></table></div>
+<p>Going from sedentary to very active adds about 1,040 calories a day for the woman and about 1,290 for the man. Weight, age and height move the number by tens or a few hundred calories; activity can move it by a thousand. For the 1-pound-a-week target, the woman's figure ranges from 1,300 when sedentary to 2,340 when very active.</p>
+<p>That is also where most estimates go wrong. People tend to pick an activity level that describes their best week rather than a normal one. If you exercise three times a week but sit at a desk the rest of the time, the light setting is usually closer to the truth than moderate. When in doubt, pick the lower level and adjust after a few weeks of real results.</p>
+
+<h2>Age lowers the number slowly</h2>
+<p>The equation takes 5 calories off BMR for every year of age. After the activity factor, that works out to about 70 calories less per day for each decade. This table keeps the woman at 5 feet 4 inches, 180 pounds and light activity.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Age</th><th>BMR</th><th>Maintain</th><th>Lose 1 lb a week</th></tr></thead>
+<tbody>
+<tr><td>25</td><td>1,550</td><td>2,130</td><td>1,630</td></tr>
+<tr><td>35</td><td>1,500</td><td>2,060</td><td>1,560</td></tr>
+<tr><td>45</td><td>1,450</td><td>1,990</td><td>1,490</td></tr>
+<tr><td>55</td><td>1,400</td><td>1,920</td><td>1,420</td></tr>
+<tr><td>65</td><td>1,350</td><td>1,850</td><td>1,350</td></tr>
+</tbody></table></div>
+<p>The change is real but gradual. A woman at 55 needs about 210 fewer calories a day than she did at 25 for the same weight and activity. If eating the same way you always have now leads to slow weight gain, this is part of the reason.</p>
+
+<h2>Why your target drops as you lose</h2>
+<p>A calorie target is not something you set once. As your weight goes down, so does the energy your body needs. Take the 200-pound woman from the first table. She starts at a maintenance level of 2,180 calories and a 1-pound-a-week target of 1,680.</p>
+<p>By the time she reaches 180 pounds, maintenance has fallen to 2,060. If she keeps eating 1,680, her daily deficit is now about 380 calories instead of 500, so she loses closer to three quarters of a pound a week. At 160 pounds, maintenance is 1,930 and the same 1,680 calories gives a deficit of only about 250, half the original pace. Nothing went wrong; the math simply moved.</p>
+<p>Each pound lost lowers maintenance by roughly 6 calories a day at light activity. That is small week to week and adds up over months. Rerunning the calculator every 10 to 15 pounds keeps the target honest. Even then, real bodies adapt in ways a formula cannot fully capture, so if your weight stalls for three or four weeks on a target that should be working, the estimate is probably a little high for you.</p>
+
+<h2>When the minimum kicks in</h2>
+<p>For smaller, older or less active people, maintenance can already be close to the minimum. A 60-year-old woman who is 5 feet tall, weighs 130 pounds and is sedentary maintains her weight at about 1,300 calories a day. Subtracting 500 would put her at 800, far below the 1,200 floor, so the calculator holds the target at 1,200. In practice that means she can expect slower loss, and that adding activity does more for her than cutting food further.</p>
+<p>Very low calorie diets can make it hard to get enough protein, vitamins and minerals, and they are usually done only with a doctor's guidance. If your numbers end up near the floor, a slower target is the safer choice.</p>
+
+<h2>How fast is reasonable</h2>
+<p>The CDC notes that people who lose weight gradually and steadily, about 1 to 2 pounds a week, are more successful at keeping it off. It also points out that losing even 5% to 10% of your body weight is likely to bring health benefits, such as improvements in blood pressure, cholesterol and blood sugar. For someone at 200 pounds, that is 10 to 20 pounds.</p>
+<p>A pound a week is a 500-calorie daily gap, and two pounds is a 1,000-calorie gap. For many of the people in the tables above, a 1,000-calorie cut would hit the minimum, which is why this guide and the calculator stop at a pound a week. Half a pound a week takes longer but leaves more room in your day for food you actually want to eat, which tends to make a plan last.</p>
+<p>It can help to check where you are first. The <a href="bmi-calculator.html">BMI calculator</a> shows your body mass index and the healthy weight range for your height, which gives you a sense of whether a 5% or 10% goal fits.</p>
+
+<h2>Turning the number into a plan</h2>
+<p>Start with an honest activity level and your current weight, and treat the result as a first guess. Track what you eat and weigh yourself at the same time of day a few times a week for three or four weeks. Daily weight bounces around with water and salt, so look at the trend rather than any single morning.</p>
+<p>If the trend matches the target, keep going. If you are losing faster than planned and feel worn out, eat a little more. If nothing has moved after a month, take another 100 to 200 calories off or add some activity, and give it a few more weeks. Then rerun the numbers every 10 to 15 pounds.</p>
+<p>If you are pregnant or breastfeeding, have diabetes or another medical condition, take medication that affects appetite or weight, or have a history of disordered eating, talk to a doctor or a registered dietitian before you set a calorie target.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures use the Mifflin-St Jeor equation, the activity factors listed above, and deficits of 250 and 500 calories a day, rounded to the nearest 10 calories. They are estimates for healthy adults and general information only, not medical advice.</p>
+</article>""",
+        "faq": [
+            ("How many calories should a woman eat to lose 1 pound a week?",
+             "It depends on size, age and activity. A 35-year-old woman who is 5 feet 4 inches tall and lightly active needs about 1,430 calories a day at 160 pounds, 1,560 at 180 pounds and 1,680 at 200 pounds to lose about a pound a week."),
+            ("How many calories should a man eat to lose 1 pound a week?",
+             "For a 35-year-old man who is 5 feet 10 inches tall and lightly active, the target is about 1,920 calories a day at 180 pounds, 2,040 at 200 pounds and 2,170 at 220 pounds."),
+            ("Is 1,200 calories a day enough?",
+             "1,200 calories a day for women and 1,500 for men are common minimums without medical supervision, not starting points. Many adults lose weight steadily eating well above them, and going lower makes it hard to get enough nutrients."),
+            ("Why did my weight loss slow down?",
+             "As you lose weight, your body needs fewer calories, about 6 fewer a day for each pound lost at light activity. A 200-pound woman eating 1,680 calories has a 500-calorie deficit at first, but only about 250 by the time she reaches 160 pounds."),
+            ("How fast should I try to lose weight?",
+             "The CDC says people who lose about 1 to 2 pounds a week are more successful at keeping weight off. A pound a week, or a 500-calorie daily deficit, is a reasonable pace for most adults."),
+        ],
+    },
 }

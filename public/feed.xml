@@ -6,7 +6,15 @@
 <atom:link href="https://plainmoneycalc.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Plain-English money guides that work through real numbers, written by the author of the calculators.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>How Many Calories Should I Eat to Lose Weight?</title>
+<link>https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight</link>
+<guid isPermaLink="true">https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator>Kostan PROFF</dc:creator>
+<description>Daily calorie targets to lose 0.5 or 1 pound a week by weight, height, age and activity level, worked out with the Mifflin-St Jeor equation, plus why the number drops as you lose.</description>
+</item>
 <item>
 <title>How Much Should I Save Each Month to Reach a Goal? Tables by Deadline</title>
 <link>https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal</link>

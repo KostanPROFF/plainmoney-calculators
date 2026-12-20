@@ -683,6 +683,31 @@
       "question": "Do I pay tax on the interest my savings earn?",
       "answer": "Generally yes. The IRS treats savings account interest as taxable income, and banks usually send Form 1099-INT when you earn $10 or more in a year. The tables in this guide show interest before tax.",
       "url": "https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal"
+    },
+    {
+      "question": "How many calories should a woman eat to lose 1 pound a week?",
+      "answer": "It depends on size, age and activity. A 35-year-old woman who is 5 feet 4 inches tall and lightly active needs about 1,430 calories a day at 160 pounds, 1,560 at 180 pounds and 1,680 at 200 pounds to lose about a pound a week.",
+      "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
+    },
+    {
+      "question": "How many calories should a man eat to lose 1 pound a week?",
+      "answer": "For a 35-year-old man who is 5 feet 10 inches tall and lightly active, the target is about 1,920 calories a day at 180 pounds, 2,040 at 200 pounds and 2,170 at 220 pounds.",
+      "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
+    },
+    {
+      "question": "Is 1,200 calories a day enough?",
+      "answer": "1,200 calories a day for women and 1,500 for men are common minimums without medical supervision, not starting points. Many adults lose weight steadily eating well above them, and going lower makes it hard to get enough nutrients.",
+      "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
+    },
+    {
+      "question": "Why did my weight loss slow down?",
+      "answer": "As you lose weight, your body needs fewer calories, about 6 fewer a day for each pound lost at light activity. A 200-pound woman eating 1,680 calories has a 500-calorie deficit at first, but only about 250 by the time she reaches 160 pounds.",
+      "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
+    },
+    {
+      "question": "How fast should I try to lose weight?",
+      "answer": "The CDC says people who lose about 1 to 2 pounds a week are more successful at keeping weight off. A pound a week, or a 500-calorie daily deficit, is a reasonable pace for most adults.",
+      "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
     }
   ]
 }
