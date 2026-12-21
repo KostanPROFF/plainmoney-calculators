@@ -598,7 +598,7 @@ cards = "".join(
 page(
     "index.html",
     "Free Online Calculators for Money, Health and Everyday Math",
-    "Free calculators for mortgages, loans, take-home pay, 401(k), BMI, calories, due dates, tips and GPA. No sign-up.",
+    "Free calculators for mortgages, loans, take-home pay, 401(k), BMI, calories, due dates, tips and GPA. Results update as you type, no sign-up needed.",
     f"""
 {ad("leaderboard")}
 <p class="eyebrow">Updated for 2026 tax year</p>
@@ -915,7 +915,7 @@ page(
 )
 
 # ---------------------------------------------------------------- Personal loan
-desc = "Calculate the monthly payment and total cost of a personal loan, including origination fees and the real APR you pay."
+desc = "Calculate the monthly payment and total cost of a personal loan, including origination fees and the real APR you pay, so you can compare loan offers."
 page(
     "personal-loan-calculator.html",
     "Personal Loan Interest Calculator: Monthly Payment, True APR",
@@ -1004,7 +1004,7 @@ page(
 )
 
 # ---------------------------------------------------------------- Debt-to-income
-desc = "Calculate your debt-to-income (DTI) ratio and see how lenders will view it for a mortgage, auto loan or personal loan."
+desc = "Calculate your debt-to-income (DTI) ratio from rent or mortgage, car loans, student loans and card minimums, and see how lenders will view it for a new loan."
 page(
     "debt-to-income-calculator.html",
     "Debt-to-Income Ratio Calculator for Car Loan and Mortgage",
@@ -1498,7 +1498,7 @@ page(
 page(
     "terms.html",
     "Terms of Use",
-    "Terms of use for Plain Money Calculators: how you may use the site, the limits of our estimates, and our disclaimers.",
+    "Terms of use for Plain Money Calculators: how you may use the site, the limits of our estimates, why results are not financial advice, and our disclaimers.",
     f"""<section class="prose"><h1>Terms of Use</h1>
 <p>Last updated: November 2026.</p>
 <p>By using plainmoneycalc.com (the "site") you agree to these terms. If you do not agree, please do not use the site.</p>
