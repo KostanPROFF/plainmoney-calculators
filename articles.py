@@ -1124,4 +1124,102 @@ ARTICLES = {
              "The CDC says people who lose about 1 to 2 pounds a week are more successful at keeping weight off. A pound a week, or a 500-calorie daily deficit, is a reasonable pace for most adults."),
         ],
     },
+    "healthy-weight-for-my-height.html": {
+        "title": "What Is a Healthy Weight for My Height? Chart for Adults",
+        "description": "Healthy, overweight and obesity weight ranges in pounds for every height from 4'10\" to 6'6\", worked out from CDC BMI categories, plus what a 5% or 10% weight loss does to BMI.",
+        "related": "bmi-calculator.html",
+        "published": "2026-12-22",
+        "body": """<article class="prose">
+<h1>What is a healthy weight for my height?</h1>
+<p class="lede">For adults, a healthy weight is any weight that puts your body mass index between 18.5 and just under 25. In pounds, that range is wider than most people expect, and it moves by about 4 to 6 pounds for every inch of height.</p>
+
+<p>Weight charts used to come from insurance tables with separate columns for small, medium and large frames. Today the standard US reference is BMI, and the CDC uses the same adult categories for men and women of every age from 20 up. Because BMI is just a ratio of weight to height, you can turn it around and get a weight range for any height. That is what the chart below does, using the same formula as the <a href="bmi-calculator.html">BMI calculator</a> on this site.</p>
+
+<h2>How the chart is worked out</h2>
+<p>In US units, BMI is 703 &times; weight in pounds &divide; height in inches squared. Solving for weight gives the pounds that match a given BMI at a given height. For someone who is 5 feet 4 inches, or 64 inches, one BMI point equals 64 &times; 64 &divide; 703, which is about 5.8 pounds. So a BMI of 25 at that height is about 145.6 pounds, and a BMI of 18.5 is about 107.8 pounds.</p>
+<p>The CDC adult categories are underweight below 18.5, healthy weight from 18.5 to less than 25, overweight from 25 to less than 30, and obesity at 30 or more. The chart lists whole pounds and is rounded so that no weight falls into two columns: the healthy range starts at the first whole pound with a BMI of at least 18.5 and ends at the last whole pound below 25. The calculator rounds to the nearest pound instead, so its lower figure can be one pound lower than the chart for some heights.</p>
+
+<h2>Healthy weight chart for adults</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Height</th><th>Healthy weight</th><th>Overweight</th><th>Obesity</th></tr></thead>
+<tbody>
+<tr><td>4&prime;10&Prime;</td><td>89 to 119 lb</td><td>120 to 143 lb</td><td>144+ lb</td></tr>
+<tr><td>4&prime;11&Prime;</td><td>92 to 123 lb</td><td>124 to 148 lb</td><td>149+ lb</td></tr>
+<tr><td>5&prime;0&Prime;</td><td>95 to 128 lb</td><td>129 to 153 lb</td><td>154+ lb</td></tr>
+<tr><td>5&prime;1&Prime;</td><td>98 to 132 lb</td><td>133 to 158 lb</td><td>159+ lb</td></tr>
+<tr><td>5&prime;2&Prime;</td><td>102 to 136 lb</td><td>137 to 164 lb</td><td>165+ lb</td></tr>
+<tr><td>5&prime;3&Prime;</td><td>105 to 141 lb</td><td>142 to 169 lb</td><td>170+ lb</td></tr>
+<tr><td>5&prime;4&Prime;</td><td>108 to 145 lb</td><td>146 to 174 lb</td><td>175+ lb</td></tr>
+<tr><td>5&prime;5&Prime;</td><td>112 to 150 lb</td><td>151 to 180 lb</td><td>181+ lb</td></tr>
+<tr><td>5&prime;6&Prime;</td><td>115 to 154 lb</td><td>155 to 185 lb</td><td>186+ lb</td></tr>
+<tr><td>5&prime;7&Prime;</td><td>119 to 159 lb</td><td>160 to 191 lb</td><td>192+ lb</td></tr>
+<tr><td>5&prime;8&Prime;</td><td>122 to 164 lb</td><td>165 to 197 lb</td><td>198+ lb</td></tr>
+<tr><td>5&prime;9&Prime;</td><td>126 to 169 lb</td><td>170 to 203 lb</td><td>204+ lb</td></tr>
+<tr><td>5&prime;10&Prime;</td><td>129 to 174 lb</td><td>175 to 209 lb</td><td>210+ lb</td></tr>
+<tr><td>5&prime;11&Prime;</td><td>133 to 179 lb</td><td>180 to 215 lb</td><td>216+ lb</td></tr>
+<tr><td>6&prime;0&Prime;</td><td>137 to 184 lb</td><td>185 to 221 lb</td><td>222+ lb</td></tr>
+<tr><td>6&prime;1&Prime;</td><td>141 to 189 lb</td><td>190 to 227 lb</td><td>228+ lb</td></tr>
+<tr><td>6&prime;2&Prime;</td><td>145 to 194 lb</td><td>195 to 233 lb</td><td>234+ lb</td></tr>
+<tr><td>6&prime;3&Prime;</td><td>149 to 200 lb</td><td>201 to 240 lb</td><td>241+ lb</td></tr>
+<tr><td>6&prime;4&Prime;</td><td>152 to 205 lb</td><td>206 to 246 lb</td><td>247+ lb</td></tr>
+<tr><td>6&prime;5&Prime;</td><td>157 to 210 lb</td><td>211 to 253 lb</td><td>254+ lb</td></tr>
+<tr><td>6&prime;6&Prime;</td><td>161 to 216 lb</td><td>217 to 259 lb</td><td>260+ lb</td></tr>
+</tbody></table></div>
+<p>Two things stand out. First, the range is broad. At 5 feet 4 inches, anything from 108 to 145 pounds counts as a healthy weight, a spread of 37 pounds. At 6 feet it runs from 137 to 184 pounds, a spread of 47. Two people of the same height can differ by 40 pounds and both sit in the same category.</p>
+<p>Second, the bands get wider as height goes up. At 4 feet 10 inches, one BMI point is about 4.8 pounds; at 6 feet 6 inches it is about 8.7. That is why tall people often look surprisingly lean at a BMI of 26 or 27, and why a short person can move from healthy to overweight with a gain of just 10 or 15 pounds.</p>
+
+<h2>Is the chart different for men and women?</h2>
+<p>No. The CDC applies the same adult BMI categories regardless of sex, age or race, so the chart has a single set of columns. What differs is what a given BMI tends to mean. At the same BMI, women on average carry more body fat than men, and older adults tend to carry more fat than younger adults because muscle mass declines with age.</p>
+<p>In practice, men and women end up at different places in the chart mostly because of height. The average man is several inches taller than the average woman, so his healthy range simply sits further down the table. A 5-foot-10 man and a 5-foot-10 woman have the same range: 129 to 174 pounds.</p>
+
+<h2>What a small weight loss does to BMI</h2>
+<p>People with a BMI above 25 often look at the gap between their weight and the top of the healthy range and decide the goal is out of reach. A more useful first target is a loss of 5% to 10% of body weight. The CDC notes that losing even that much is likely to bring health benefits, such as improvements in blood pressure, cholesterol and blood sugar. Here is what it does to BMI at two common heights.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Height and weight</th><th>BMI now</th><th>After 5% loss</th><th>After 10% loss</th></tr></thead>
+<tbody>
+<tr><td>5 ft 4 in, 160 lb</td><td>27.5</td><td>152 lb, BMI 26.1</td><td>144 lb, BMI 24.7</td></tr>
+<tr><td>5 ft 4 in, 180 lb</td><td>30.9</td><td>171 lb, BMI 29.3</td><td>162 lb, BMI 27.8</td></tr>
+<tr><td>5 ft 4 in, 200 lb</td><td>34.3</td><td>190 lb, BMI 32.6</td><td>180 lb, BMI 30.9</td></tr>
+<tr><td>5 ft 4 in, 220 lb</td><td>37.8</td><td>209 lb, BMI 35.9</td><td>198 lb, BMI 34.0</td></tr>
+<tr><td>5 ft 4 in, 240 lb</td><td>41.2</td><td>228 lb, BMI 39.1</td><td>216 lb, BMI 37.1</td></tr>
+<tr><td>5 ft 10 in, 180 lb</td><td>25.8</td><td>171 lb, BMI 24.5</td><td>162 lb, BMI 23.2</td></tr>
+<tr><td>5 ft 10 in, 200 lb</td><td>28.7</td><td>190 lb, BMI 27.3</td><td>180 lb, BMI 25.8</td></tr>
+<tr><td>5 ft 10 in, 220 lb</td><td>31.6</td><td>209 lb, BMI 30.0</td><td>198 lb, BMI 28.4</td></tr>
+<tr><td>5 ft 10 in, 240 lb</td><td>34.4</td><td>228 lb, BMI 32.7</td><td>216 lb, BMI 31.0</td></tr>
+<tr><td>5 ft 10 in, 260 lb</td><td>37.3</td><td>247 lb, BMI 35.4</td><td>234 lb, BMI 33.6</td></tr>
+</tbody></table></div>
+<p>At 5 feet 4 inches, a 10% loss lowers BMI by a little over 3 points from a starting point near 30, and by about 4 points from 240 pounds. At 5 feet 10 inches the drop is a bit smaller in BMI terms for the same percentage, because each point is worth more pounds. A 200-pound man at that height who loses 10% goes from 28.7 to 25.8, about 6 pounds above the top of the healthy range.</p>
+<p>The table also shows where category lines fall. At 5 feet 4 inches, obesity starts at 175 pounds, class 2 obesity (BMI 35) at 204 pounds and class 3 (BMI 40) at 234 pounds. At 5 feet 10 inches, the same lines are at 210, 244 and 279 pounds. Crossing one of them is not a health event in itself, but it does change how doctors talk about risk and which treatments they consider.</p>
+
+<h2>Where the chart can mislead</h2>
+<p>BMI only knows your height and weight. It cannot tell muscle from fat, so someone who lifts weights can land in the overweight column with little body fat. A 6-foot man who weighs 200 pounds has a BMI of 27.1, and for a muscular build that may describe a fit body rather than an excess of fat. The reverse also happens: an older adult who has lost muscle can show a healthy BMI while carrying more fat than the number suggests.</p>
+<p>It also says nothing about where fat is stored. Fat around the abdomen carries more risk for type 2 diabetes and heart disease than fat on the hips and thighs, which is why a waist measurement is a useful companion to the chart. The CDC calls BMI a screening measure and says it should be considered alongside other factors, so treat the chart as a quick check rather than a verdict.</p>
+<p>The chart is for adults only. For children and teens aged 2 to 19, BMI is compared with others of the same age and sex on CDC growth charts and reported as a percentile, and these adult columns do not apply.</p>
+
+<h2>If you are below the healthy range</h2>
+<p>Underweight gets less attention, but it matters too. At 5 feet 4 inches, a weight under 108 pounds puts BMI below 18.5. A low weight can be a sign that you are not getting enough energy or nutrients, and it can come with health problems of its own. Some people are naturally slim and healthy at the low end, but unexplained weight loss, or a weight that keeps drifting down, is worth raising with a doctor.</p>
+
+<h2>Turning the chart into a goal</h2>
+<p>Find your height in the chart and note where you sit today. If you are in the healthy column, the goal is usually to stay there, and the range gives you plenty of room. If you are above it, pick the 5% or 10% figure from your own weight as the first milestone, not the top of the healthy range. It is closer, it is where many of the health gains start, and you can reset the goal once you get there.</p>
+<p>To see how long a goal like that might take, the <a href="calorie-calculator.html">calorie calculator</a> estimates how much to eat to lose about half a pound or a pound a week. Rerun the BMI calculator every 10 pounds or so to watch the number move, and talk to a doctor if you are pregnant, have a medical condition, or are not sure which weight is right for you.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures use BMI = 703 &times; pounds &divide; inches squared and the CDC adult categories (healthy 18.5 to less than 25, overweight 25 to less than 30, obesity 30 or more), shown in whole pounds. They apply to adults 20 and older and are general information only, not medical advice.</p>
+</article>""",
+        "faq": [
+            ('What is a healthy weight for a 5 foot 4 inch woman?',
+             'Using the CDC adult BMI range of 18.5 to just under 25, a healthy weight at 5 feet 4 inches is about 108 to 145 pounds. The same range applies to men of that height.'),
+            ('What is a healthy weight for a 5 foot 10 inch man?',
+             'At 5 feet 10 inches, a healthy weight is about 129 to 174 pounds. Overweight starts at about 175 pounds and obesity at about 210 pounds.'),
+            ('How many pounds is one BMI point?',
+             'It depends on height. One BMI point is about 4.8 pounds at 4 feet 10 inches, 5.8 pounds at 5 feet 4 inches, 7.0 pounds at 5 feet 10 inches and 8.7 pounds at 6 feet 6 inches.'),
+            ('Is the healthy weight range different for men and women?',
+             'No. The CDC uses the same adult BMI categories for men and women of all ages. Women tend to carry more body fat than men at the same BMI, but the weight ranges in the chart are the same.'),
+            ('Does the chart work for children?',
+             'No. For ages 2 to 19, BMI is compared with children of the same age and sex on CDC growth charts and reported as a percentile. The adult categories in this chart do not apply.'),
+        ],
+    },
 }
