@@ -1126,7 +1126,7 @@ ARTICLES = {
     },
     "healthy-weight-for-my-height.html": {
         "title": "What Is a Healthy Weight for My Height? Chart for Adults",
-        "description": "Healthy, overweight and obesity weight ranges in pounds for every height from 4'10\" to 6'6\", worked out from CDC BMI categories, plus what a 5% or 10% weight loss does to BMI.",
+        "description": "Healthy, overweight and obesity weight ranges in pounds for every height from 4 ft 10 in to 6 ft 6 in, worked out from CDC BMI categories, plus what a 5% or 10% weight loss does to BMI.",
         "related": "bmi-calculator.html",
         "published": "2026-12-22",
         "body": """<article class="prose">
