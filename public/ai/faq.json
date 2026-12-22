@@ -708,6 +708,31 @@
       "question": "How fast should I try to lose weight?",
       "answer": "The CDC says people who lose about 1 to 2 pounds a week are more successful at keeping weight off. A pound a week, or a 500-calorie daily deficit, is a reasonable pace for most adults.",
       "url": "https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight"
+    },
+    {
+      "question": "What is a healthy weight for a 5 foot 4 inch woman?",
+      "answer": "Using the CDC adult BMI range of 18.5 to just under 25, a healthy weight at 5 feet 4 inches is about 108 to 145 pounds. The same range applies to men of that height.",
+      "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
+    },
+    {
+      "question": "What is a healthy weight for a 5 foot 10 inch man?",
+      "answer": "At 5 feet 10 inches, a healthy weight is about 129 to 174 pounds. Overweight starts at about 175 pounds and obesity at about 210 pounds.",
+      "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
+    },
+    {
+      "question": "How many pounds is one BMI point?",
+      "answer": "It depends on height. One BMI point is about 4.8 pounds at 4 feet 10 inches, 5.8 pounds at 5 feet 4 inches, 7.0 pounds at 5 feet 10 inches and 8.7 pounds at 6 feet 6 inches.",
+      "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
+    },
+    {
+      "question": "Is the healthy weight range different for men and women?",
+      "answer": "No. The CDC uses the same adult BMI categories for men and women of all ages. Women tend to carry more body fat than men at the same BMI, but the weight ranges in the chart are the same.",
+      "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
+    },
+    {
+      "question": "Does the chart work for children?",
+      "answer": "No. For ages 2 to 19, BMI is compared with children of the same age and sex on CDC growth charts and reported as a percentile. The adult categories in this chart do not apply.",
+      "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
     }
   ]
 }
