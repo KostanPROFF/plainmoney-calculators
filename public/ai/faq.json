@@ -733,6 +733,31 @@
       "question": "Does the chart work for children?",
       "answer": "No. For ages 2 to 19, BMI is compared with children of the same age and sex on CDC growth charts and reported as a percentile. The adult categories in this chart do not apply.",
       "url": "https://plainmoneycalc.com/healthy-weight-for-my-height"
+    },
+    {
+      "question": "Can you raise your GPA by a full point in one semester?",
+      "answer": "Only very early. After one 15-credit semester, a 2.0 student who earns all A grades in the next 15 credits reaches 3.0. After 30 credits the same perfect semester reaches 2.67, and after 60 credits only 2.40.",
+      "url": "https://plainmoneycalc.com/how-much-can-i-raise-my-gpa"
+    },
+    {
+      "question": "What GPA do I need this semester to get a 3.0?",
+      "answer": "Multiply 3.0 by your total credits after this term, subtract your current GPA times your completed credits, and divide by the credits you take this term. With a 2.7 over 30 credits and 15 new credits, you need a 3.60.",
+      "url": "https://plainmoneycalc.com/how-much-can-i-raise-my-gpa"
+    },
+    {
+      "question": "How much does one F lower my GPA?",
+      "answer": "It depends on how many credits you have. For a 3.5 student with 60 credits taking five 3-credit classes, one F and four A grades give a 3.44 cumulative GPA instead of 3.60. After only 15 credits the same F leaves 3.35 instead of 3.75.",
+      "url": "https://plainmoneycalc.com/how-much-can-i-raise-my-gpa"
+    },
+    {
+      "question": "Does retaking a class replace the grade?",
+      "answer": "At many schools it does, but some average both attempts. Replacing an F with an A raises a 2.6 over 45 credits to about 2.87; averaging the two attempts raises it only to about 2.69.",
+      "url": "https://plainmoneycalc.com/how-much-can-i-raise-my-gpa"
+    },
+    {
+      "question": "What GPA do I need to keep federal financial aid?",
+      "answer": "Federal rules require at least a C average, or the equivalent, by the end of the second academic year for programs longer than two years. Most schools use a 2.0 cumulative GPA, but each school sets its own policy.",
+      "url": "https://plainmoneycalc.com/how-much-can-i-raise-my-gpa"
     }
   ]
 }

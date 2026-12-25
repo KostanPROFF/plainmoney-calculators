@@ -39,6 +39,7 @@ Run by Kostiantyn Kozulko (Kostan PROFF), founder of Constantine Commerce Soluti
 
 ## Guides
 
+- [How Much Can I Raise My GPA in One Semester?](https://plainmoneycalc.com/how-much-can-i-raise-my-gpa): How far one semester can move a cumulative GPA after 30, 60 or 90 credits, the semester GPA you need to hit a target, and what an F or a retake really does.
 - [What Is a Healthy Weight for My Height? Chart for Adults](https://plainmoneycalc.com/healthy-weight-for-my-height): Healthy, overweight and obesity weight ranges in pounds for every height from 4 ft 10 in to 6 ft 6 in, worked out from CDC BMI categories, plus what a 5% or 10% weight loss does to BMI.
 - [How Many Calories Should I Eat to Lose Weight?](https://plainmoneycalc.com/how-many-calories-should-i-eat-to-lose-weight): Daily calorie targets to lose 0.5 or 1 pound a week by weight, height, age and activity level, worked out with the Mifflin-St Jeor equation, plus why the number drops as you lose.
 - [How Much Should I Save Each Month to Reach a Goal? Tables by Deadline](https://plainmoneycalc.com/how-much-to-save-each-month-for-a-goal): Monthly savings needed for $5,000, $10,000, $20,000 and $50,000 goals over one to five years, what a 0% to 5% APY changes, and how much a head start or a late start is worth.
