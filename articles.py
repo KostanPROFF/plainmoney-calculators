@@ -1222,4 +1222,90 @@ ARTICLES = {
              'No. For ages 2 to 19, BMI is compared with children of the same age and sex on CDC growth charts and reported as a percentile. The adult categories in this chart do not apply.'),
         ],
     },
+    "how-much-can-i-raise-my-gpa.html": {
+        "title": "How Much Can I Raise My GPA in One Semester?",
+        "description": "How far one semester can move a cumulative GPA after 30, 60 or 90 credits, the semester GPA you need to hit a target, and what an F or a retake really does.",
+        "related": "gpa-calculator.html",
+        "published": "2026-12-25",
+        "body": """<article class="prose">
+<h1>How much can I raise my GPA in one semester?</h1>
+<p class="lede">It depends almost entirely on how many credits you already have. A strong semester can lift a freshman's GPA by a full point, while the same grades in senior year may move it by a quarter of a point or less.</p>
+
+<p>A cumulative GPA is an average of every grade you have earned, weighted by credit hours. Each new semester is added to that average, so its pull shrinks as the pile of earlier credits grows. That is simple to say, but it is easy to underestimate how quickly the effect fades. The tables below put numbers on it, using the same formula as the <a href="gpa-calculator.html">GPA calculator</a> on this site.</p>
+
+<h2>The formula behind every number here</h2>
+<p>Grade points for a class are the grade value times the credit hours. On the standard 4.0 scale an A is 4.0, a B is 3.0, a C is 2.0 and an F is 0, with plus and minus grades in between. Your cumulative GPA is total grade points divided by total credits.</p>
+<p>To see what a new semester does, multiply your current GPA by the credits you have completed. That is your existing pile of grade points. Add the points from the new semester and divide by all credits combined. A student with a 2.5 over 30 credits has 75 grade points. A 15-credit semester of straight A's adds 60 more, for 135 points over 45 credits, or exactly 3.0.</p>
+<p>All examples assume a 15-credit semester, which is a typical full load at a US college, and the plain 4.0 scale with no weighting for honors or AP classes. Results are rounded to two decimals.</p>
+
+<h2>What one semester of straight A's does</h2>
+<p>This is the best case: a 4.0 in every class for a full 15-credit term. The table shows where your cumulative GPA lands afterward, depending on the GPA and credits you start with.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>GPA now</th><th>After 30 credits</th><th>After 60 credits</th><th>After 90 credits</th></tr></thead>
+<tbody>
+<tr><td>2.0</td><td>2.67</td><td>2.40</td><td>2.29</td></tr>
+<tr><td>2.5</td><td>3.00</td><td>2.80</td><td>2.71</td></tr>
+<tr><td>3.0</td><td>3.33</td><td>3.20</td><td>3.14</td></tr>
+<tr><td>3.3</td><td>3.53</td><td>3.44</td><td>3.40</td></tr>
+</tbody></table></div>
+<p>Read across any row and the gain shrinks. A student at 2.0 after one year (30 credits) can reach 2.67 with a perfect semester, a jump of two thirds of a point. After three years (90 credits) the same perfect semester only reaches 2.29. The grades are identical; the difference is that the new 15 credits are a sixth of the total in one case and a seventh of a far larger total in the other.</p>
+<p>The first semester is the extreme case. After just 15 credits, a 2.0 student who earns straight A's next term finishes at 3.0, a full point higher, because the new grades count exactly as much as the old ones.</p>
+<p>Straight A's are also not what most people should plan around. With a more realistic 3.5 semester, a 2.5 student moves to 2.83 after 30 credits, 2.70 after 60 and 2.64 after 90. A 3.0 student moves to 3.17, 3.10 and 3.07.</p>
+
+<h2>The semester GPA you need to hit a target</h2>
+<p>The more useful question is usually the reverse: you have a number to reach, such as a 3.0 for a scholarship or a 2.0 to stay in good standing, and want to know what grades it takes. Rearranging the formula gives the GPA you need over the next block of credits:</p>
+<p>Needed GPA = (target &times; total credits after the term &minus; current GPA &times; credits so far) &divide; new credits.</p>
+<p>Here is what that works out to over one, two and three 15-credit semesters (terms). Anything above 4.0 cannot be reached on an unweighted scale.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Starting point and goal</th><th>1 term</th><th>2 terms</th><th>3 terms</th></tr></thead>
+<tbody>
+<tr><td>2.7 after 30 credits, goal 3.0</td><td>3.60</td><td>3.30</td><td>3.20</td></tr>
+<tr><td>2.7 after 60 credits, goal 3.0</td><td>Not possible</td><td>3.60</td><td>3.40</td></tr>
+<tr><td>2.7 after 90 credits, goal 3.0</td><td>Not possible</td><td>3.90</td><td>3.60</td></tr>
+<tr><td>3.2 after 30 credits, goal 3.5</td><td>Not possible</td><td>3.80</td><td>3.70</td></tr>
+<tr><td>3.2 after 60 credits, goal 3.5</td><td>Not possible</td><td>Not possible</td><td>3.90</td></tr>
+<tr><td>1.8 after 30 credits, goal 2.0</td><td>2.40</td><td>2.20</td><td>2.13</td></tr>
+<tr><td>1.8 after 60 credits, goal 2.0</td><td>2.80</td><td>2.40</td><td>2.27</td></tr>
+</tbody></table></div>
+<p>Two patterns are worth noticing. First, timing matters more than effort. Going from 2.7 to 3.0 takes a 3.60 semester as a sophomore, but at 60 credits it cannot be done in one term at all, and at 90 credits it takes two semesters averaging 3.90. If you are close to a cutoff, the cheapest time to fix it is now.</p>
+<p>Second, spreading the goal out makes it far more realistic. The student at 2.7 with 30 credits needs a 3.60 to hit 3.0 in one term, which is mostly A's, but only a 3.20 if they give it three semesters, which is mostly B+ and B work with a few A's. Small targets of a tenth or two are reachable for nearly everyone; jumps of half a point late in a degree usually are not.</p>
+
+<h2>What one bad grade costs</h2>
+<p>The same math works in reverse, and it is gentler than many students fear. Take a student with a 3.5 cumulative GPA after 60 credits who takes five 3-credit classes. With A's in all five, the semester GPA is 4.0 and the cumulative GPA rises to 3.60. Swap one A for a C and the semester drops to 3.60, the cumulative GPA to 3.52. Even an F in that one class leaves a 3.20 semester and a 3.44 cumulative GPA.</p>
+<p>Earlier in college the damage is larger. With the same grades after only 15 credits, an F in one class pulls the cumulative GPA to 3.35 instead of 3.75. Credit hours matter too: an F in a 4-credit lab science weighs a third more than an F in a 3-credit class, so the heaviest courses are the ones to protect.</p>
+
+<h2>Retakes and grade replacement</h2>
+<p>Retaking a class is often the fastest single fix, but how much it helps depends on your school's policy. Under grade replacement, the new grade takes the old one's place in the GPA. Under averaging, both attempts stay on the record and both count.</p>
+<p>Consider a student with a 2.6 GPA over 45 credits, which is 117 grade points, including an F in a 3-credit class. Retaking that class and earning an A adds 12 points. With grade replacement, the F's zero points and its 3 credits drop out, so the GPA becomes 129 &divide; 45 = 2.87. With averaging, both attempts count, so it becomes 129 &divide; 48 = 2.69. That is a gain of about 0.27 versus 0.09 from the same A.</p>
+<p>Replacing a C instead of an F helps less, because a C already carried 6 points: the GPA goes to 2.73 under replacement and still 2.69 under averaging. In other words, retakes pay off most for failed classes and much less for passed ones.</p>
+<p>If you receive federal student aid, there is a second rule to know. According to the Federal Student Aid handbook, aid can pay for retaking a failed class, but a class you already passed can be retaken with federal aid only once. Schools also decide how retakes count toward satisfactory academic progress, so check with the financial aid office before you register.</p>
+
+<h2>Why the 2.0 line matters for aid</h2>
+<p>Federal Student Aid requires every school to have a satisfactory academic progress policy, and the school reviews it at least once a year. For a program longer than two academic years, the federal rules require at least a C average, or its equivalent, at the end of the second academic year. Many schools set that standard as a 2.0 cumulative GPA, along with a minimum share of attempted credits that you actually complete.</p>
+<p>The details, including appeals and probation periods, are set by each school, so read your own school's policy. The math above still applies: a 1.8 student after 30 credits needs a 2.40 semester to get back to 2.0 in one term, while waiting until 60 credits pushes that to 2.80.</p>
+
+<h2>How to plan your own semester</h2>
+<p>Start with your transcript. Find your cumulative GPA and the credits that count toward it, which may be fewer than total credits if you have pass/fail classes or transfer credit that carries no grade. Then open the <a href="gpa-calculator.html">GPA calculator</a>, enter those two numbers in the optional cumulative fields, and try different grade mixes for the classes you are taking.</p>
+<p>Work from the target back to the grades. If you need a 3.40 semester, try a mix like two A's and three B's across five 3-credit classes, which gives exactly 3.40, and see whether that looks realistic for your schedule. If a grade is shown as a percentage on your syllabus, the <a href="percentage-calculator.html">percentage calculator</a> can tell you what score you need on the final to stay in a given letter range.</p>
+<p>Finally, remember that your school's own scale wins. Some count an A+ as 4.3, some leave out plus and minus grades, and graduate programs often recalculate GPA on their own terms. The averages work the same way, but the inputs can differ.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures use an unweighted 4.0 scale (A 4.0, B 3.0, C 2.0, F 0), 15-credit semesters and the formula cumulative GPA = total grade points &divide; total credits, rounded to two decimals. Retake and financial aid rules vary by school; this is general information only.</p>
+</article>""",
+        "faq": [
+            ('Can you raise your GPA by a full point in one semester?',
+             'Only very early. After one 15-credit semester, a 2.0 student who earns all A grades in the next 15 credits reaches 3.0. After 30 credits the same perfect semester reaches 2.67, and after 60 credits only 2.40.'),
+            ('What GPA do I need this semester to get a 3.0?',
+             'Multiply 3.0 by your total credits after this term, subtract your current GPA times your completed credits, and divide by the credits you take this term. With a 2.7 over 30 credits and 15 new credits, you need a 3.60.'),
+            ('How much does one F lower my GPA?',
+             'It depends on how many credits you have. For a 3.5 student with 60 credits taking five 3-credit classes, one F and four A grades give a 3.44 cumulative GPA instead of 3.60. After only 15 credits the same F leaves 3.35 instead of 3.75.'),
+            ('Does retaking a class replace the grade?',
+             'At many schools it does, but some average both attempts. Replacing an F with an A raises a 2.6 over 45 credits to about 2.87; averaging the two attempts raises it only to about 2.69.'),
+            ('What GPA do I need to keep federal financial aid?',
+             'Federal rules require at least a C average, or the equivalent, by the end of the second academic year for programs longer than two years. Most schools use a 2.0 cumulative GPA, but each school sets its own policy.'),
+        ],
+    },
 }
