@@ -1248,7 +1248,7 @@ ARTICLES = {
 <tr><td>3.0</td><td>3.33</td><td>3.20</td><td>3.14</td></tr>
 <tr><td>3.3</td><td>3.53</td><td>3.44</td><td>3.40</td></tr>
 </tbody></table></div>
-<p>Read across any row and the gain shrinks. A student at 2.0 after one year (30 credits) can reach 2.67 with a perfect semester, a jump of two thirds of a point. After three years (90 credits) the same perfect semester only reaches 2.29. The grades are identical; the difference is that the new 15 credits are a sixth of the total in one case and a seventh of a far larger total in the other.</p>
+<p>Read across any row and the gain shrinks. A student at 2.0 after one year (30 credits) can reach 2.67 with a perfect semester, a jump of two thirds of a point. After three years (90 credits) the same perfect semester only reaches 2.29. The grades are identical; the difference is that the new 15 credits are a third of the total in one case and a seventh of a far larger total in the other.</p>
 <p>The first semester is the extreme case. After just 15 credits, a 2.0 student who earns straight A's next term finishes at 3.0, a full point higher, because the new grades count exactly as much as the old ones.</p>
 <p>Straight A's are also not what most people should plan around. With a more realistic 3.5 semester, a 2.5 student moves to 2.83 after 30 credits, 2.70 after 60 and 2.64 after 90. A 3.0 student moves to 3.17, 3.10 and 3.07.</p>
 
@@ -1281,7 +1281,7 @@ ARTICLES = {
 <p>If you receive federal student aid, there is a second rule to know. According to the Federal Student Aid handbook, aid can pay for retaking a failed class, but a class you already passed can be retaken with federal aid only once. Schools also decide how retakes count toward satisfactory academic progress, so check with the financial aid office before you register.</p>
 
 <h2>Why the 2.0 line matters for aid</h2>
-<p>Federal Student Aid requires every school to have a satisfactory academic progress policy, and the school reviews it at least once a year. For a program longer than two academic years, the federal rules require at least a C average, or its equivalent, at the end of the second academic year. Many schools set that standard as a 2.0 cumulative GPA, along with a minimum share of attempted credits that you actually complete.</p>
+<p>Federal Student Aid requires every school to have a satisfactory academic progress policy, and the school reviews it at least once a year. For a program longer than two academic years, the federal rules require that at the end of the second academic year you have at least a C average, or its equivalent, or an academic standing consistent with your school's requirements for graduation. Many schools set that standard as a 2.0 cumulative GPA, along with a minimum share of attempted credits that you actually complete.</p>
 <p>The details, including appeals and probation periods, are set by each school, so read your own school's policy. The math above still applies: a 1.8 student after 30 credits needs a 2.40 semester to get back to 2.0 in one term, while waiting until 60 credits pushes that to 2.80.</p>
 
 <h2>How to plan your own semester</h2>
@@ -1305,7 +1305,7 @@ ARTICLES = {
             ('Does retaking a class replace the grade?',
              'At many schools it does, but some average both attempts. Replacing an F with an A raises a 2.6 over 45 credits to about 2.87; averaging the two attempts raises it only to about 2.69.'),
             ('What GPA do I need to keep federal financial aid?',
-             'Federal rules require at least a C average, or the equivalent, by the end of the second academic year for programs longer than two years. Most schools use a 2.0 cumulative GPA, but each school sets its own policy.'),
+             'For programs longer than two academic years, federal rules require at least a C average, or the equivalent, by the end of the second academic year, or an academic standing consistent with the school\'s requirements for graduation. Most schools use a 2.0 cumulative GPA, but each school sets its own policy.'),
         ],
     },
 }
