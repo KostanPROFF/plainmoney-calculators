@@ -1308,4 +1308,98 @@ ARTICLES = {
              'For programs longer than two academic years, federal rules require at least a C average, or the equivalent, by the end of the second academic year, or an academic standing consistent with the school\'s requirements for graduation. Most schools use a 2.0 cumulative GPA, but each school sets its own policy.'),
         ],
     },
+    "how-much-do-extra-mortgage-payments-save.html": {
+        "title": "How Much Do Extra Mortgage Payments Save?",
+        "description": "What paying $50 to $1,000 extra a month does to a $350,000 mortgage at 6.5%: years cut, interest saved, biweekly payments, lump sums and earlier PMI removal.",
+        "related": "mortgage-calculator.html",
+        "published": "2026-12-29",
+        "body": """<article class="prose">
+<h1>How much do extra mortgage payments save?</h1>
+<p class="lede">More than most people expect, and most of it comes from paying early. On a $350,000 loan at 6.5%, an extra $200 a month cuts about six years off a 30-year mortgage and saves roughly $108,000 in interest.</p>
+
+<p>Extra payments are one of the few money moves where the return is known in advance. Every dollar you send above the required payment lowers the balance, and every later month's interest is charged on that smaller balance. The saving is equal to your mortgage rate, with no market risk. The catch is that the money is locked in the house until you sell or refinance, so it is worth knowing exactly what you get before you commit.</p>
+<p>All figures below come from a month-by-month amortization using the same formula as the <a href="mortgage-calculator.html">mortgage calculator</a> on this site. Unless a table says otherwise, the example is a $350,000 fixed-rate loan at 6.5% for 30 years. The regular principal and interest payment is $2,212.24, and paid on schedule the loan costs $446,406 in interest. Taxes, insurance and PMI are left out, because extra payments do not change them.</p>
+
+<h2>How an extra payment works</h2>
+<p>Each month, interest is the balance times one twelfth of the annual rate. At 6.5% on $350,000 that is $1,895.83 in the first month, so only $316 of the $2,212 payment reduces the balance. This is why the early years feel so slow: most of the payment is interest.</p>
+<p>An extra $200 in that first month goes entirely to principal. It is worth $200 of balance, but it also removes $1.08 of interest from next month, and from every month after that, until the loan is gone. Those small amounts compound over decades. The extra dollars do not lower your required payment on a standard fixed-rate loan. Instead, the loan ends sooner.</p>
+
+<h2>What different extra amounts do</h2>
+<p>This table adds the same extra amount every month, starting with the first payment, and runs the loan to zero.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Extra per month</th><th>Paid off in</th><th>Total interest</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>$0</td><td>30 yr</td><td>$446,406</td><td>-</td></tr>
+<tr><td>$50</td><td>28 yr 1 mo</td><td>$412,324</td><td>$34,081</td></tr>
+<tr><td>$100</td><td>26 yr 6 mo</td><td>$383,779</td><td>$62,627</td></tr>
+<tr><td>$200</td><td>23 yr 10 mo</td><td>$338,309</td><td>$108,097</td></tr>
+<tr><td>$300</td><td>21 yr 9 mo</td><td>$303,412</td><td>$142,994</td></tr>
+<tr><td>$500</td><td>18 yr 7 mo</td><td>$252,803</td><td>$193,603</td></tr>
+<tr><td>$1,000</td><td>13 yr 10 mo</td><td>$180,452</td><td>$265,954</td></tr>
+</tbody></table></div>
+<p>Even $50 a month takes almost two years off the loan. The returns are not quite linear, though. Doubling from $100 to $200 adds about $45,000 of savings, while going from $500 to $1,000 adds about $72,000 on twice the money. Each extra dollar still saves interest at 6.5%, but there are fewer years left for it to work.</p>
+<p>It also helps to compare what you put in with what you save. At $200 a month for the 286 months the loan now lasts, you pay $57,200 in extra principal and avoid $108,097 of interest. At $100 a month, $31,800 of extra payments saves $62,627. You are not paying money away; you are paying your own balance sooner and skipping the interest on it.</p>
+
+<h2>The rate changes the size of the saving</h2>
+<p>The higher your rate, the more each extra dollar is worth. Here is the same $350,000 loan with $200 extra a month at three rates.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rate</th><th>Regular payment</th><th>Paid off in</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>5.5%</td><td>$1,987</td><td>24 yr 2 mo</td><td>$83,057</td></tr>
+<tr><td>6.5%</td><td>$2,212</td><td>23 yr 10 mo</td><td>$108,097</td></tr>
+<tr><td>7.5%</td><td>$2,447</td><td>23 yr 5 mo</td><td>$137,214</td></tr>
+</tbody></table></div>
+<p>The time saved is similar at every rate, about six years, but the dollars saved rise sharply. At 7.5% the same $200 a month saves about $54,000 more than at 5.5%. If you locked in a rate well under 4%, the math is much weaker, and money in a high-yield savings account or a 401(k) with a match may do more for you.</p>
+
+<h2>Early money counts the most</h2>
+<p>A lump sum, such as a tax refund or a bonus, shows the timing effect clearly. This table puts a single $10,000 payment on the same loan at different points and then returns to the regular payment.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>One-time $10,000 paid</th><th>Paid off in</th><th>Time saved</th><th>Interest saved</th></tr></thead>
+<tbody>
+<tr><td>First month</td><td>27 yr 7 mo</td><td>2 yr 5 mo</td><td>$54,391</td></tr>
+<tr><td>Start of year 6</td><td>28 yr 3 mo</td><td>1 yr 9 mo</td><td>$37,553</td></tr>
+<tr><td>Start of year 11</td><td>28 yr 9 mo</td><td>1 yr 3 mo</td><td>$24,932</td></tr>
+<tr><td>Start of year 21</td><td>29 yr 4 mo</td><td>8 mo</td><td>$8,638</td></tr>
+</tbody></table></div>
+<p>The same $10,000 is worth more than five times as much in the first month as in year 21. Early in the loan, a dollar of principal avoids 30 years of interest; late in the loan, it avoids only a few. If you plan to prepay at all, the first ten years are when it pays off most.</p>
+
+<h2>Biweekly payments</h2>
+<p>Paying half your payment every two weeks is a popular way to prepay without noticing. A year has 52 weeks, so you make 26 half payments, which equals 13 full payments instead of 12. That one extra payment a year works out to $184.35 a month on this loan. Spread evenly, it pays the loan off in about 24 years and 2 months and saves about $101,800 in interest.</p>
+<p>You do not need a special program to get this result. Some lenders and outside companies charge setup or per-payment fees for biweekly plans, and some hold the half payments until a full payment is collected, so the money does not reach principal any sooner. Dividing your monthly payment by 12 and adding that amount each month gives almost the same saving with no fees.</p>
+
+<h2>Paying off a 30-year loan in 15 years</h2>
+<p>To turn this 30-year loan into a 15-year payoff at the same 6.5% rate, you would add about $837 a month, for a total of $3,049. Interest falls to $198,798, which is $247,608 less than paying on schedule. Lenders usually price 15-year loans at a lower rate than 30-year loans, so if you are sure you can afford the higher payment, a 15-year loan from the start would save even more.</p>
+<p>The advantage of keeping the 30-year loan and prepaying is flexibility. If you lose a job or have a large medical bill, you can stop the extra payments and fall back to $2,212. With a 15-year loan, the higher payment is required every month.</p>
+
+<h2>Extra payments can end PMI sooner</h2>
+<p>With less than 20% down on a conventional loan, you usually pay private mortgage insurance. The Consumer Financial Protection Bureau explains that under federal law you can ask your servicer to cancel PMI once your balance reaches 80% of the home's original value, and it must end automatically when the balance is scheduled to reach 78%, as long as you are current on payments. The automatic date follows the original schedule, but the request date moves up when you prepay.</p>
+<p>Take a $400,000 home bought with 10% down, a $360,000 loan at 6.5%. Paying on schedule, the balance reaches the 80% mark ($320,000) after 7 years and 11 months, and the automatic 78% date is 9 years and 1 month away. With $200 extra a month you reach 80% in 5 years and 4 months, and with $500 extra in 3 years and 8 months. Your servicer may require a good payment history and sometimes an appraisal, so ask for its rules in writing.</p>
+
+<h2>Before you send extra money</h2>
+<p>Check your loan documents for a prepayment penalty. They are uncommon today. CFPB rules allow them only on certain fixed-rate qualified mortgages, and only during the first three years of the loan. Next, make sure the extra goes to principal. Many servicers have a separate box or online option for additional principal; if you just send more money, it may be held or applied to next month's payment instead. Check your next statement to confirm the balance dropped by the full amount.</p>
+<p>Then look at the rest of your finances. Prepaying a 6.5% mortgage makes less sense while you carry credit card debt at 20% or more, skip a 401(k) employer match or have no emergency fund. Home equity is hard to get back out quickly. The <a href="credit-card-payoff-calculator.html">credit card payoff calculator</a> and the <a href="savings-goal-calculator.html">savings goal calculator</a> can help you see whether those come first.</p>
+<p>Finally, ask your servicer about a recast if you plan to make one large payment. A recast keeps the same rate and end date but recalculates a lower monthly payment from the new balance, usually for a fee. It saves less interest than keeping the old payment, but it lowers your monthly bill.</p>
+
+<h2>Run your own numbers</h2>
+<p>Open the <a href="mortgage-calculator.html">mortgage calculator</a> and enter your current balance as the loan amount, your rate and the years left on the loan. The schedule shows how much of each year's payments goes to interest. To estimate the effect of prepaying, compare the total interest for your remaining term with a shorter term: the extra payment needed to pay off by that date is the difference between the two monthly payments.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: December 2026. Figures assume a fixed-rate loan, monthly compounding, payments made on time and extra payments applied to principal the month they are paid. Main example: $350,000 at 6.5% for 30 years. Taxes, insurance, PMI and any tax deduction for mortgage interest are not included. This is general information, not financial advice.</p>
+</article>""",
+        "faq": [
+            ('How much does an extra $100 a month save on a mortgage?',
+             'On a $350,000 30-year loan at 6.5%, an extra $100 a month from the start pays the loan off in 26 years and 6 months instead of 30 and saves about $62,600 in interest.'),
+            ('Is it better to make extra mortgage payments early or later?',
+             'Early. A single $10,000 payment in the first month of a $350,000 loan at 6.5% saves about $54,400 in interest, while the same payment at the start of year 21 saves about $8,600.'),
+            ('Do biweekly mortgage payments really save money?',
+             'Yes, because 26 half payments equal 13 full payments a year. On a $350,000 loan at 6.5% that saves about $101,800 and takes nearly six years off. Adding one twelfth of your payment each month gives almost the same result without program fees.'),
+            ('Do extra payments lower my monthly mortgage payment?',
+             'Not on a standard fixed-rate loan. The required payment stays the same and the loan ends sooner. To lower the payment after a large prepayment, ask your servicer about a recast.'),
+            ('Should I pay off my mortgage early or invest?',
+             'Extra payments earn a guaranteed return equal to your mortgage rate. Most people should first pay off high-interest debt, build an emergency fund and get any 401(k) match. After that, the higher your mortgage rate, the stronger the case for prepaying.'),
+        ],
+    },
 }
