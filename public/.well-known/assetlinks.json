@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.plainmoneycalc.app",
+      "sha256_cert_fingerprints": [
+        "2C:13:B9:68:2F:86:AB:4C:F6:67:0B:96:E3:C9:7A:E6:E3:83:47:C1:ED:79:02:26:46:87:0A:E0:0D:78:61:39"
+      ]
+    }
+  }
+]

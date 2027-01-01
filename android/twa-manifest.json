@@ -1,0 +1,74 @@
+{
+  "packageId": "com.plainmoneycalc.app",
+  "host": "plainmoneycalc.com",
+  "name": "Plain Money Calculators",
+  "launcherName": "PlainMoney",
+  "display": "standalone",
+  "themeColor": "#0D6B4F",
+  "themeColorDark": "#070B09",
+  "navigationColor": "#0D6B4F",
+  "navigationColorDark": "#070B09",
+  "navigationDividerColor": "#0D6B4F",
+  "navigationDividerColorDark": "#070B09",
+  "backgroundColor": "#F6F8F7",
+  "enableNotifications": false,
+  "startUrl": "/?source=app",
+  "iconUrl": "https://plainmoneycalc.com/icon-512.png",
+  "maskableIconUrl": "https://plainmoneycalc.com/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "upload"
+  },
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Mortgage Calculator",
+      "shortName": "Mortgage",
+      "url": "/mortgage-calculator",
+      "chosenIconUrl": "https://plainmoneycalc.com/icon-maskable-192.png"
+    },
+    {
+      "name": "Paycheck Calculator",
+      "shortName": "Paycheck",
+      "url": "/paycheck-calculator",
+      "chosenIconUrl": "https://plainmoneycalc.com/icon-maskable-192.png"
+    },
+    {
+      "name": "Credit Card Payoff Calculator",
+      "shortName": "Credit Card Payoff",
+      "url": "/credit-card-payoff-calculator",
+      "chosenIconUrl": "https://plainmoneycalc.com/icon-maskable-192.png"
+    },
+    {
+      "name": "401(k) Calculator",
+      "shortName": "401(k)",
+      "url": "/401k-calculator",
+      "chosenIconUrl": "https://plainmoneycalc.com/icon-maskable-192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://plainmoneycalc.com/site.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://plainmoneycalc.com/",
+  "minSdkVersion": 24,
+  "orientation": "portrait",
+  "fingerprints": [
+    {
+      "name": "upload key",
+      "value": "2C:13:B9:68:2F:86:AB:4C:F6:67:0B:96:E3:C9:7A:E6:E3:83:47:C1:ED:79:02:26:46:87:0A:E0:0D:78:61:39"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": [],
+  "appVersionName": "1.0.0",
+  "appVersion": "1.0.0"
+}

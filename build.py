@@ -4,6 +4,7 @@
 Run `python3 build.py`; it writes the site into public/. Edit content here, not in the generated HTML.
 """
 from pathlib import Path
+import hashlib
 import json
 import os
 import re
@@ -341,7 +342,7 @@ def article_list(limit, heading):
 
 def page(filename, title, description, body, scripts=(), schema=None, lang="en"):
     # Articles are English only: they are not replayed for other languages or sent for translation.
-    english_only = filename in ARTICLES or filename == "articles.html"
+    english_only = filename in ARTICLES or filename in ("articles.html", "offline.html")
     if lang == "en" and not english_only:
         PAGES.append((filename, title, description, body, scripts, schema))
     parts = [x if english_only and i < 3 else tr(x, lang)
@@ -432,7 +433,7 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
     indexed = [l for l in LANGS if l in INDEXED_LANGS]
     alternates = "".join(f'<link rel="alternate" hreflang="{LANGS[l]["hl"]}" href="{url(l)}">' for l in indexed)
     alternates += f'<link rel="alternate" hreflang="x-default" href="{url("en")}">'
-    robots = "" if lang in INDEXED_LANGS else '<meta name="robots" content="noindex, follow">'
+    robots = "" if lang in INDEXED_LANGS and filename != "offline.html" else '<meta name="robots" content="noindex, follow">'
     if english_only or len(indexed) < 2:
         alternates = ""
     if schema and not english_only:
@@ -1616,6 +1617,94 @@ pages = [p for p in ["", *(h for h, _, _ in CARDS), "articles.html", *ARTICLES, 
 if ADSENSE_CLIENT:
     (ROOT / "ads.txt").write_text(f"google.com, {ADSENSE_CLIENT.removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+
+# ---------------------------------------------------------------- installable app (PWA) and the Android app
+# The site installs as an app from the browser, and the Google Play app (android/) is the same site opened full
+# screen in Chrome (a Trusted Web Activity), so both read everything from here. The manifest lists the calculators
+# as long-press shortcuts; the service worker keeps the English calculators working offline.
+from PIL import Image as _Image
+_icon = _Image.open(ROOT / "icon-512.png").convert("RGBA")
+# Android crops a maskable icon to a circle or squircle inside the middle 80%, so the artwork sits on a full-bleed
+# background of the same green, shrunk to fit that safe zone.
+_mask = _Image.new("RGBA", (512, 512), (13, 107, 79, 255))
+_art = _icon.resize((368, 368), _Image.LANCZOS)
+_mask.alpha_composite(_art, (72, 72))
+for size in (512, 192):
+    _mask.resize((size, size), _Image.LANCZOS).convert("RGB").save(ROOT / f"icon-maskable-{size}.png", optimize=True)
+SHORTCUTS = ["mortgage-calculator.html", "paycheck-calculator.html", "credit-card-payoff-calculator.html", "401k-calculator.html"]
+_titles = {h: t for h, t, _ in CARDS}
+(ROOT / "site.webmanifest").write_text(json.dumps({
+    "id": "/", "name": "Plain Money Calculators", "short_name": "PlainMoney", "lang": "en", "dir": "ltr",
+    "description": "Free calculators for mortgages, loans, paychecks, 401(k), savings, health and everyday math. No sign-up.",
+    "start_url": "/?source=app", "scope": "/", "display": "standalone", "orientation": "portrait",
+    "theme_color": "#0d6b4f", "background_color": "#f6f8f7", "categories": ["finance", "utilities", "productivity"],
+    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+              {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+              {"src": "/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+              {"src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
+    "shortcuts": [{"name": _titles[h], "short_name": _titles[h].replace(" Calculator", ""), "url": "/" + clean(h),
+                   "icons": [{"src": "/icon-maskable-192.png", "sizes": "192x192"}]} for h in SHORTCUTS],
+}, indent=2) + "\n")
+
+# Digital Asset Links: proves to Chrome that the Google Play app (android/) and the site belong together, so the app
+# opens pages full screen without a browser address bar. Each entry is the SHA-256 fingerprint of a key that signs
+# the app: the upload key, plus Google Play's app signing key (Play Console > Test and release > App integrity)
+# once the app is created there.
+ANDROID_PACKAGE = "com.plainmoneycalc.app"
+ANDROID_FINGERPRINTS = [
+    "2C:13:B9:68:2F:86:AB:4C:F6:67:0B:96:E3:C9:7A:E6:E3:83:47:C1:ED:79:02:26:46:87:0A:E0:0D:78:61:39",  # upload key
+]
+(ROOT / ".well-known" / "assetlinks.json").parent.mkdir(exist_ok=True)
+(ROOT / ".well-known" / "assetlinks.json").write_text(json.dumps([{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {"namespace": "android_app", "package_name": ANDROID_PACKAGE, "sha256_cert_fingerprints": ANDROID_FINGERPRINTS},
+}], indent=2) + "\n")
+
+# The page shown when the app is opened offline on a page it has not saved yet.
+page("offline.html", "You are offline", "This page needs a connection.",
+     '<section class="prose"><h1>You are offline</h1><p>This page has not been saved on your device yet. '
+     'The calculators below work without a connection:</p><ul>'
+     + "".join(f'<li><a href="{h}">{t}</a></li>' for h, t, _ in CARDS) + "</ul></section>")
+# Everything an English calculator needs to run offline: the page and the scripts and fonts it loads.
+_precache = ["/", "/offline", *("/" + clean(h) for h, _, _ in CARDS)]
+for f in ["index.html", "offline.html", *(h for h, _, _ in CARDS)]:
+    html = (ROOT / f).read_text()
+    _precache += re.findall(r'<script defer src="(/assets/[^"]+)"', html)
+    _precache += re.findall(r'<link rel="preload" href="(/assets/fonts/[^"]+)"', html)
+_precache = list(dict.fromkeys(_precache))
+_sw_version = hashlib.sha256("\n".join(_precache + [(ROOT / f).read_text() for f in ["index.html", *(h for h, _, _ in CARDS)]]).encode()).hexdigest()[:10]
+(ROOT / "sw.js").write_text(f"""// Built by build.py. Keeps the calculators working offline in the installed app.
+const CACHE = "pm-{_sw_version}";
+const PRECACHE = {json.dumps(_precache)};
+self.addEventListener("install", (e) => {{
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+}});
+self.addEventListener("activate", (e) => {{
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
+}});
+self.addEventListener("fetch", (e) => {{
+  const req = e.request;
+  const url = new URL(req.url);
+  // Ads, analytics and /api/geo always go to the network untouched.
+  if (req.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return;
+  if (req.mode === "navigate") {{
+    // Pages: the network first, so the app always shows the latest figures; the saved copy when offline.
+    e.respondWith(fetch(req).then((res) => {{
+      if (res.ok) {{ const copy = res.clone(); caches.open(CACHE).then((c) => c.put(url.pathname, copy)); }}
+      return res;
+    }}).catch(() => caches.match(url.pathname).then((hit) => hit || caches.match("/offline"))));
+    return;
+  }}
+  if (url.pathname.startsWith("/assets/")) {{
+    // Scripts and fonts carry a content hash in their URL, so a saved copy never goes stale.
+    e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {{
+      if (res.ok) {{ const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }}
+      return res;
+    }})));
+  }}
+}});
+""")
 
 # ---------------------------------------------------------------- files for AI search and feed readers
 # llms.txt, ai.txt, /ai/*.json and the RSS feed are built from the same data as the pages, so they never drift
