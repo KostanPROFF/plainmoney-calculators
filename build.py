@@ -1654,11 +1654,15 @@ ANDROID_PACKAGE = "com.plainmoneycalc.app"
 ANDROID_FINGERPRINTS = [
     "2C:13:B9:68:2F:86:AB:4C:F6:67:0B:96:E3:C9:7A:E6:E3:83:47:C1:ED:79:02:26:46:87:0A:E0:0D:78:61:39",  # upload key
 ]
-(ROOT / ".well-known" / "assetlinks.json").parent.mkdir(exist_ok=True)
-(ROOT / ".well-known" / "assetlinks.json").write_text(json.dumps([{
+# A copy also sits at /assetlinks.json: src/worker.js answers /.well-known/assetlinks.json from it, in case a deploy
+# ever leaves the dot folder out (the same as ai.txt).
+_assetlinks = (json.dumps([{
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {"namespace": "android_app", "package_name": ANDROID_PACKAGE, "sha256_cert_fingerprints": ANDROID_FINGERPRINTS},
 }], indent=2) + "\n")
+(ROOT / ".well-known").mkdir(exist_ok=True)
+for _p in (ROOT / ".well-known" / "assetlinks.json", ROOT / "assetlinks.json"):
+    _p.write_text(_assetlinks)
 
 # The page shown when the app is opened offline on a page it has not saved yet.
 page("offline.html", "You are offline", "This page needs a connection.",
