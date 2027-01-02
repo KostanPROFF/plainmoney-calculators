@@ -1,0 +1,139 @@
+// The app's behaviour on top of the site's calculators. Two parts:
+// 1. right away (this script sits at the end of the body): rearrange the page, before the first paint;
+// 2. after the calculators start: bring back the numbers typed last time and remember new ones.
+// The numbers are kept in this app's own storage on the device. Nothing is sent anywhere.
+(() => {
+  const KEY = "numbers";
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const save = (all) => { try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (e) {} };
+  const $ = (s, root = document) => root.querySelector(s);
+  const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+  const page = document.body.dataset.page;
+
+  if (document.body.classList.contains("p-calc")) calculator();
+  if (document.body.classList.contains("p-home")) home();
+
+  const back = $("#back");
+  // Going back keeps the place in the list; a page opened straight away has no history and uses the link.
+  if (back) back.addEventListener("click", (e) => { if (history.length > 1) { e.preventDefault(); history.back(); } });
+
+  function calculator() {
+    const main = $("main"), calc = $(".calc"), form = $("#form"), result = $(".calc > section.panel");
+    const display = make("div", "display");
+    display.setAttribute("aria-live", "polite");
+    result.removeAttribute("aria-live");
+    const head = $(".headline", result), verdict = $("#verdict", result);
+    if (verdict) head.append(verdict);
+    display.append(head);
+    document.querySelectorAll(".input-wrap .post").forEach((p) => { if (p.textContent.length > 2) p.parentElement.classList.add("wide-post"); });
+
+    // Explanations become rows that open in place.
+    const learn = make("div", "group learn");
+    main.querySelectorAll(":scope > section.prose").forEach((section) => {
+      let box = null;
+      [...section.childNodes].forEach((node) => {
+        if (node.nodeName === "H2") {
+          const d = make("details"); d.append(make("summary", "", node.textContent));
+          box = make("div", "prose"); d.append(box); learn.append(d);
+        } else if (box) box.append(node);
+      });
+      section.remove();
+    });
+    const guides = make("div", "group");
+    main.querySelectorAll(":scope > p.related a").forEach((a) => {
+      const row = make("a", "row"); row.href = a.getAttribute("href"); row.append(make("strong", "", a.textContent)); guides.append(row);
+    });
+    main.querySelectorAll(":scope > p.related").forEach((p) => p.remove());
+    main.querySelectorAll(":scope > h2").forEach((h) => (h.className = "sub"));
+    const end = $(":scope > .disclaimer", main);
+    const put = (title, el) => { if (el.children.length) { end.before(make("h2", "sub", title), el); } };
+    put("How it works", learn);
+    put("Read more", guides);
+
+    if (matchMedia("(min-width: 900px)").matches) {
+      const columns = make("div", "columns"), side = make("div", "side");
+      calc.before(columns); side.append(display, result); columns.append(calc, side);
+      side.classList.add("calc"); result.style.marginTop = 0;
+    } else calc.before(display);
+
+    const big = $(".big", display);
+    const fit = () => big.classList.toggle("long", big.textContent.length > 13);
+    new MutationObserver(fit).observe(big, { childList: true, characterData: true, subtree: true });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Dollar amounts read better with separators; the calculators accept them.
+      form.querySelectorAll(".has-pre input").forEach((c) => {
+        const tidy = () => { if (/^\d+(\.\d+)?$/.test(c.value)) c.value = c.value.replace(/^\d+/, (d) => d.replace(/\B(?=(\d{3})+$)/g, ",")); };
+        tidy();
+        c.addEventListener("blur", () => { tidy(); remember(); });
+      });
+      // A tap selects the whole number, so typing replaces it instead of adding to it.
+      form.querySelectorAll('input[inputmode="decimal"]').forEach((c) => c.addEventListener("focus", () => setTimeout(() => {
+        if (document.activeElement === c) c.setSelectionRange(0, c.value.length);
+      }, 60)));
+      // The calculators have run once, so this is how the page looks untouched.
+      const controls = [...form.querySelectorAll("input, select")].filter((c) => c.id);
+      const first = Object.fromEntries(controls.map((c) => [c.id, c.value]));
+      const reset = $("#reset");
+      const put = (values) => {
+        // Choices first: picking a state fills in its tax rate, which a saved rate then replaces.
+        controls.filter((c) => c.tagName === "SELECT" && c.id in values && c.value !== values[c.id]).forEach((c) => {
+          c.value = values[c.id];
+          if (c.selectedIndex < 0) c.value = first[c.id];
+          c.dispatchEvent(new Event("change", { bubbles: true }));
+        });
+        controls.filter((c) => c.tagName !== "SELECT" && c.id in values).forEach((c) => (c.value = values[c.id]));
+        form.dispatchEvent(new Event("input", { bubbles: true }));
+      };
+      const changed = () => Object.fromEntries(controls.filter((c) => c.value !== first[c.id]).map((c) => [c.id, c.value]));
+      const stored = load()[page];
+      if (stored && Object.keys(stored.in).length) { put(stored.in); reset.hidden = false; }
+      function remember() {
+        const all = load(), values = changed();
+        reset.hidden = !Object.keys(values).length;
+        if (reset.hidden) delete all[page];
+        else if (!$(".input--invalid", form)) {
+          all[page] = { in: values, name: $(".app-bar h1").textContent, label: $(".eyebrow", display).textContent, out: big.textContent, at: Date.now() };
+        }
+        save(all);
+      }
+      form.addEventListener("input", remember);
+      form.addEventListener("change", remember);
+      reset.addEventListener("click", () => { document.activeElement.blur(); put(first); remember(); scrollTo({ top: 0 }); });
+      fit();
+    });
+  }
+
+  function home() {
+    const box = $("#recent"), list = $("#recent-list");
+    const show = () => {
+      const items = Object.entries(load()).sort((a, b) => b[1].at - a[1].at);
+      box.hidden = !items.length;
+      list.replaceChildren(...items.map(([href, r]) => {
+        const a = make("a"); a.href = href;
+        a.append(make("span", "", r.name), make("strong", "", r.out), make("small", "", r.label));
+        return a;
+      }));
+    };
+    show();
+    addEventListener("pageshow", show);
+    $("#clear").addEventListener("click", () => { save({}); show(); });
+
+    const search = $("#search"), empty = $("#empty");
+    search.addEventListener("input", () => {
+      const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let any = false;
+      document.querySelectorAll("#groups section").forEach((s) => {
+        let here = false;
+        s.querySelectorAll(".row").forEach((r) => {
+          const hit = words.every((w) => (r.textContent + " " + r.dataset.find).toLowerCase().includes(w));
+          r.hidden = !hit; here = here || hit;
+        });
+        s.hidden = !here; any = any || here;
+      });
+      empty.hidden = any;
+      box.hidden = words.length > 0 || !list.children.length;
+    });
+    search.addEventListener("keydown", (e) => { if (e.key === "Enter") search.blur(); });
+  }
+})();
