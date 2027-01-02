@@ -783,6 +783,31 @@
       "question": "Should I pay off my mortgage early or invest?",
       "answer": "Extra payments earn a guaranteed return equal to your mortgage rate. Most people should first pay off high-interest debt, build an emergency fund and get any 401(k) match. After that, the higher your mortgage rate, the stronger the case for prepaying.",
       "url": "https://plainmoneycalc.com/how-much-do-extra-mortgage-payments-save"
+    },
+    {
+      "question": "How much is a 20% tip on $50?",
+      "answer": "A 20% tip on $50 is $10, for a total of $60. At 15% the tip is $7.50 and at 18% it is $9.00.",
+      "url": "https://plainmoneycalc.com/how-much-to-tip"
+    },
+    {
+      "question": "Should I tip on the total before or after tax?",
+      "answer": "Tipping on the pre-tax subtotal is common advice, but many card terminals use the total with tax. At a 20% tip the difference is one fifth of the sales tax: $1.28 on an $80 meal with 8% tax.",
+      "url": "https://plainmoneycalc.com/how-much-to-tip"
+    },
+    {
+      "question": "Do I need to tip if there is a service charge?",
+      "answer": "A mandatory service charge is not a tip under federal law. The business decides how it is shared with staff. You are not expected to add a full tip on top, though you can leave something extra if you want it to go to your server.",
+      "url": "https://plainmoneycalc.com/how-much-to-tip"
+    },
+    {
+      "question": "What is the easiest way to figure out a tip?",
+      "answer": "Move the decimal point one place left to get 10%, then double it for 20%. For 15%, add half of the 10% amount. On $64.80, 10% is $6.48, 20% is $12.96 and 15% is $9.72.",
+      "url": "https://plainmoneycalc.com/how-much-to-tip"
+    },
+    {
+      "question": "How much do tipped workers earn before tips?",
+      "answer": "Under federal law, employers can pay tipped employees a cash wage of $2.13 an hour if tips bring them to at least the $7.25 minimum wage. Many states require a higher cash wage.",
+      "url": "https://plainmoneycalc.com/how-much-to-tip"
     }
   ]
 }

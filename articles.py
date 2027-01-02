@@ -1402,4 +1402,104 @@ ARTICLES = {
              'Extra payments earn a guaranteed return equal to your mortgage rate. Most people should first pay off high-interest debt, build an emergency fund and get any 401(k) match. After that, the higher your mortgage rate, the stronger the case for prepaying.'),
         ],
     },
+    "how-much-to-tip.html": {
+        "title": "How Much Should You Tip? 15%, 18% and 20% in Dollars",
+        "description": "Tip amounts at 15%, 18% and 20% for common bills, whether to tip before or after sales tax, splitting a check, service charges and how tipped pay works.",
+        "related": "tip-calculator.html",
+        "published": "2027-01-01",
+        "body": """<article class="prose">
+<h1>How much should you tip?</h1>
+<p class="lede">For table service in the US, most people tip between 15% and 20% of the bill. On a $50 dinner that is $7.50 to $10. The harder questions are what to tip on, how to split it and when a tip is already included.</p>
+
+<p>No law sets a tip percentage, and no federal agency publishes one. What the law does cover is how tips are paid to workers, how they are taxed and how a tip differs from a service charge. This guide puts the common percentages into dollars, works through the small decisions that change the amount, and explains the rules that sit behind the number on the receipt.</p>
+<p>The figures below are computed with the same formula as the <a href="tip-calculator.html">tip calculator</a> on this site: the tip is the bill times the percentage, and the total is the bill plus the tip. Amounts are rounded to the cent.</p>
+
+<h2>Tip amounts for common bills</h2>
+<p>This table shows the tip alone, not the total, for the three percentages people use most often at sit-down restaurants.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Bill</th><th>15% tip</th><th>18% tip</th><th>20% tip</th></tr></thead>
+<tbody>
+<tr><td>$20</td><td>$3.00</td><td>$3.60</td><td>$4.00</td></tr>
+<tr><td>$35</td><td>$5.25</td><td>$6.30</td><td>$7.00</td></tr>
+<tr><td>$50</td><td>$7.50</td><td>$9.00</td><td>$10.00</td></tr>
+<tr><td>$75</td><td>$11.25</td><td>$13.50</td><td>$15.00</td></tr>
+<tr><td>$100</td><td>$15.00</td><td>$18.00</td><td>$20.00</td></tr>
+<tr><td>$150</td><td>$22.50</td><td>$27.00</td><td>$30.00</td></tr>
+<tr><td>$250</td><td>$37.50</td><td>$45.00</td><td>$50.00</td></tr>
+</tbody></table></div>
+<p>The gap between 15% and 20% is small on a lunch bill, $1 on $20, and grows with the check. On $250 it is $12.50. That is worth keeping in mind for large group dinners, where the difference can matter more to the server than to any one person at the table.</p>
+
+<h2>Doing it in your head</h2>
+<p>You do not need a phone for a quick tip. To find 10%, move the decimal point one place to the left: 10% of $64.80 is $6.48. Double that for 20%, which gives $12.96. For 15%, take the 10% figure and add half of it again, so $6.48 plus $3.24 is $9.72.</p>
+<p>Rounding the bill first makes this easier and costs very little. Treat $64.80 as $65 and 20% becomes $13. For 18%, a fair shortcut is 20% minus a little, or 10% plus 8%, whichever is easier for the numbers in front of you.</p>
+
+<h2>Before tax or after tax</h2>
+<p>Etiquette guides often say to tip on the pre-tax amount, since sales tax goes to the state, not the restaurant. Many card terminals and printed tip suggestions, however, calculate the percentage on the total including tax. The difference is real but modest. Here it is for an $80 meal at a 20% tip and four sales tax rates.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Sales tax</th><th>Tip on $80</th><th>Tip on bill with tax</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>4%</td><td>$16.00</td><td>$16.64</td><td>$0.64</td></tr>
+<tr><td>6%</td><td>$16.00</td><td>$16.96</td><td>$0.96</td></tr>
+<tr><td>8%</td><td>$16.00</td><td>$17.28</td><td>$1.28</td></tr>
+<tr><td>10%</td><td>$16.00</td><td>$17.60</td><td>$1.60</td></tr>
+</tbody></table></div>
+<p>At a 20% tip, tipping on the after-tax amount adds one fifth of the sales tax, so on an $80 meal at these rates it stays under two dollars. Either choice is reasonable. What matters more is to notice which one a terminal or receipt is using, so you are not surprised by the result. If you enter the subtotal in the <a href="tip-calculator.html">tip calculator</a>, you get the pre-tax figure; enter the total with tax for the other.</p>
+<p>The same question comes up with coupons and discounts. If a $20-off coupon brings an $80 meal down to $60, a 20% tip on the discounted price is $12, while 20% of the original price is $16. The server did the same work either way, which is why many people tip on the price before the discount.</p>
+
+<h2>Splitting the check</h2>
+<p>When a group splits a bill evenly, the per-person amount rarely comes out to a whole dollar. The calculator on this site has an option to round each share up, which raises the tip slightly. This table uses a $137.60 bill with a 20% tip.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>People</th><th>Exact share</th><th>Rounded up</th><th>Actual tip</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>$82.56</td><td>$83.00</td><td>20.6%</td></tr>
+<tr><td>3</td><td>$55.04</td><td>$56.00</td><td>22.1%</td></tr>
+<tr><td>4</td><td>$41.28</td><td>$42.00</td><td>22.1%</td></tr>
+<tr><td>6</td><td>$27.52</td><td>$28.00</td><td>22.1%</td></tr>
+</tbody></table></div>
+<p>The exact tip would be $27.52. Rounding up each share turns it into $28.40 for two people and $30.40 for three, four or six, which is about $3 more in total for the group. It saves a lot of change counting and Venmo requests for cents, and the server receives a little more.</p>
+<p>Some restaurants add an automatic charge for larger parties. Before you split, read the receipt for a line marked gratuity or service charge so the group does not tip twice.</p>
+
+<h2>Service charges are not tips</h2>
+<p>A tip is voluntary. The customer decides whether to leave one and how much. A service charge is set by the business and added to the bill, even when it is labeled gratuity. The Department of Labor says a compulsory charge for service, such as 15% of the bill, is not a tip under the Fair Labor Standards Act. The IRS treats it the same way for tax purposes: it is wages paid by the employer, not tip income.</p>
+<p>In practice this means the business decides how that money is shared with staff. If you want to be sure your server gets something extra, you can leave a tip on top, but you are not expected to pay a full percentage twice. Some restaurants now list a kitchen fee, health fee or similar surcharge. These are charges, not tips, and a restaurant can tell you how they are used if you ask.</p>
+
+<h2>How tipped pay works</h2>
+<p>Tips make up a large part of pay for many servers and bartenders because of the federal tip credit. Under the FLSA, an employer may pay a tipped employee a cash wage as low as $2.13 an hour and count up to $5.12 an hour of tips toward the $7.25 federal minimum wage. If tips plus the cash wage fall short of $7.25 for the workweek, the employer must make up the difference. Many states set a higher cash wage, and some do not allow a tip credit at all, so the picture varies from place to place.</p>
+<p>Employers may not keep any part of an employee's tips, and managers and supervisors generally cannot take a share of a tip pool. An employer may deduct the card processing fee on tips paid by card, but no more than that fee. For a worker paid at the federal tipped minimum, a $10 tip on a table is close to five hours of cash wages.</p>
+<p>Tips are taxable income to the person who receives them. The IRS requires employees to report tips to their employer when they receive $20 or more in a month. For 2025 returns, a new federal deduction lets eligible workers deduct up to $25,000 of qualified tips, which the IRS defines as voluntary cash or charged tips. It starts to phase out above $150,000 of modified adjusted gross income, or $300,000 for joint filers, and it is available whether or not you itemize. It lowers federal income tax only. If you earn tips, the <a href="paycheck-calculator.html">paycheck calculator</a> can help you estimate take-home pay on your base wage.</p>
+
+<h2>What tipping costs over a year</h2>
+<p>Small percentage choices add up for people who eat out often. This table assumes one $60 restaurant meal a week, 52 weeks a year.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Tip rate</th><th>Tip per meal</th><th>Tips per year</th><th>vs 15%</th></tr></thead>
+<tbody>
+<tr><td>15%</td><td>$9.00</td><td>$468.00</td><td>-</td></tr>
+<tr><td>18%</td><td>$10.80</td><td>$561.60</td><td>+$93.60</td></tr>
+<tr><td>20%</td><td>$12.00</td><td>$624.00</td><td>+$156.00</td></tr>
+<tr><td>22%</td><td>$13.20</td><td>$686.40</td><td>+$218.40</td></tr>
+</tbody></table></div>
+<p>Moving from 15% to 20% costs about $3 a week in this example. If you are trying to trim a food budget, eating out one fewer time a month saves more than cutting the tip, and it does not come out of anyone's wages. When you plan a dining budget, count the tip and the tax as part of the meal price. The <a href="percentage-calculator.html">percentage calculator</a> helps if you want to see what share of your spending goes to restaurants.</p>
+
+<h2>Run your own numbers</h2>
+<p>Open the <a href="tip-calculator.html">tip calculator</a>, enter the bill, pick a percentage and set the number of people. It shows the tip, the total and each person's share, plus a comparison from 10% to 25% so you can see the range at a glance. Turn on rounding if you want everyone to pay a whole-dollar amount.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+{faq}
+</div>
+<p class="note">Last reviewed: January 2027. Tip amounts are the bill times the tip rate, rounded to the cent. Split examples round each share up to the next whole dollar. Wage and tax rules are federal; state minimum wages and tip credit rules differ. This is general information, not financial or tax advice.</p>
+</article>""",
+        "faq": [
+            ('How much is a 20% tip on $50?',
+             'A 20% tip on $50 is $10, for a total of $60. At 15% the tip is $7.50 and at 18% it is $9.00.'),
+            ('Should I tip on the total before or after tax?',
+             'Tipping on the pre-tax subtotal is common advice, but many card terminals use the total with tax. At a 20% tip the difference is one fifth of the sales tax: $1.28 on an $80 meal with 8% tax.'),
+            ('Do I need to tip if there is a service charge?',
+             'A mandatory service charge is not a tip under federal law. The business decides how it is shared with staff. You are not expected to add a full tip on top, though you can leave something extra if you want it to go to your server.'),
+            ('What is the easiest way to figure out a tip?',
+             'Move the decimal point one place left to get 10%, then double it for 20%. For 15%, add half of the 10% amount. On $64.80, 10% is $6.48, 20% is $12.96 and 15% is $9.72.'),
+            ('How much do tipped workers earn before tips?',
+             'Under federal law, employers can pay tipped employees a cash wage of $2.13 an hour if tips bring them to at least the $7.25 minimum wage. Many states require a higher cash wage.'),
+        ],
+    },
 }
