@@ -1,0 +1,4 @@
+PlainMoney/web/
+*.xcodeproj/
+build/
+DerivedData/

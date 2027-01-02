@@ -1652,6 +1652,7 @@ _titles = {h: t for h, t, _ in CARDS}
 # once the app is created there.
 ANDROID_PACKAGE = "com.plainmoneycalc.app"
 ANDROID_FINGERPRINTS = [
+    "67:5C:7F:B9:A2:EF:68:8F:59:2B:C4:4C:FB:16:26:96:98:57:0F:3A:BB:B7:96:E7:15:AC:09:53:44:0C:8F:55",  # Play app signing key
     "2C:13:B9:68:2F:86:AB:4C:F6:67:0B:96:E3:C9:7A:E6:E3:83:47:C1:ED:79:02:26:46:87:0A:E0:0D:78:61:39",  # upload key
 ]
 # A copy also sits at /assetlinks.json: src/worker.js answers /.well-known/assetlinks.json from it, in case a deploy
