@@ -9,6 +9,9 @@
   const $ = (s, root = document) => root.querySelector(s);
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const page = document.body.dataset.page;
+  // VoiceOver hears the answer once, after typing stops, instead of at every digit.
+  const status = make("div", "vh"); status.setAttribute("role", "status"); document.body.append(status);
+  let timer; const say = (text, wait = 0) => { clearTimeout(timer); timer = setTimeout(() => { status.textContent = text; }, wait); };
 
   if (document.body.classList.contains("p-calc")) calculator();
   if (document.body.classList.contains("p-home")) home();
@@ -20,7 +23,6 @@
   function calculator() {
     const main = $("main"), calc = $(".calc"), form = $("#form"), result = $(".calc > section.panel");
     const display = make("div", "display");
-    display.setAttribute("aria-live", "polite");
     result.removeAttribute("aria-live");
     const head = $(".headline", result), verdict = $("#verdict", result);
     if (verdict) head.append(verdict);
@@ -33,7 +35,7 @@
       let box = null;
       [...section.childNodes].forEach((node) => {
         if (node.nodeName === "H2") {
-          const d = make("details"); d.append(make("summary", "", node.textContent));
+          const d = make("details"), s = make("summary"); s.append(make("h3", "", node.textContent)); d.append(s);
           box = make("div", "prose"); d.append(box); learn.append(d);
         } else if (box) box.append(node);
       });
@@ -47,6 +49,8 @@
     main.querySelectorAll(":scope > h2").forEach((h) => (h.className = "sub"));
     const end = $(":scope > .disclaimer", main);
     const put = (title, el) => { if (el.children.length) { end.before(make("h2", "sub", title), el); } };
+    const next = $("#try-next");
+    if (next) { end.before(next); next.hidden = false; }
     put("How it works", learn);
     put("Read more", guides);
 
@@ -54,7 +58,10 @@
       const columns = make("div", "columns"), side = make("div", "side");
       calc.before(columns); side.append(display, result); columns.append(calc, side);
       side.classList.add("calc"); result.style.marginTop = 0;
-    } else calc.before(display);
+    } else {
+      // The answer stays on screen while the numbers and the breakdown are, and scrolls away with them.
+      const work = make("div"); calc.before(work); work.append(display, calc);
+    }
 
     const big = $(".big", display);
     const fit = () => big.classList.toggle("long", big.textContent.length > 13);
@@ -73,6 +80,13 @@
       }, 60)));
       // The calculators have run once, so this is how the page looks untouched.
       const controls = [...form.querySelectorAll("input, select")].filter((c) => c.id);
+      // The unit and the hint belong to the field for VoiceOver too ("Interest rate, 6.5, %, 30-yr fixed average").
+      const describe = () => controls.forEach((c) => {
+        const parts = [...c.closest(".field").querySelectorAll(".field__error, .pre, .post, .hint")];
+        parts.forEach((p, i) => { p.id = p.id || `${c.id}-note-${i}`; });
+        if (parts.length) c.setAttribute("aria-describedby", parts.map((p) => p.id).join(" "));
+      });
+      describe();
       const first = Object.fromEntries(controls.map((c) => [c.id, c.value]));
       const reset = $("#reset");
       const put = (values) => {
@@ -97,27 +111,46 @@
         }
         save(all);
       }
-      form.addEventListener("input", remember);
-      form.addEventListener("change", remember);
-      reset.addEventListener("click", () => { document.activeElement.blur(); put(first); remember(); scrollTo({ top: 0 }); });
+      let undo = null; // what Reset took away, until the next change
+      const edited = () => {
+        undo = null; reset.textContent = "Reset"; remember(); describe();
+        say($(".input--invalid", form) ? "No answer yet. One of the fields needs a number." : `${$(".eyebrow", display).textContent}: ${big.textContent}`, 900);
+      };
+      form.addEventListener("input", edited);
+      form.addEventListener("change", edited);
+      reset.addEventListener("click", () => {
+        if (undo) { const back = undo; put(back); edited(); return; }
+        const was = changed();
+        put(first); edited();
+        undo = was; reset.hidden = false; reset.textContent = "Undo";
+        say("Numbers reset. Undo is available."); scrollTo({ top: 0 });
+      });
       fit();
     });
   }
 
   function home() {
     const box = $("#recent"), list = $("#recent-list");
+    let cleared = null;
+    const clear = $("#clear");
     const show = () => {
       const items = Object.entries(load()).sort((a, b) => b[1].at - a[1].at);
-      box.hidden = !items.length;
+      if (items.length) cleared = null;
+      box.hidden = !items.length && !cleared;
+      clear.textContent = cleared ? "Undo" : "Clear";
       list.replaceChildren(...items.map(([href, r]) => {
         const a = make("a"); a.href = href;
         a.append(make("span", "", r.name), make("strong", "", r.out), make("small", "", r.label));
         return a;
       }));
+      if (cleared) list.append(make("p", "cleared", "Cleared. New numbers will show up here."));
     };
     show();
     addEventListener("pageshow", show);
-    $("#clear").addEventListener("click", () => { save({}); show(); });
+    clear.addEventListener("click", () => {
+      if (cleared) { save(cleared); cleared = null; } else { cleared = load(); save({}); }
+      show(); say(cleared ? "Cleared. Undo is available." : "Your numbers are back.");
+    });
 
     const search = $("#search"), empty = $("#empty");
     search.addEventListener("input", () => {
@@ -129,11 +162,21 @@
           const hit = words.every((w) => (r.textContent + " " + r.dataset.find).toLowerCase().includes(w));
           r.hidden = !hit; here = here || hit;
         });
+        // Guides are only part of the list while searching.
+        if (!words.length && s.dataset.searchOnly !== undefined) here = false;
         s.hidden = !here; any = any || here;
       });
       empty.hidden = any;
+      if (words.length) say(any ? `${document.querySelectorAll("#groups section:not([hidden]) .row:not([hidden])").length} found` : empty.textContent, 900);
       box.hidden = words.length > 0 || !list.children.length;
     });
     search.addEventListener("keydown", (e) => { if (e.key === "Enter") search.blur(); });
   }
 })();
+
+// Wide tables scroll sideways inside their frame, so a keyboard or switch has to be able to reach them.
+document.querySelectorAll(".table-scroll").forEach((t) => {
+  t.tabIndex = 0; t.setAttribute("role", "region");
+  let h = t; while (h && !/^(H[1-6]|SUMMARY)$/.test(h.nodeName)) h = h.previousElementSibling || h.parentElement;
+  t.setAttribute("aria-label", `Table: ${(h ? h.textContent : document.title).trim()}`);
+});

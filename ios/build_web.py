@@ -35,6 +35,15 @@ ABOUT = {
     "age": ("Years, months and days", "birthday date born"),
     "gpa": ("Semester and cumulative", "grade college school credits"),
 }
+# Where people usually go from each answer.
+NEXT = {
+    "mortgage": ["home-affordability", "debt-to-income", "savings-goal"], "home-affordability": ["mortgage", "debt-to-income", "savings-goal"],
+    "auto-loan": ["debt-to-income", "personal-loan"], "personal-loan": ["credit-card-payoff", "debt-to-income"],
+    "credit-card-payoff": ["personal-loan", "debt-to-income", "savings-goal"], "debt-to-income": ["home-affordability", "mortgage", "credit-card-payoff"],
+    "paycheck": ["salary-to-hourly", "401k", "home-affordability"], "salary-to-hourly": ["paycheck", "savings-goal"],
+    "401k": ["compound-interest", "paycheck"], "compound-interest": ["savings-goal", "401k"], "savings-goal": ["compound-interest", "paycheck"],
+    "bmi": ["calorie"], "calorie": ["bmi"], "due-date": ["age"], "percentage": ["tip"], "tip": ["percentage"], "age": ["due-date"], "gpa": ["percentage"],
+}
 ICONS = {
     "calc": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="2.5" width="15" height="19" rx="3"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.500h.01M12 16.500h.01M15.500 16.500h.01"/></svg>',
     "guides": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3 4.500v14c4 0 7 .5 9 2 2-1.500 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.500v14"/></svg>',
@@ -84,19 +93,23 @@ for f in (SRC / "assets").rglob("*"):
 (OUT / "assets" / "app.js").write_text(js)
 
 index = (SRC / "index.html").read_text()
-groups, seen = [], set()
+groups, seen, row_of = [], set(), {}
 for heading, cards in re.findall(r'<h2>([^<]*)</h2><div class="calc-grid">(.*?)</div>', index, re.S):
     rows = ""
     for href, art, name in re.findall(r'<a class="calc-card" href="([^"]+)">(<svg.*?</svg>)<strong>([^<]+)</strong>', cards, re.S):
         about, find = ABOUT[href.removesuffix("-calculator")]
         seen.add(href)
-        rows += f'<a class="row has-art" href="{href}" data-find="{escape(find)}">{art.replace("0 0 120 96", "18 10 84 80")}<div><strong>{short(name)}</strong><span>{escape(about)}</span></div></a>'
+        row_of[href.removesuffix("-calculator")] = f'<a class="row has-art" href="{href}" data-find="{escape(find)}">{art.replace("0 0 120 96", "18 10 84 80")}<div><strong>{short(name)}</strong><span>{escape(about)}</span></div></a>'
+        rows += row_of[href.removesuffix("-calculator")]
     groups.append(f'<section><h2 class="group-title">{heading}</h2><div class="group">{rows}</div></section>')
 assert len(seen) == len(ABOUT), f"home page lists {len(seen)} calculators, ABOUT has {len(ABOUT)}"
+guides = re.findall(r'<li><a href="([^"]+)">([^<]+)</a>', (SRC / "articles.html").read_text())
+groups.append('<section data-search-only hidden><h2 class="group-title">Guides</h2><div class="group">'
+              + "".join(f'<a class="row" href="{href}" data-find="guide"><div><strong>{name}</strong></div></a>' for href, name in guides) + "</div></section>")
 page("index.html", "PlainMoney", "p-home", f"""<main class="wrap">
-<div class="search">{ICONS["search"]}<input id="search" type="text" inputmode="search" enterkeyhint="search" placeholder="Find a calculator" aria-label="Find a calculator" autocomplete="off" autocorrect="off" spellcheck="false"></div>
+<div class="search">{ICONS["search"]}<input id="search" type="text" inputmode="search" enterkeyhint="search" placeholder="Find a calculator or guide" aria-label="Find a calculator or guide" autocomplete="off" autocorrect="off" spellcheck="false"></div>
 <section id="recent" hidden><div class="recent-head"><h2 class="group-title">Your numbers</h2><button id="clear" type="button">Clear</button></div><div id="recent-list" class="recent"></div></section>
-<div id="groups">{"".join(groups)}</div><p id="empty" class="empty" hidden>No calculator matches that. Try a shorter word, like loan or tax.</p></main>""")
+<div id="groups">{"".join(groups)}</div><p id="empty" class="empty" hidden>Nothing matches that. Try a shorter word, like loan or tax.</p></main>""")
 
 count = 0
 for path in sorted(SRC.glob("*.html")):
@@ -113,15 +126,17 @@ for path in sorted(SRC.glob("*.html")):
         if slug == "gpa-calculator":  # short labels for the two-column form, full ones for VoiceOver
             main = re.sub(r">(Class \d) grade<", r'>\1<span class="vh"> grade</span><', main)
             main = re.sub(r">(Class \d) credits<", r'><span class="vh">\1 </span>Credits<', main)
+        following = "".join(row_of[n] for n in NEXT[slug.removesuffix("-calculator")])
+        main = main.replace("</main>", f'<section id="try-next" hidden><h2 class="sub">Try next</h2><div class="group">{following}</div></section></main>')
         page(path.name, short(title), "p-calc", main, "".join(re.findall(r'<script defer src="/assets/[^"]+"></script>', html)), ("/", "calculators"), True)
     elif slug == "articles":
         rows = "".join(f'<a class="row" href="{href}"><div><strong>{name}</strong></div></a>'
-                       for href, name in re.findall(r'<li><a href="([^"]+)">([^<]+)</a>', main))
+                       for href, name in guides)
         page(path.name, "Guides", "p-list", f'<main class="wrap"><div class="group">{rows}</div></main>', tab="guides")
     elif slug in [m[0] for m in MORE]:
         if slug == "privacy":  # the site's policy covers ads and analytics the app does not have
             main = re.sub(r"(</h1>)", r'\1<p class="lede">This app has no ads and no analytics, and it sends nothing you type anywhere. Your last numbers are kept on this device so they are there next time; Reset and Clear remove them. The policy below is for our website, plainmoneycalc.com.</p>', main, count=1)
-        page(path.name, title, "reading", main.replace("this site", "PlainMoney") if slug == "contact" else main, back=("more", "About"), tab="more")
+        page(path.name, {"about": "About", "contact": "Contact"}.get(slug, title), "reading", main.replace("this site", "PlainMoney") if slug == "contact" else main, back=("more", "About"), tab="more")
     else:
         page(path.name, "Guide", "reading", main, back=("articles", "guides"), tab="guides")
 rows = "".join(f'<a class="row" href="{href}"><div><strong>{name}</strong>{f"<span>{note}</span>" if note else ""}</div></a>' for href, name, note in MORE)

@@ -17,6 +17,7 @@ struct PlainMoneyApp: App {
 /// The pages draw under the status bar and keep clear of it themselves (safe-area insets in app.css).
 /// A link to anything not in the bundle opens in Safari.
 struct CalculatorView: UIViewRepresentable {
+    @Environment(\.dynamicTypeSize) private var textSize
     static let home = URL(string: "app://plainmoney/")!
     /// The page background in app.css, so there is no flash while a page loads.
     static let page = UIColor { $0.userInterfaceStyle == .dark
@@ -33,13 +34,28 @@ struct CalculatorView: UIViewRepresentable {
         web.isOpaque = false
         web.backgroundColor = .clear
         web.scrollView.contentInsetAdjustmentBehavior = .never
-        web.load(URLRequest(url: Self.home))
+        context.coordinator.onReady = { [weak web] in web?.load(URLRequest(url: Self.home)) }
         return web
     }
 
-    func updateUIView(_ uiView: WKWebView, context: Context) {}
+    /// SwiftUI calls this at the start and whenever the iPhone's text size changes, because the view reads textSize.
+    func updateUIView(_ web: WKWebView, context: Context) {
+        _ = textSize
+        let scale = min(2, max(0.85, UIFontMetrics(forTextStyle: .body).scaledValue(for: 100) / 100))
+        guard context.coordinator.scale != scale else { return }
+        context.coordinator.scale = scale
+        let script = "document.documentElement.style.setProperty('--text', '\(scale)');document.documentElement.classList.toggle('large-text', \(scale >= 1.3));"
+        let scripts = web.configuration.userContentController
+        scripts.removeAllUserScripts()
+        scripts.addUserScript(WKUserScript(source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        if let start = context.coordinator.onReady { context.coordinator.onReady = nil; start() } else { web.evaluateJavaScript(script) }
+    }
 
     final class Coordinator: NSObject, WKNavigationDelegate {
+        var scale: CGFloat = 0
+        /// Loads the first page, once the text size is known.
+        var onReady: (() -> Void)?
+
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             guard let url = action.request.url else { return decisionHandler(.cancel) }
