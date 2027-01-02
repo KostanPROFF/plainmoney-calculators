@@ -1,1 +1,91 @@
-{"name":"Plain Money Calculators","short_name":"PlainMoney","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#0d6b4f","background_color":"#f6f8f7","display":"standalone"}
+{
+  "id": "/",
+  "name": "Plain Money Calculators",
+  "short_name": "PlainMoney",
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Free calculators for mortgages, loans, paychecks, 401(k), savings, health and everyday math. No sign-up.",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0d6b4f",
+  "background_color": "#f6f8f7",
+  "categories": [
+    "finance",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mortgage Calculator",
+      "short_name": "Mortgage",
+      "url": "/mortgage-calculator",
+      "icons": [
+        {
+          "src": "/icon-maskable-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Paycheck Calculator",
+      "short_name": "Paycheck",
+      "url": "/paycheck-calculator",
+      "icons": [
+        {
+          "src": "/icon-maskable-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Credit Card Payoff Calculator",
+      "short_name": "Credit Card Payoff",
+      "url": "/credit-card-payoff-calculator",
+      "icons": [
+        {
+          "src": "/icon-maskable-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "401(k) Calculator",
+      "short_name": "401(k)",
+      "url": "/401k-calculator",
+      "icons": [
+        {
+          "src": "/icon-maskable-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

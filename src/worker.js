@@ -44,6 +44,11 @@ export default {
       );
     }
     // /.well-known/ai.txt is a static file too; this only answers if a deploy ever leaves the dot folder out.
+    // Chrome fetches this to trust the Google Play app (android/); it must answer 200 with no redirect.
+    if (url.pathname === "/.well-known/assetlinks.json") {
+      const res = await env.ASSETS.fetch(new Request(new URL("/assetlinks.json", url), request));
+      return new Response(res.body, { status: res.status, headers: { "content-type": "application/json", "access-control-allow-origin": "*" } });
+    }
     if (url.pathname === "/.well-known/ai.txt") {
       return permanent(await env.ASSETS.fetch(new Request(new URL("/ai.txt", url), request)));
     }

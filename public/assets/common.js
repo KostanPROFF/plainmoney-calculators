@@ -245,3 +245,8 @@ document.addEventListener("click", (e) => {
   const menu = document.querySelector(".lang-menu[open]");
   if (menu && !menu.contains(e.target)) menu.open = false;
 });
+
+// The service worker lets the installed app (from the browser or Google Play) open calculators offline.
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+}
