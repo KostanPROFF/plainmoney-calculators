@@ -340,6 +340,68 @@ def article_list(limit, heading):
     return f'<section class="article-list">{head}<ul>{cards}</ul>{more}</section>'
 
 
+# "Next step" cards under a calculator's result: the questions people usually ask after this one.
+# Shown on the indexed languages only; the English ones also list the guides written for the page.
+NEXT_STEPS = {
+    "mortgage-calculator.html": ["home-affordability-calculator.html", "debt-to-income-calculator.html"],
+    "home-affordability-calculator.html": ["mortgage-calculator.html", "debt-to-income-calculator.html"],
+    "auto-loan-calculator.html": ["personal-loan-calculator.html", "debt-to-income-calculator.html"],
+    "personal-loan-calculator.html": ["credit-card-payoff-calculator.html", "debt-to-income-calculator.html"],
+    "credit-card-payoff-calculator.html": ["personal-loan-calculator.html", "savings-goal-calculator.html"],
+    "debt-to-income-calculator.html": ["home-affordability-calculator.html", "mortgage-calculator.html"],
+    "paycheck-calculator.html": ["salary-to-hourly-calculator.html", "401k-calculator.html"],
+    "salary-to-hourly-calculator.html": ["paycheck-calculator.html", "savings-goal-calculator.html"],
+    "401k-calculator.html": ["compound-interest-calculator.html", "paycheck-calculator.html"],
+    "compound-interest-calculator.html": ["savings-goal-calculator.html", "401k-calculator.html"],
+    "savings-goal-calculator.html": ["compound-interest-calculator.html", "paycheck-calculator.html"],
+    "bmi-calculator.html": ["calorie-calculator.html", "age-calculator.html"],
+    "calorie-calculator.html": ["bmi-calculator.html", "age-calculator.html"],
+    "due-date-calculator.html": ["age-calculator.html", "calorie-calculator.html"],
+    "percentage-calculator.html": ["tip-calculator.html", "salary-to-hourly-calculator.html"],
+    "tip-calculator.html": ["percentage-calculator.html", "paycheck-calculator.html"],
+    "age-calculator.html": ["due-date-calculator.html", "gpa-calculator.html"],
+    "gpa-calculator.html": ["percentage-calculator.html", "age-calculator.html"],
+}
+NEXT_TEXT = {
+    "en": {"h": "Next step", "calc": "Open calculator", "guide": "Read the guide"},
+    "es": {"h": "Siguiente paso", "calc": "Abrir calculadora", "guide": "Leer la guía"},
+}
+ES_CARDS = {
+    "mortgage-calculator.html": ("Calculadora de hipotecas", "Pago mensual con impuestos, seguro, PMI y cuotas de HOA, y calendario de amortización."),
+    "home-affordability-calculator.html": ("Calculadora de asequibilidad de vivienda", "Cuánto puedes gastarte en una casa con tus ingresos, según la regla del 28/36."),
+    "auto-loan-calculator.html": ("Calculadora de préstamos para autos", "Pago mensual del auto tras la entrega, el pago inicial y el impuesto sobre las ventas."),
+    "personal-loan-calculator.html": ("Calculadora de préstamos personales", "Pago mensual, interés total y la APR real después de las comisiones de apertura."),
+    "credit-card-payoff-calculator.html": ("Calculadora para saldar la tarjeta de crédito", "Cuánto tardas en saldar la deuda y qué pago necesitas para terminar antes de una fecha."),
+    "debt-to-income-calculator.html": ("Calculadora de la relación deuda-ingresos", "El índice DTI que revisan los prestamistas antes de aprobar una hipoteca o un préstamo."),
+    "paycheck-calculator.html": ("Calculadora de sueldo", "Salario neto después del impuesto federal de 2026, el Seguro Social, Medicare y el impuesto estatal."),
+    "salary-to-hourly-calculator.html": ("Calculadora de salario a tarifa por hora", "Convierte tu pago entre por hora, diario, semanal, quincenal, mensual y anual."),
+    "401k-calculator.html": ("Calculadora del plan 401(k)", "Saldo de jubilación con aportación del empleador, aumento salarial y límites de 2026."),
+    "compound-interest-calculator.html": ("Calculadora de interés compuesto", "Cómo crecen los ahorros con depósitos mensuales y distintos esquemas de capitalización."),
+    "savings-goal-calculator.html": ("Calculadora de metas de ahorro", "Cuánto necesitas ahorrar al mes para alcanzar una meta antes de una fecha límite."),
+    "bmi-calculator.html": ("Calculadora del IMC", "Índice de masa corporal y el rango de peso saludable para tu estatura."),
+    "calorie-calculator.html": ("Calculadora de calorías", "Calorías diarias para mantener, bajar o subir de peso según tu estatura, edad y actividad."),
+    "due-date-calculator.html": ("Calculadora de la fecha prevista de parto", "Fecha estimada de parto, semana de embarazo y fechas de los trimestres."),
+    "percentage-calculator.html": ("Calculadora de porcentajes", "Porcentaje de un número, qué porcentaje es un número de otro y variación porcentual."),
+    "tip-calculator.html": ("Calculadora de propinas", "Propina y total de cualquier cuenta, dividido entre cualquier número de personas."),
+    "age-calculator.html": ("Calculadora de edad", "Edad exacta en años, meses y días, y los días que faltan para tu cumpleaños."),
+    "gpa-calculator.html": ("Calculadora de GPA", "GPA semestral y acumulativo en la escala de 4.0 a partir de tus notas y créditos."),
+}
+
+
+def next_steps(filename, lang):
+    """Cards linking to the calculators (and, in English, the guides) that follow from this one."""
+    if filename not in NEXT_STEPS or lang not in NEXT_TEXT:
+        return ""
+    t = NEXT_TEXT[lang]
+    names = {h: (n, d) for h, n, d in CARDS} if lang == "en" else ES_CARDS
+    cards = []
+    if lang == "en":
+        cards += [(f, a["title"], a["description"], t["guide"]) for f, a in ARTICLES.items() if a.get("related") == filename]
+    cards += [(h, *names[h], t["calc"]) for h in NEXT_STEPS[filename]]
+    items = "".join(f'<a class="next-card" href="{h}"><strong>{n}</strong><span>{d}</span><em>{c}</em></a>' for h, n, d, c in cards[:4])
+    return f'<section class="next-steps" aria-labelledby="next-h"><h2 id="next-h">{t["h"]}</h2><div class="next-grid">{items}</div></section>'
+
+
 def page(filename, title, description, body, scripts=(), schema=None, lang="en"):
     # Articles are English only: they are not replayed for other languages or sent for translation.
     english_only = filename in ARTICLES or filename in ("articles.html", "offline.html")
@@ -359,6 +421,10 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
         extra = (f'<section class="prose home-faq"><h2>{h}</h2>\n'
                  + "".join(f"<h3>{q}</h3>\n<p>{a}</p>\n" for q, a in faq) + "</section>")
         faq_schema = faq_ld(faq, lang)
+    # "Next step" cards go under the calculator; partner offers, added next, sit between the two.
+    steps = next_steps(filename, lang)
+    if steps:
+        body = re.sub(r'(<div class="calc">.*?</section>\n</div>\n)', lambda m: m[1] + steps + "\n", body, count=1, flags=re.S)
     # Partner offers sit right under the calculator, where the result is.
     offer_html = offers(filename, lang)
     if offer_html:
@@ -366,7 +432,7 @@ def page(filename, title, description, body, scripts=(), schema=None, lang="en")
     body += "\n" + extra if extra else ""
     # English calculator pages link to the article written for them.
     related = [(f, a["title"]) for f, a in ARTICLES.items() if a.get("related") == filename]
-    if lang == "en" and related:
+    if lang == "en" and related and not steps:
         body += "\n" + "".join(f'<p class="note related">Guide: <a href="{f}">{t}</a></p>' for f, t in related)
     # The English home page lists the newest articles, so they are one click from the front door.
     if lang == "en" and filename == "index.html" and ARTICLES:
