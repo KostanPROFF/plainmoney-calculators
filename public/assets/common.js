@@ -246,6 +246,56 @@ document.addEventListener("click", (e) => {
   if (menu && !menu.contains(e.target)) menu.open = false;
 });
 
+// Phones show the result under the form, out of sight while the visitor types. Once a field has been
+// edited, a bar at the top of the screen repeats the headline figure whenever the form is in view and
+// the result is not, and a tap on it scrolls to the full result.
+(function resultBar() {
+  const start = () => {
+    const form = document.querySelector(".calc form");
+    const head = document.querySelector(".calc .headline");
+    const big = head?.querySelector(".big");
+    if (!form || !big) return;
+    const label = head.querySelector(".eyebrow");
+    const bar = document.createElement("button");
+    bar.type = "button";
+    bar.className = "result-bar";
+    bar.innerHTML = '<span class="rb-label"></span><span class="rb-value"></span>';
+    const copy = () => {
+      bar.querySelector(".rb-label").textContent = label ? label.textContent : "";
+      bar.querySelector(".rb-value").textContent = big.textContent;
+    };
+    copy();
+    new MutationObserver(copy).observe(head, { childList: true, characterData: true, subtree: true });
+    bar.addEventListener("click", () => {
+      head.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+      if (typeof gtag === "function") gtag("event", "result_bar_click");
+    });
+    document.body.appendChild(bar);
+    const touch = () => { if (!edited) { edited = true; update(); } };
+    form.addEventListener("input", touch);
+    form.addEventListener("change", touch);
+    let formIn = false, headIn = true, edited = false;
+    const update = () => {
+      const show = edited && formIn && !headIn && big.textContent.trim() !== "-";
+      bar.classList.toggle("is-shown", show);
+      bar.setAttribute("aria-hidden", show ? "false" : "true");
+      bar.tabIndex = show ? 0 : -1;
+    };
+    new IntersectionObserver((es) => { es.forEach((e) => {
+      if (e.target === form) formIn = e.isIntersecting; else headIn = e.isIntersecting;
+    }); update(); }).observe(form);
+    new IntersectionObserver((es) => { headIn = es[0].isIntersecting; update(); }).observe(head);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+
+// Clicks on the "Next step" cards are counted, to see whether people go on to a second page.
+document.addEventListener("click", (e) => {
+  const card = e.target.closest?.(".next-card");
+  if (card && typeof gtag === "function") gtag("event", "next_step_click", { link_url: card.getAttribute("href") });
+});
+
 // The service worker lets the installed app (from the browser or Google Play) open calculators offline.
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
   addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
