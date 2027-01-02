@@ -27,7 +27,7 @@ All values live at the top of `app.css`. Use the variables, not raw colors or si
 | Explanation (`.learn details`) | opens in place | heading inside the summary, so the rotor finds it |
 | Reset and Clear | act at once, then turn into Undo | say that Undo is available |
 | Wide table (`.table-scroll`) | scrolls inside its frame | a named region that takes focus |
-| Title bar and tabs | keep their size at every text size, as iOS bars do | |
+| Title bar and tabs | keep their size at every text size, as iOS bars do; the tabs hide while the keyboard is open | |
 
 ## Before a release
 

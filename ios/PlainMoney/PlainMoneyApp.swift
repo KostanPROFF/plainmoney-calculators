@@ -5,8 +5,10 @@ import WebKit
 struct PlainMoneyApp: App {
     var body: some Scene {
         WindowGroup {
+            // Only the screen edges are ignored: the view still ends where the keyboard begins,
+            // so the answer at the top stays on screen while someone types.
             CalculatorView()
-                .ignoresSafeArea()
+                .ignoresSafeArea(.container)
                 .background(Color(uiColor: CalculatorView.page).ignoresSafeArea())
         }
     }

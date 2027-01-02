@@ -153,6 +153,7 @@
     });
 
     const search = $("#search"), empty = $("#empty");
+    if (document.documentElement.classList.contains("large-text")) search.placeholder = "Search"; // the long one is cut off
     search.addEventListener("input", () => {
       const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
       let any = false;
@@ -180,3 +181,35 @@ document.querySelectorAll(".table-scroll").forEach((t) => {
   let h = t; while (h && !/^(H[1-6]|SUMMARY)$/.test(h.nodeName)) h = h.previousElementSibling || h.parentElement;
   t.setAttribute("aria-label", `Table: ${(h ? h.textContent : document.title).trim()}`);
 });
+
+// Keyboard: hide the tabs while it is open, and keep the field being typed in between the answer and the keyboard.
+(() => {
+  const view = window.visualViewport, root = document.documentElement;
+  if (!view) return;
+  let width = 0, full = 0;
+  const reveal = () => {
+    const c = document.activeElement;
+    if (!root.classList.contains("typing") || !c || !c.closest(".field")) return;
+    const box = c.closest(".field").getBoundingClientRect(), display = document.querySelector(".display");
+    const wide = display && getComputedStyle(display).position !== "sticky";
+    const top = (display && !wide ? display : document.querySelector(".app-bar")).getBoundingClientRect().bottom + 6;
+    const bottom = view.offsetTop + view.height - 6;
+    if (box.top < top) scrollBy(0, box.top - top);
+    else if (box.bottom > bottom) scrollBy(0, Math.min(box.bottom - bottom, box.top - top));
+  };
+  let timer;
+  const settle = () => { clearTimeout(timer); timer = setTimeout(reveal, 120); };
+  const update = () => {
+    if (view.scale > 1.01) return; // pinch zoom, not the keyboard
+    if (innerWidth !== width) { width = innerWidth; full = 0; }
+    full = Math.max(full, view.height);
+    const c = document.activeElement, open = full - view.height > 120 && c && c.matches("input");
+    root.classList.toggle("typing", Boolean(open));
+    root.style.setProperty("--pan", `${open ? Math.max(0, view.offsetTop) : 0}px`);
+  };
+  view.addEventListener("resize", () => { update(); settle(); });
+  view.addEventListener("scroll", update);
+  document.addEventListener("focusin", () => { update(); settle(); });
+  document.addEventListener("focusout", () => setTimeout(update, 50));
+  update();
+})();

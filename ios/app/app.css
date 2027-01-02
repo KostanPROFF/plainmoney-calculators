@@ -9,6 +9,7 @@
   --edge: #7a8c83; --warn: #f0c05f; --warn-ink: #2c1d00; --bad: #ffb3a8; --bad-ink: #47110b; --chip: rgba(255, 255, 255, .13);
   --t-note: .84rem; --t-small: .9rem; --t-body: 1rem; --t-strong: 1.05rem; --t-title: 1.2rem;
   --r-card: 16px; --r-control: 11px;
+  --pan: 0px; /* how far iOS has pushed the page up for the keyboard; app.js keeps it */
   --top: env(safe-area-inset-top, 0px); --bottom: env(safe-area-inset-bottom, 0px); --bar: 48px; --tabs: 52px;
 }
 @media (prefers-color-scheme: dark) {
@@ -34,7 +35,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* Title bar and tabs */
 .app-bar {
-  position: fixed; inset: 0 0 auto; z-index: 20; padding-top: var(--top); background: var(--page);
+  position: fixed; inset: var(--pan) 0 auto; z-index: 20; padding-top: var(--top); background: var(--page);
 }
 .app-bar > div { max-width: 720px; height: var(--bar); margin: 0 auto; padding: 0 8px; display: grid; grid-template-columns: 92px 1fr 92px; align-items: center; }
 .app-bar h1 { margin: 0; text-align: center; font: 700 min(var(--t-strong), 20px)/1.2 var(--font-display); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -50,6 +51,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .app-tabs a { height: var(--tabs); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--soft); text-decoration: none; font-size: 11px; line-height: 1; font-weight: 500; }
 .app-tabs a[aria-current] { color: var(--green); font-weight: 700; }
 .app-tabs svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Keyboard open: the tabs make room for the fields */
+.typing .app-tabs { display: none; }
 
 /* Lists: home, guides, more */
 .group-title { margin: 26px 4px 8px; font: 700 var(--t-title)/1.2 var(--font-display); letter-spacing: -.015em; }
@@ -89,7 +93,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* Calculator */
 .display {
-  position: sticky; top: calc(var(--top) + var(--bar)); z-index: 10; margin: 0 -16px 18px; padding: 0 16px 2px; background: var(--page);
+  position: sticky; top: calc(var(--top) + var(--bar) + var(--pan)); z-index: 10; margin: 0 -16px 18px; padding: 0 16px 2px; background: var(--page);
 }
 .display .headline { min-height: 96px; gap: 5px; padding: 15px 20px 16px; border: 0; border-radius: var(--r-card); background: var(--display); justify-content: center; }
 .display .eyebrow { text-transform: none; letter-spacing: 0; font-size: var(--t-small); font-weight: 500; line-height: 1.25; color: var(--display-soft); }
